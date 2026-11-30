@@ -191,6 +191,14 @@ body.mo{overflow:hidden}
 .nw2{background:var(--nv);color:var(--iv);border-bottom:1px solid rgba(255,255,255,.12)}.nw2 .nb{background:var(--cu);color:var(--nv)}
 @media(max-width:899px){.hero{min-height:calc(100svh - 58px - 50px - 92px - env(safe-area-inset-bottom,0px))}}
 
+.nwc{position:relative;background:var(--nv)}
+.nws{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.nws::-webkit-scrollbar{display:none}
+.nws .nw{flex:0 0 100%;scroll-snap-align:start;border-bottom:0;padding-bottom:17px}
+.nwd{position:absolute;left:0;right:0;bottom:6px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.nwd i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.3}.nwd i.on{opacity:.85}
+.nwc{color:var(--iv)}.nws .nw:not(.nw2)~*{}
+@media(max-width:899px){.hero{min-height:calc(100svh - 58px - 50px - 52px - env(safe-area-inset-bottom,0px))}}
+
 </style>
 </head>
 <body>
@@ -202,8 +210,8 @@ body.mo{overflow:hidden}
 
 <main>
 <div id="v-home">
-<button type="button" class="nw nw2" id="qbtn" aria-haspopup="dialog" aria-controls="qic"><span class="nb">到貨</span><span class="nt">到貨通知｜騎記電輔車 EF1</span><span class="na" aria-hidden="true">›</span></button>
-<button type="button" class="nw" id="nwbtn" aria-haspopup="dialog" aria-controls="berd"><span class="nb">NEW</span><span class="nt">新產品介紹｜BERD Sparrow 碳纖輪組</span><span class="na" aria-hidden="true">›</span></button>
+<div class="nwc" role="region" aria-label="最新消息"><div class="nws"><button type="button" class="nw nw2" id="qbtn" aria-haspopup="dialog" aria-controls="qic"><span class="nb">到貨</span><span class="nt">到貨通知｜騎記電輔車 EF1</span><span class="na" aria-hidden="true">›</span></button>
+<button type="button" class="nw" id="nwbtn" aria-haspopup="dialog" aria-controls="berd"><span class="nb">NEW</span><span class="nt">新產品介紹｜BERD Sparrow 碳纖輪組</span><span class="na" aria-hidden="true">›</span></button></div><div class="nwd" aria-hidden="true"><i class="on"></i><i></i></div></div>
 <section class="hero" style="padding:0">
 <img data-i="0" alt="Wilier 公路車停放在昏暗的工業空間" fetchpriority="high">
 <div class="ht"><h1>TEDBIKE</h1><div class="zh">鐵德鐵馬</div><div class="tg">RIDE BETTER. FIT BETTER.</div></div>
@@ -349,6 +357,18 @@ document.querySelectorAll('.bz').forEach(function(z){
  m.addEventListener('click',function(e){if(e.target===m||e.target.hasAttribute('data-close')||e.target.classList.contains('mx'))close()});
  document.addEventListener('keydown',function(e){if(m.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')go(Math.min(n-1,cur()+1));if(e.key==='ArrowLeft')go(Math.max(0,cur()-1))});
 })('#qic','#qbtn');
+(function(){var w=$('.nws');if(!w)return;var d=document.querySelectorAll('.nwd i'),n=w.children.length,t=null,hold=false;
+ function cur(){return Math.round(w.scrollLeft/w.clientWidth)}
+ function mark(){var k=cur();for(var i=0;i<d.length;i++)d[i].className=i==k?'on':''}
+ function go(k){w.scrollTo({left:k*w.clientWidth,behavior:'smooth'})}
+ w.addEventListener('scroll',function(){clearTimeout(w._t);w._t=setTimeout(mark,60)});
+ var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm)return;
+ function tick(){if(hold||document.hidden||document.body.classList.contains('mo'))return;go((cur()+1)%n)}
+ function start(){stop();t=setInterval(tick,5000)}function stop(){if(t)clearInterval(t);t=null}
+ ['mouseenter','touchstart','focusin'].forEach(function(e){w.addEventListener(e,function(){hold=true},{passive:true})});
+ ['mouseleave','touchend','touchcancel','focusout'].forEach(function(e){w.addEventListener(e,function(){hold=false;start()},{passive:true})});
+ start();
+})();
 function route(){var h=location.hash.slice(1);if(h){var e=document.getElementById(h);if(e)e.scrollIntoView()}}
 window.addEventListener("hashchange",route);route();
 })();
