@@ -1,0 +1,14 @@
+# 鐵德鐵馬 TEDBIKE
+
+> 彰化市自行車專賣店與專業 Bike Fitting 中心。經銷 Colnago、Wilier、Pinarello、Cannondale（經銷商，非品牌代理商）。
+
+地址：彰化市民族路129巷14號｜電話：0916-026267｜營業時間：週一至週五 11:00–20:00，週六 11:00–18:00，週日店休
+
+## 主要頁面
+- [車款總覽](https://tedbike.com.tw/bikes/): 四大品牌高階公路車款與建議售價
+- [專業 Bike Fitting](https://tedbike.com.tw/fitting/): Velogicfit 動態 Fitting、ORBBEC 3D 動作捕捉、Prologo MyOwn 座墊壓力分析；NT$9,800／次，約 3 小時
+- [維修、組裝與調校](https://tedbike.com.tw/services/)
+- [品牌故事](https://tedbike.com.tw/about/)
+- [自行車專業知識](https://tedbike.com.tw/articles/)
+- [最新消息](https://tedbike.com.tw/news/)
+- [門市資訊與預約](https://tedbike.com.tw/contact/)
