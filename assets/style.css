@@ -111,3 +111,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .pbig{font-size:20px}
 .eqm{display:flex;gap:20px;flex-wrap:wrap}.eqm figure{flex:1 1 220px;max-width:300px;margin:0}.eqm figcaption{font-size:12.5px;color:#9FB0BD;padding-top:6px}
 .ph.wb{background:#fff}.ph.wb img,.ph.wb img.wb{mix-blend-mode:normal;padding:3%}.gls figure img.wb{mix-blend-mode:normal}
+
+.bft{font-weight:700;letter-spacing:.04em;color:var(--nv);font-size:1.1em;margin:0 0 .5em}
+.sgal{display:grid;gap:14px;margin-top:28px;align-items:start}
+.sgal figure{margin:0;background:#fff}
+.sgal img{display:block;width:100%;height:auto}
+.sgal .lgf{display:flex;justify-content:center;padding:24px}
+.sgal .lgf img{width:auto;max-width:100%;max-height:340px}
+@media(min-width:640px){.sgal.n2{grid-template-columns:1fr 1fr}.sgal.n3{grid-template-columns:repeat(3,1fr)}.sgal.n1{max-width:760px}.sgal .lgf{align-self:stretch;align-items:center}}
+@media(min-width:640px){.sgal.n3 img{aspect-ratio:1/1;object-fit:cover}}
