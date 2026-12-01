@@ -24,4 +24,8 @@ document.querySelectorAll('.gl').forEach(function(g){var s=g.querySelector('.gls
  var p=g.querySelector('.gb.p'),n=g.querySelector('.gb.n');if(p)p.onclick=function(){go(cur()-1)};if(n)n.onclick=function(){go(cur()+1)};
  th.forEach(function(b,j){b.onclick=function(){go(j)}});
  s.addEventListener('scroll',function(){clearTimeout(s._t);s._t=setTimeout(upd,60)});if(k<2){var b=g.querySelectorAll('.gb');b.forEach(function(x){x.hidden=true});if(c)c.hidden=true}upd()});
+/* colour chips */
+document.querySelectorAll('.cols').forEach(function(c){var s=document.querySelector('.gls');if(!s)return;var bs=c.querySelectorAll('button');
+ bs.forEach(function(b){b.onclick=function(){s.scrollTo({left:(+b.dataset.i)*s.clientWidth,behavior:'smooth'})}});
+ s.addEventListener('scroll',function(){clearTimeout(s._c);s._c=setTimeout(function(){var i=Math.round(s.scrollLeft/s.clientWidth),cur=0;bs.forEach(function(b,j){if(+b.dataset.i<=i)cur=j});bs.forEach(function(b,j){b.setAttribute('aria-pressed',j==cur)})},80)})});
 })();
