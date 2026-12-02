@@ -31,3 +31,6 @@ document.querySelectorAll('.cols').forEach(function(c){var s=document.querySelec
 })();
 /* close mobile menu after tapping a link */
 document.querySelectorAll(".mm nav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest("details");if(d)d.removeAttribute("open")})});
+/* mobile menu: only one group open at a time */
+document.querySelectorAll(".mm nav details.mg").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll(".mm nav details.mg").forEach(function(o){if(o!==d)o.removeAttribute("open")})})});
+document.querySelectorAll(".mm").forEach(function(m){m.addEventListener("toggle",function(){if(!m.open)m.querySelectorAll("nav details").forEach(function(d){d.removeAttribute("open")})})});
