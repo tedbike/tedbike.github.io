@@ -144,3 +144,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .bwm .t{font-size:14px;font-weight:700;color:var(--cud);margin-top:4px}
 .bwm .go{font-size:12px;color:var(--nv);margin-top:6px}
 @media(min-width:760px){.bwg{grid-template-columns:repeat(4,1fr);gap:16px}.bwm{min-height:210px}.bwm b{font-size:20px}}
+
+/* 最新消息橫幅：深藍底，金色只留在 NEW 標籤與箭頭 */
+.nwc{border-bottom:1px solid rgba(183,139,88,.45)}
+.nw,.nw.n2{background:var(--nv);color:var(--iv)}
+.nw .nb,.nw.n2 .nb{background:var(--cu);color:var(--nv)}
+.nw .na{color:var(--cu)}
