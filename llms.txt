@@ -13,4 +13,5 @@
 - [關於我們](https://tedbike.com.tw/about/)
 - [自行車專業知識](https://tedbike.com.tw/articles/)
 - [最新消息](https://tedbike.com.tw/news/)
+- [搜尋商品](https://tedbike.com.tw/search/): 站內商品搜尋
 - [門市資訊與預約](https://tedbike.com.tw/contact/)

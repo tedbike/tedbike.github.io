@@ -29,3 +29,5 @@ document.querySelectorAll('.cols').forEach(function(c){var s=document.querySelec
  bs.forEach(function(b){b.onclick=function(){s.scrollTo({left:(+b.dataset.i)*s.clientWidth,behavior:'smooth'})}});
  s.addEventListener('scroll',function(){clearTimeout(s._c);s._c=setTimeout(function(){var i=Math.round(s.scrollLeft/s.clientWidth),cur=0;bs.forEach(function(b,j){if(+b.dataset.i<=i)cur=j});bs.forEach(function(b,j){b.setAttribute('aria-pressed',j==cur)})},80)})});
 })();
+/* close mobile menu after tapping a link */
+document.querySelectorAll(".mm nav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest("details");if(d)d.removeAttribute("open")})});
