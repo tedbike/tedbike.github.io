@@ -6,7 +6,7 @@
 
 ## 主要頁面
 - [車款總覽](https://tedbike.com.tw/bikes/): 四大品牌高階公路車款與建議售價
-- [人身部品](https://tedbike.com.tw/gear/): TTBICI 與 JE22 車衣、車褲、底層衣、防風外套與機能 T 恤（男款、女款、中性款），依各品牌官網售價
+- [人身部品](https://tedbike.com.tw/gear/)（[TTBICI](https://tedbike.com.tw/gear/ttbici/)、[JE22](https://tedbike.com.tw/gear/je22/)）: TTBICI 與 JE22 車衣、車褲、底層衣、防風外套與機能 T 恤（男款、女款、中性款），依各品牌官網售價
 - [專業 Bike Fitting](https://tedbike.com.tw/fitting/): Velogicfit 動態 Fitting、ORBBEC 3D 動作捕捉、Prologo MyOwn 座墊壓力分析；NT$9,800／次，約 3 小時
 - [維修、組裝與調校](https://tedbike.com.tw/services/)
 - [關於我們](https://tedbike.com.tw/about/)
