@@ -1,0 +1,28 @@
+name: 外連圖片下載回自家網站
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/localize_images.py]
+permissions:
+  contents: write
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python3 tools/localize_images.py
+      - run: python3 tools/sync.py --check
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "外連商品圖片下載回自家網站（WebP 600/1200），改寫全站連結；詳見 tools/localize_report.txt"
+          git push
