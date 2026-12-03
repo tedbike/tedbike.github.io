@@ -7,7 +7,7 @@
 ## 主要頁面
 - [車款總覽](https://tedbike.com.tw/bikes/): 四大品牌高階公路車款與建議售價
 - [人身部品](https://tedbike.com.tw/gear/)（[TTBICI](https://tedbike.com.tw/gear/ttbici/)、[JE22](https://tedbike.com.tw/gear/je22/)、[車鞋](https://tedbike.com.tw/gear/shoes/)）: TTBICI 與 JE22 車衣、車褲、底層衣、防風外套與機能 T 恤（男款、女款、中性款），依各品牌官網售價；SHIMANO 公路車鞋（S-PHYRE RC910、RC810、RC703、RC302）與 RX710 GRAVEL 車鞋現貨，依台灣總代理官方售價
-- [零件](https://tedbike.com.tw/parts/): SHIMANO 卡踏現貨（DURA-ACE PD-R9300、ULTEGRA PD-R8200 含長軸版、PD-R8000、105 PD-R7000、XTR PD-M9220、XT PD-T8000、PD-ES600、PD-EH510、PD-T421），依台灣總代理建議售價；公路輪胎 MAXXIS High Road（第三代，內胎／TR／膚色邊）、High Road SL TR、MICHELIN Power Cup TLR（黑／奶油色）、Pro5、Panaracer AGILEST；Elitewheels 碳纖輪組 Drive 50D II、Drive SL 58D CS；KREX 公路車碳纖維輪組 KC150、KC150 SE、ARES T1（40／50 mm）
+- [零件](https://tedbike.com.tw/parts/): SHIMANO 卡踏現貨（DURA-ACE PD-R9300、ULTEGRA PD-R8200 含長軸版、PD-R8000、105 PD-R7000、XTR PD-M9220、XT PD-T8000、PD-ES600、PD-EH510、PD-T421），依台灣總代理建議售價；公路輪胎 MAXXIS High Road（第三代，內胎／TR／膚色邊）、High Road SL TR、MICHELIN Power Cup TLR（黑／奶油色）、Pro5、Panaracer AGILEST；Elitewheels 碳纖輪組 Drive 50D II、Drive SL 58D CS；No.6 Racing 碳纖輪組 Superlight All Round 42/48、Superlight Aero 52/58（建議售價 NT$66,000）；KREX 公路車碳纖維輪組 KC150、KC150 SE、ARES T1（40／50 mm）
 - [專業 Bike Fitting](https://tedbike.com.tw/fitting/): Velogicfit 動態 Fitting、ORBBEC 3D 動作捕捉、Prologo MyOwn 座墊壓力分析；NT$9,800／次，約 3 小時
 - [維修、組裝與調校](https://tedbike.com.tw/services/)
 - [關於我們](https://tedbike.com.tw/about/)
