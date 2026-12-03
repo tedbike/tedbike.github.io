@@ -1,0 +1,1441 @@
+{
+ "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
+ "updated": "2026-12-03",
+ "products": [
+  {
+   "id": "cannondale-supersix-evo-himod",
+   "url": "/bikes/cannondale-supersix-evo-himod/",
+   "name": "2026 Cannondale SuperSix Gen5 EVO HiMod",
+   "brand": "Cannondale",
+   "category": [
+    "車款總覽",
+    "Cannondale"
+   ],
+   "price_text": [
+    "車架組 NT$128,000"
+   ],
+   "image": "https://tedbike.com.tw/img/4568fb7a22-1200.webp",
+   "source": "規格資料與圖片來源：Cannondale 官方網站與台灣代理商。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "cannondale-supersix-evo-lab71",
+   "url": "/bikes/cannondale-supersix-evo-lab71/",
+   "name": "2026 Cannondale SuperSix Gen5 EVO LAB71",
+   "brand": "Cannondale",
+   "category": [
+    "車款總覽",
+    "Cannondale"
+   ],
+   "price_text": [
+    "車架組 NT$178,000"
+   ],
+   "image": "https://tedbike.com.tw/img/a5027b3a9c-640.webp",
+   "source": "規格資料與圖片來源：Cannondale 官方網站與台灣代理商。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "cannondale-supersix-evo",
+   "url": "/bikes/cannondale-supersix-evo/",
+   "name": "2026 Cannondale SuperSix Gen5 EVO",
+   "brand": "Cannondale",
+   "category": [
+    "車款總覽",
+    "Cannondale"
+   ],
+   "price_text": [
+    "車架組 NT$93,000"
+   ],
+   "image": "https://tedbike.com.tw/img/02b21909e3-1200.webp",
+   "source": "規格資料與圖片來源：Cannondale 官方網站與台灣代理商。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "colnago-c72",
+   "url": "/bikes/colnago-c72/",
+   "name": "Colnago C72",
+   "brand": "Colnago",
+   "category": [
+    "車款總覽",
+    "Colnago"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$235,000（不含一體把）"
+   ],
+   "image": "https://tedbike.com.tw/img/87ffafac6a-1200.webp",
+   "source": "規格資料與圖片來源：Colnago 官方網站。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "colnago-v5rs",
+   "url": "/bikes/colnago-v5rs/",
+   "name": "Colnago V5Rs",
+   "brand": "Colnago",
+   "category": [
+    "車款總覽",
+    "Colnago"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$230,000 起"
+   ],
+   "image": "https://tedbike.com.tw/img/7b55b6a2b4-1200.webp",
+   "source": "規格資料與圖片來源：Colnago 官方網站。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "colnago-y1rs",
+   "url": "/bikes/colnago-y1rs/",
+   "name": "Colnago Y1Rs",
+   "brand": "Colnago",
+   "category": [
+    "車款總覽",
+    "Colnago"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$256,000 起"
+   ],
+   "image": "https://tedbike.com.tw/img/7753e11f6b-1200.webp",
+   "source": "規格資料與圖片來源：Colnago 官方網站。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "pinarello-dogma-f",
+   "url": "/bikes/pinarello-dogma-f/",
+   "name": "Pinarello New Dogma F",
+   "brand": "Pinarello",
+   "category": [
+    "車款總覽",
+    "Pinarello"
+   ],
+   "price_text": [
+    "車架（含一體把）建議售價 NT$273,000 起"
+   ],
+   "image": "https://tedbike.com.tw/img/d70dd687a5-1200.webp",
+   "source": "規格資料與圖片來源：Pinarello 官方網站。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "pinarello-dogma-x",
+   "url": "/bikes/pinarello-dogma-x/",
+   "name": "Pinarello New Dogma X",
+   "brand": "Pinarello",
+   "category": [
+    "車款總覽",
+    "Pinarello"
+   ],
+   "price_text": [
+    "車架（含一體把）建議售價 NT$273,000 起"
+   ],
+   "image": "https://tedbike.com.tw/img/12be108926-1200.webp",
+   "source": "規格資料與圖片來源：Pinarello 官方網站。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "wilier-filante-slr-id2",
+   "url": "/bikes/wilier-filante-slr-id2/",
+   "name": "Wilier Filante SLR ID2",
+   "brand": "Wilier",
+   "category": [
+    "車款總覽",
+    "Wilier"
+   ],
+   "price_text": [
+    "車架組 NT$238,000 起（紅色、皇家藍、青綠色）",
+    "NT$218,000 起（虹彩灰、銀河碳黑、虹彩白、幻彩古銅）"
+   ],
+   "image": "https://tedbike.com.tw/img/6483e3b30c-1200.webp",
+   "source": "規格資料與圖片來源：Wilier 官方網站。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "wilier-rapida",
+   "url": "/bikes/wilier-rapida/",
+   "name": "Wilier Rapida",
+   "brand": "Wilier",
+   "category": [
+    "車款總覽",
+    "Wilier"
+   ],
+   "price_text": [
+    "整車 NT$128,000 起"
+   ],
+   "image": "https://tedbike.com.tw/img/c26959aeb9-1200.webp",
+   "source": "規格資料與圖片來源：Wilier 官方網站。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "men-atk-bib-grey",
+   "url": "/gear/je22/men-atk-bib-grey/",
+   "name": "JE22 ATK HexCore™ 3D Bib Shorts Light Grey",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/B1_6_-1_8dbaf13c-b07e-4025-ac8c-29a2b098fd8e.jpg?v=1784037470",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-atk-bib",
+   "url": "/gear/je22/men-atk-bib/",
+   "name": "JE22 ATK HexCore™ 3D Bib Shorts Black",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/ATK-A-1_ee1991b4-ec43-4f8c-90b3-3c89471a8e4a.jpg?v=1784036139",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-atk-jersey",
+   "url": "/gear/je22/men-atk-jersey/",
+   "name": "JE22 ATK Jersey",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/3-1_90b4ca5a-15ef-4b3f-921a-b2e26a92e522.jpg?v=1779158941",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-atk-king-jersey",
+   "url": "/gear/je22/men-atk-king-jersey/",
+   "name": "JE22 ATK King Jersey",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/3_1_-2_eed5c58f-f987-4a31-b5cc-13a736eb22a4.jpg?v=1785492220",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-atk-long",
+   "url": "/gear/je22/men-atk-long/",
+   "name": "JE22 ATK Long Sleeve Jersey",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,780"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/3_1_-2.jpg?v=1778725472",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-decider-bib",
+   "url": "/gear/je22/men-decider-bib/",
+   "name": "JE22 Decider HexCore™ 3D Bib Shorts",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$6,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/5_2_-1_19609c75-4a99-4996-b5b3-9ad68902a436.jpg?v=1784037455",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "unisex-journey-bib",
+   "url": "/gear/je22/unisex-journey-bib/",
+   "name": "JE22 JOURNEY Cargo Bib Shorts",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$2,780"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/Pro-CaptureOne240729-6-2.jpg?v=1722393045",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-atk-bib",
+   "url": "/gear/je22/women-atk-bib/",
+   "name": "JE22 ATK HexCore™ 3D Women's Bib Shorts",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/3-2-1_3a70cd2b-2f38-49e0-b487-947d882e541b.jpg?v=1784036953",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-atk-jersey",
+   "url": "/gear/je22/women-atk-jersey/",
+   "name": "JE22 ATK Women's Jersey",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/3-1_3c670332-2e2e-4936-9423-bb6a16fe5817.jpg?v=1779158744",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-atk-king-jersey",
+   "url": "/gear/je22/women-atk-king-jersey/",
+   "name": "JE22 ATK King Women's Jersey",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/3_1_-2_e6d2979f-f8b6-4e6c-b128-f7f30c51c6df.jpg?v=1785492261",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-atk-long",
+   "url": "/gear/je22/women-atk-long/",
+   "name": "JE22 ATK Women's Long Sleeve Jersey",
+   "brand": "JE22",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,780"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0272/6746/5261/files/3_1_DL.jpg?v=1778725410",
+   "source": "商品介紹與圖片來源：JE22 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc302-black",
+   "url": "/gear/shoes/rc302-black/",
+   "name": "SHIMANO RC302 公路車鞋 寬版 黑色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$3,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/pjydnmjicsjy8txcmpnd_5f63d448-ce40-4522-b6d3-898e1d190586.jpg?v=1791617090&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc302-white",
+   "url": "/gear/shoes/rc302-white/",
+   "name": "SHIMANO RC302 公路車鞋 寬版 白色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$3,500"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10146621/0/639317417349930000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc703-black",
+   "url": "/gear/shoes/rc703-black/",
+   "name": "SHIMANO RC703 公路車鞋 寬版 黑色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$6,800"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10445494/0/639282851406830000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc703-white",
+   "url": "/gear/shoes/rc703-white/",
+   "name": "SHIMANO RC703 公路車鞋 寬版 白色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$6,800"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/10445567/0/639295810855030000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc810-black",
+   "url": "/gear/shoes/rc810-black/",
+   "name": "SHIMANO RC810 公路車鞋 寬版 黑色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$10,200"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/rsw86whpmohkfnh0j2iu_975b7ec6-6d62-49e4-a5b7-138c87e81e88.jpg?v=1791358099&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc810-white",
+   "url": "/gear/shoes/rc810-white/",
+   "name": "SHIMANO RC810 公路車鞋 寬版 白色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$10,200"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12169563/0/639307913836230000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc910-black",
+   "url": "/gear/shoes/rc910-black/",
+   "name": "SHIMANO S-PHYRE RC910 公路車鞋 寬版 黑色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$13,400"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12182417/0/639263805597670000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rc910-white",
+   "url": "/gear/shoes/rc910-white/",
+   "name": "SHIMANO S-PHYRE RC910 公路車鞋 寬版 白色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$13,400"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/dckxjyjwpsnk0lk4fsi4_c3a02db8-3a79-4c89-bf5e-bdc505618908.jpg?v=1796112718&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rx710-black",
+   "url": "/gear/shoes/rx710-black/",
+   "name": "SHIMANO RX710 越野 GRAVEL 車鞋 寬版 黑色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$8,000"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/u5vw3lcvdtdhnarvqdw6_6719281a-b601-4b59-9b8d-51e3b429be5d.jpg?v=1791358577&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "rx710-white",
+   "url": "/gear/shoes/rx710-white/",
+   "name": "SHIMANO RX710 越野 GRAVEL 車鞋 寬版 沙白色",
+   "brand": "SHIMANO",
+   "category": [
+    "人身部品",
+    "車鞋"
+   ],
+   "price_text": [
+    "售價 NT$8,000"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12058710/0/639306180744100000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 台灣總代理三司達（SUNSTAR）官方購物網、SHIMANO 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-alt-ls-team",
+   "url": "/gear/ttbici/men-alt-ls-team/",
+   "name": "TTBICI a Line Altitude LS Team Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,980"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men-s-altitude-ls-team-jersey-mylar-silver01.jpg?v=1772785786",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-alt-ls",
+   "url": "/gear/ttbici/men-alt-ls/",
+   "name": "TTBICI a Line Altitude LS Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,680"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men-s-altitude-ls-jersey-crown-blue01_1_1_1_1_1_1.jpg?v=1772785776",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-apex-bib",
+   "url": "/gear/ttbici/men-apex-bib/",
+   "name": "TTBICI a Line Apex Cargo Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$5,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men-s-apex-cargo-bib-shorts-off-white01_1_1_1_1_1_1.jpg?v=1773034563",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-cargo-bib",
+   "url": "/gear/ttbici/men-cargo-bib/",
+   "name": "TTBICI a Line Cargo Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$5,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05791_1.jpg?v=1762159783",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-e-bib",
+   "url": "/gear/ttbici/men-e-bib/",
+   "name": "TTBICI e Line Classic Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,280"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc09534_6.jpg?v=1762159725",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-e-jersey",
+   "url": "/gear/ttbici/men-e-jersey/",
+   "name": "TTBICI e Line Classic Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$2,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc09581-3_color-deep_green_a.jpg?v=1762236370",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-e-thermal",
+   "url": "/gear/ttbici/men-e-thermal/",
+   "name": "TTBICI e Line Classic Thermal LS Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men_classic_thermal_ls_jersey_milky_blue_01.jpg?v=1768183352",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-e-tight",
+   "url": "/gear/ttbici/men-e-tight/",
+   "name": "TTBICI e Line Classic Thermal Tight",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,980"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men_classic_thermal_tights_limestone_01.jpg?v=1768184557",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-lt-bib",
+   "url": "/gear/ttbici/men-lt-bib/",
+   "name": "TTBICI a Line Lightweight Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05782-purple_1.jpg?v=1762159774",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-lt-jersey",
+   "url": "/gear/ttbici/men-lt-jersey/",
+   "name": "TTBICI a Line Lightweight Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05590.jpg?v=1762228379",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-lt-ls-team",
+   "url": "/gear/ttbici/men-lt-ls-team/",
+   "name": "TTBICI a Line Lightweight LS Team Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05748.jpg?v=1762228434",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-lt-ls",
+   "url": "/gear/ttbici/men-lt-ls/",
+   "name": "TTBICI a Line Lightweight LS Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05622.jpg?v=1762228425",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-lt-team",
+   "url": "/gear/ttbici/men-lt-team/",
+   "name": "TTBICI a Line Lightweight Team Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men-s-lightweight-team-jersey-mylar-pink01_1_2.jpg?v=1772785805",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-merino",
+   "url": "/gear/ttbici/men-merino/",
+   "name": "TTBICI a Line Tech Merino Base Layer",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$1,980"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men_tech_merino_base_layer_charcoal_01_1_1_1_1_1_1.jpg?v=1768181443",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-sg-bib",
+   "url": "/gear/ttbici/men-sg-bib/",
+   "name": "TTBICI a Line Stay Gold Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$5,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men_stay_gold_aero_bib_black_01.jpg?v=1772530336",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-sg-jersey",
+   "url": "/gear/ttbici/men-sg-jersey/",
+   "name": "TTBICI a Line Stay Gold Aero Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men_stay_gold_aero_jersey_black_01_jpg.jpg?v=1772530314",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-tdfsg-jersey",
+   "url": "/gear/ttbici/men-tdfsg-jersey/",
+   "name": "TTBICI ttbici x TDFSG Men's Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$2,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/men_jersey_black_1.jpg?v=1762228443",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "men-team-base",
+   "url": "/gear/ttbici/men-team-base/",
+   "name": "TTBICI a Line Team Base Layer",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$1,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05760_5.jpg?v=1761901597",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "unisex-gilet-black",
+   "url": "/gear/ttbici/unisex-gilet-black/",
+   "name": "TTBICI a Line Lightweight Gilet Black",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,280"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05799_1.jpg?v=1761814829",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "unisex-gilet",
+   "url": "/gear/ttbici/unisex-gilet/",
+   "name": "TTBICI a Line Lightweight Gilet Grey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,280"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05798_1.jpg?v=1761814838",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "unisex-jacket-black",
+   "url": "/gear/ttbici/unisex-jacket-black/",
+   "name": "TTBICI a Line Lightweight Jacket Black",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05803_1.jpg?v=1761635446",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "unisex-jacket",
+   "url": "/gear/ttbici/unisex-jacket/",
+   "name": "TTBICI a Line Lightweight Jacket Grey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05804_1.jpg?v=1761635455",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "unisex-tdfsg-tee",
+   "url": "/gear/ttbici/unisex-tdfsg-tee/",
+   "name": "TTBICI ttbici x TDFSG T-Shirt",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$1,480"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/green_t_shirt_green_1_1.jpg?v=1762245251",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "unisex-u-tee",
+   "url": "/gear/ttbici/unisex-u-tee/",
+   "name": "TTBICI u Line Tech T-shirt",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$1,980"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05548_5.jpg?v=1761813775",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-alt-ls-team",
+   "url": "/gear/ttbici/women-alt-ls-team/",
+   "name": "TTBICI a Line Altitude LS Team Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,980"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women-s-altitude-ls-team-jersey-mylar-silver01_1_1_1_1.jpg?v=1773026238",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-alt-ls",
+   "url": "/gear/ttbici/women-alt-ls/",
+   "name": "TTBICI a Line Altitude LS Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,680"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women-s-altitude-ls-jersey-lavender-purple01_1_1_1_1.jpg?v=1773026230",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-apex-bib",
+   "url": "/gear/ttbici/women-apex-bib/",
+   "name": "TTBICI a Line Apex Cargo Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$5,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women-s-apex-cargo-bib-shorts-off-white01_1_1_1_1.jpg?v=1773035804",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-cargo-bib",
+   "url": "/gear/ttbici/women-cargo-bib/",
+   "name": "TTBICI a Line Cargo Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$5,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05789_1.jpg",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-e-bib",
+   "url": "/gear/ttbici/women-e-bib/",
+   "name": "TTBICI e Line Classic Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,280"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc09545_8.jpg",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-e-jersey",
+   "url": "/gear/ttbici/women-e-jersey/",
+   "name": "TTBICI e Line Classic Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$2,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc09602-3_color-deep_green_a.jpg?v=1762226983",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-e-thermal",
+   "url": "/gear/ttbici/women-e-thermal/",
+   "name": "TTBICI e Line Classic Thermal LS Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women_classic_thermal_ls_jersey_milky_blue_01_4.jpg?v=1768188515",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-e-tight",
+   "url": "/gear/ttbici/women-e-tight/",
+   "name": "TTBICI e Line Classic Thermal Tight",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,980"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women_classic_thermal_tights_limestone_01.jpg?v=1768190541",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-lt-bib",
+   "url": "/gear/ttbici/women-lt-bib/",
+   "name": "TTBICI a Line Lightweight Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05784-purple_2.jpg",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-lt-jersey",
+   "url": "/gear/ttbici/women-lt-jersey/",
+   "name": "TTBICI a Line Lightweight Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05593-pink.jpg?v=1762227006",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-lt-ls-team",
+   "url": "/gear/ttbici/women-lt-ls-team/",
+   "name": "TTBICI a Line Lightweight LS Team Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05752.jpg?v=1762227014",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-lt-ls",
+   "url": "/gear/ttbici/women-lt-ls/",
+   "name": "TTBICI a Line Lightweight LS Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05627-pink.jpg?v=1762227054",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-lt-team",
+   "url": "/gear/ttbici/women-lt-team/",
+   "name": "TTBICI a Line Lightweight Team Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$3,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women-s-lightweight-team-jersey-mylar-pink01_1_1_1_1.jpg?v=1773026254",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-merino",
+   "url": "/gear/ttbici/women-merino/",
+   "name": "TTBICI a Line Tech Merino Base Layer",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$1,980"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women_tech_merino_base_layer_charcoal_01_1_1_1_1.jpg?v=1768196522",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-sg-bib",
+   "url": "/gear/ttbici/women-sg-bib/",
+   "name": "TTBICI a Line Stay Gold Bib Shorts",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$5,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women_stay_gold_aero_bib_black_01.jpg?v=1772592184",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-sg-jersey",
+   "url": "/gear/ttbici/women-sg-jersey/",
+   "name": "TTBICI a Line Stay Gold Aero Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$4,180"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/women_stay_gold_aero_jersey_01_black.jpg?v=1772592165",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-tdfsg-jersey",
+   "url": "/gear/ttbici/women-tdfsg-jersey/",
+   "name": "TTBICI ttbici x TDFSG Women's Jersey",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$2,880"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc_6985.jpg?v=1762227061",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "women-team-base",
+   "url": "/gear/ttbici/women-team-base/",
+   "name": "TTBICI a Line Team Base Layer",
+   "brand": "TTBICI",
+   "category": [
+    "人身部品"
+   ],
+   "price_text": [
+    "售價 NT$1,580"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0775/9714/7360/files/dsc05760_1.jpg?v=1761900693",
+   "source": "商品介紹與圖片來源：TTBICI 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "berd-sparrow",
+   "url": "/news/berd-sparrow/",
+   "name": "BERD Sparrow 碳纖輪組",
+   "brand": "BERD",
+   "category": [
+    "最新消息"
+   ],
+   "price_text": [
+    "特價 NT$69,120"
+   ],
+   "image": "https://tedbike.com.tw/img/6c6bc83fcb-1200.webp",
+   "source": "圖片與規格資料來源：BERD 品牌、馭捷單車選品；版權歸原權利人所有。"
+  },
+  {
+   "id": "qicycle-ef1",
+   "url": "/news/qicycle-ef1/",
+   "name": "騎記電輔車 EF1",
+   "brand": "QiCYCLE 騎記",
+   "category": [
+    "最新消息"
+   ],
+   "price_text": [
+    "驚喜價 NT$19,800"
+   ],
+   "image": "https://tedbike.com.tw/img/aee7762868-1200.webp",
+   "source": null
+  },
+  {
+   "id": "elitewheels-drive-50d-ii",
+   "url": "/parts/elitewheels-drive-50d-ii/",
+   "name": "Elitewheels Drive 50D II 碳纖輪組",
+   "brand": "Elitewheels",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$42,880"
+   ],
+   "image": "https://tedbike.com.tw/img/wheel-50d2-1.webp",
+   "source": "商品介紹與圖片來源：Elitewheels 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "elitewheels-drive-sl-58d-cs",
+   "url": "/parts/elitewheels-drive-sl-58d-cs/",
+   "name": "Elitewheels Drive SL 58D CS 碳纖輪組",
+   "brand": "Elitewheels",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$46,880"
+   ],
+   "image": "https://tedbike.com.tw/img/wheel-sl58-1.webp",
+   "source": "商品介紹與圖片來源：Elitewheels 官方網站。價格與現貨以店內為準。"
+  },
+  {
+   "id": "krex-ares-t1-40",
+   "url": "/parts/krex-ares-t1-40/",
+   "name": "KREX ARES T1（框高 40 mm） 公路車碳纖維輪組",
+   "brand": "KREX",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$35,800"
+   ],
+   "image": "https://www.krex.com.tw/uploads/products/20260703090137885.jpg",
+   "source": "商品介紹與圖片來源：KREX 官方網站。規格與價格以原廠公告及店內為準。"
+  },
+  {
+   "id": "krex-ares-t1-50",
+   "url": "/parts/krex-ares-t1-50/",
+   "name": "KREX ARES T1（框高 50 mm） 公路車碳纖維輪組",
+   "brand": "KREX",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$35,800"
+   ],
+   "image": "https://www.krex.com.tw/uploads/products/20260206071753326.jpg",
+   "source": "商品介紹與圖片來源：KREX 官方網站。規格與價格以原廠公告及店內為準。"
+  },
+  {
+   "id": "krex-kc150-se",
+   "url": "/parts/krex-kc150-se/",
+   "name": "KREX KC150 SE 公路車碳纖維輪組",
+   "brand": "KREX",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$23,800"
+   ],
+   "image": "https://www.krex.com.tw/uploads/products/20261201063001640.jpg",
+   "source": "商品介紹與圖片來源：KREX 官方網站。規格與價格以原廠公告及店內為準。"
+  },
+  {
+   "id": "krex-kc150",
+   "url": "/parts/krex-kc150/",
+   "name": "KREX KC150 公路車碳纖維輪組",
+   "brand": "KREX",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$31,800"
+   ],
+   "image": "https://www.krex.com.tw/uploads/products/20250312063953580.jpg",
+   "source": "商品介紹與圖片來源：KREX 官方網站。規格與價格以原廠公告及店內為準。"
+  },
+  {
+   "id": "maxxis-high-road-sl-tr",
+   "url": "/parts/maxxis-high-road-sl-tr/",
+   "name": "MAXXIS High Road SL TR 第二代",
+   "brand": "MAXXIS",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$1,650"
+   ],
+   "image": "https://www.maxxis.com/int/wp-content/uploads/sites/17/2025/05/high_road_sl_r3qt.jpg",
+   "source": "商品介紹與圖片來源：MAXXIS 官方網站、MAXXIS 台灣官方商城；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "maxxis-high-road-tanwall-tr",
+   "url": "/parts/maxxis-high-road-tanwall-tr/",
+   "name": "MAXXIS High Road 第三代 膚色邊 TR（無內胎）",
+   "brand": "MAXXIS",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$1,680"
+   ],
+   "image": "https://tedbike.com.tw/img/tire-hr-tw-1.webp",
+   "source": "商品介紹與圖片來源：MAXXIS 官方網站、MAXXIS 台灣官方商城；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "maxxis-high-road-tanwall",
+   "url": "/parts/maxxis-high-road-tanwall/",
+   "name": "MAXXIS High Road 第三代 膚色邊（內胎版）",
+   "brand": "MAXXIS",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$1,520"
+   ],
+   "image": "https://tedbike.com.tw/img/tire-hr-tw-1.webp",
+   "source": "商品介紹與圖片來源：MAXXIS 官方網站、MAXXIS 台灣官方商城；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "maxxis-high-road-tr",
+   "url": "/parts/maxxis-high-road-tr/",
+   "name": "MAXXIS High Road 第三代 TR（無內胎）",
+   "brand": "MAXXIS",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$1,550"
+   ],
+   "image": "https://www.maxxis.com/int/wp-content/uploads/sites/17/2025/05/high_road_rough-6_Camera_1.jpg",
+   "source": "商品介紹與圖片來源：MAXXIS 官方網站、MAXXIS 台灣官方商城；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "maxxis-high-road",
+   "url": "/parts/maxxis-high-road/",
+   "name": "MAXXIS High Road 第三代（內胎版）",
+   "brand": "MAXXIS",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$1,450"
+   ],
+   "image": "https://www.maxxis.com/int/wp-content/uploads/sites/17/2025/05/high_road_rough-6_Camera_1.jpg",
+   "source": "商品介紹與圖片來源：MAXXIS 官方網站、MAXXIS 台灣官方商城；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "michelin-power-cup-tlr-classic",
+   "url": "/parts/michelin-power-cup-tlr-classic/",
+   "name": "MICHELIN Power Cup TLR Classic（奶油色胎邊）",
+   "brand": "MICHELIN",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$2,500"
+   ],
+   "image": "https://tedbike.com.tw/img/tire-pc-classic-28.webp",
+   "source": "商品介紹與圖片來源：MICHELIN 官方網站；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "michelin-power-cup-tlr",
+   "url": "/parts/michelin-power-cup-tlr/",
+   "name": "MICHELIN Power Cup TLR（黑）",
+   "brand": "MICHELIN",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$2,400"
+   ],
+   "image": "https://dxm.contentcenter.michelin.com/api/wedia/dam/transform/b98rpyxf61b4q1kwcr6z36sp6a/bi-127_3528701764214_tire_michelin_power-cup-tlr_700-x-25c_a_main_1-30_nopad.webp?t=resize&height=900",
+   "source": "商品介紹與圖片來源：MICHELIN 官方網站；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "michelin-pro5",
+   "url": "/parts/michelin-pro5/",
+   "name": "MICHELIN Pro5（內胎版）",
+   "brand": "MICHELIN",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$1,500"
+   ],
+   "image": "https://dxm.contentcenter.michelin.com/api/wedia/dam/transform/b98rpyxf61b4qg6hjc1tzg6otc/bi-184_3528704782369_tire_michelin_pro-5_700-x-25c_a_main_1-30_nopad.webp?t=resize&height=900",
+   "source": "商品介紹與圖片來源：MICHELIN 官方網站；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "panaracer-agilest",
+   "url": "/parts/panaracer-agilest/",
+   "name": "Panaracer AGILEST 700×25C",
+   "brand": "Panaracer",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$2,400"
+   ],
+   "image": "https://tedbike.com.tw/img/tire-agilest-25.webp",
+   "source": "商品介紹與圖片來源：Panaracer 官方網站；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-eh510",
+   "url": "/parts/pd-eh510/",
+   "name": "SHIMANO PD-EH510 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$2,610"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/dmqsegatoufmj6bema2a_8f0c9f43-8986-4bd1-ad32-f580828142da.jpg?v=1796111468&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-es600",
+   "url": "/parts/pd-es600/",
+   "name": "SHIMANO PD-ES600 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$2,500"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/9267356/0/639299274613430000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-m9220",
+   "url": "/parts/pd-m9220/",
+   "name": "SHIMANO XTR PD-M9220 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$7,120"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11139935/0/639215218807530000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-r7000",
+   "url": "/parts/pd-r7000/",
+   "name": "SHIMANO 105 PD-R7000 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$4,170"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/9262765/0/639237923247330000?v=1",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-r8000",
+   "url": "/parts/pd-r8000/",
+   "name": "SHIMANO ULTEGRA PD-R8000 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$4,530"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/hrnwuwj516yaaobu1btc_a05e7703-40d5-4c00-b77b-ad42a8b21e0d.jpg?v=1796111612&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-r8200-e1",
+   "url": "/parts/pd-r8200-e1/",
+   "name": "SHIMANO ULTEGRA PD-R8200 長軸版 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$5,050"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/w2osf6lvpc2jrbnmkat1_b75426fc-1658-42cd-9892-00908d3240b2.jpg?v=1796111620&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-r8200",
+   "url": "/parts/pd-r8200/",
+   "name": "SHIMANO ULTEGRA PD-R8200 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$4,960"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/w2osf6lvpc2jrbnmkat1_b75426fc-1658-42cd-9892-00908d3240b2.jpg?v=1796111620&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-r9300-e1",
+   "url": "/parts/pd-r9300-e1/",
+   "name": "SHIMANO DURA-ACE PD-R9300 長軸版 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$8,400"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/tjgxdtib6le5dah9f2kp_5ae976e7-b66e-4ed3-a865-8614055e8a20.jpg?v=1796111636&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-r9300",
+   "url": "/parts/pd-r9300/",
+   "name": "SHIMANO DURA-ACE PD-R9300 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$8,300"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/tjgxdtib6le5dah9f2kp_5ae976e7-b66e-4ed3-a865-8614055e8a20.jpg?v=1796111636&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-t421",
+   "url": "/parts/pd-t421/",
+   "name": "SHIMANO PD-T421 CLICK'R 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$2,080"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/lhsed9rvy4t6w3hyfu5p_650b7ec1-b70f-4396-897c-add527b91265.jpg?v=1796111648&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "pd-t8000",
+   "url": "/parts/pd-t8000/",
+   "name": "SHIMANO DEORE XT PD-T8000 踏板",
+   "brand": "SHIMANO",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$3,520"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0279/2485/6904/files/nzvdcvjgnp3pua74b8yr_587a2ed3-a02d-4af3-82c3-f72aeb3550f9.jpg?v=1796111654&width=1200",
+   "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  }
+ ]
+}
