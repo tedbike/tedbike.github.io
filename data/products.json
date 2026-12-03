@@ -1680,6 +1680,201 @@
    ],
    "image": "https://tedbike.com.tw/img/x-2407ee16c6-1200.webp",
    "source": "商品介紹與圖片來源：KARMOR 官方型錄、Cycling FABRO 官方購物網。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-slendale-matte-black-smoke",
+   "url": "/gear/eyewear/slendale-matte-black-smoke/",
+   "name": "100% Slendale 運動太陽眼鏡 霧黑框・灰片",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$3,900"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP24_SLENDALE_60057-00002_3Q_4beef37b-4e99-4ff6-b396-3e06e7156762.jpg?v=1769051406",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-slendale-satin-storm-metallic-purple-mirror",
+   "url": "/gear/eyewear/slendale-satin-storm-metallic-purple-mirror/",
+   "name": "100% Slendale 運動太陽眼鏡 灰藍框・紫鍍膜",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$3,900"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP26_SLENDALE_60057-10017_3Q.jpg?v=1771451900",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-slendale-matte-chalk-purple-mirror",
+   "url": "/gear/eyewear/slendale-matte-chalk-purple-mirror/",
+   "name": "100% Slendale 運動太陽眼鏡 白框・紫鍍膜",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$3,900"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP25_SLENDALE_60057-00015_3Q.jpg?v=1769040676",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-hypercraft-gloss-black-photochromic",
+   "url": "/gear/eyewear/hypercraft-gloss-black-photochromic/",
+   "name": "100% Hypercraft 運動太陽眼鏡 亮黑・變色片",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$6,000"
+   ],
+   "image": "https://pro.100percent.com/cdn/shop/files/60000-00007-P_1.jpg?v=1728684026",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-hypercraft-grey-photochromic",
+   "url": "/gear/eyewear/hypercraft-grey-photochromic/",
+   "name": "100% Hypercraft 運動太陽眼鏡 灰框・變色片",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$6,000"
+   ],
+   "image": "https://tedbike.com.tw/img/eyewear-hypercraft-grey-photochromic.webp",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。此顏色官方網站目前未列出，照片為店內實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-s3-thibau-nys",
+   "url": "/gear/eyewear/s3-thibau-nys/",
+   "name": "100% S3 運動太陽眼鏡 Thibau Nys 限量版",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$5,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP26_S3_60005-10054_3Q.jpg?v=1773949951",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-korbin-matte-black-black-mirror",
+   "url": "/gear/eyewear/korbin-matte-black-black-mirror/",
+   "name": "100% Korbin 運動太陽眼鏡 黑框・黑鍍膜",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$5,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP25_KORBIN_60063-00011_3Q.jpg?v=1769043142",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-korbin-gloss-black-purple-mirror-photochromic",
+   "url": "/gear/eyewear/korbin-gloss-black-purple-mirror-photochromic/",
+   "name": "100% Korbin 運動太陽眼鏡 亮黑・紫鍍膜變色片",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$6,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/KORBIN_60063-10013_3Q.jpg?v=1784842674",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-speedcraft-rbh-gloss-blue-holographic",
+   "url": "/gear/eyewear/speedcraft-rbh-gloss-blue-holographic/",
+   "name": "100% Speedcraft 運動太陽眼鏡 紅牛車隊聯名",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$6,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP26_SPEEDCRAFT_60007-10074_3Q_RBH.jpg?v=1780345391",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-speedcraft-polished-translucent-clear-purple-mirror",
+   "url": "/gear/eyewear/speedcraft-polished-translucent-clear-purple-mirror/",
+   "name": "100% Speedcraft 運動太陽眼鏡 透明框・紫鍍膜",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$5,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP26_SPEEDCRAFT_60007-10084_3Q.jpg?v=1787591210",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-speedcraft-fdj-gloss-translucent-red-blue",
+   "url": "/gear/eyewear/speedcraft-fdj-gloss-translucent-red-blue/",
+   "name": "100% Speedcraft 運動太陽眼鏡 FDJ 車隊聯名",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$6,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SP26_SPEEDCRAFT_60007-10071_3Q_FDJ_47iojq.jpg?v=1780434140",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-speedcraft-polished-translucent-lavender",
+   "url": "/gear/eyewear/speedcraft-polished-translucent-lavender/",
+   "name": "100% Speedcraft 運動太陽眼鏡 透紫框・紫鍍膜",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$5,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/60007-00005-P_1.jpg?v=1769054311",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "100-speedcraft-polished-translucent-grey-rose-gold-photochromic",
+   "url": "/gear/eyewear/speedcraft-polished-translucent-grey-rose-gold-photochromic/",
+   "name": "100% Speedcraft 運動太陽眼鏡 透灰框・變色片",
+   "brand": "100%",
+   "category": [
+    "人身部品",
+    "眼鏡"
+   ],
+   "price_text": [
+    "售價 NT$6,500"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0042/0190/6234/files/SPEEDCRAFT_60007-00034_3Q.jpg?v=1784843075",
+   "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
   }
  ]
 }
