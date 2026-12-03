@@ -1548,6 +1548,48 @@
    ],
    "image": "https://tedbike.com.tw/img/x-20bba74e4d-1200.webp",
    "source": "商品介紹與圖片來源：SHIMANO 官方網站、SHIMANO 台灣總代理三司達（SUNSTAR）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "blub-graph",
+   "url": "/parts/blub-graph/",
+   "name": "BLUB Graph 石墨鏈條油 120 ml",
+   "brand": "BLUB",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$780"
+   ],
+   "image": "https://tedbike.com.tw/img/lube-blub.webp",
+   "source": "商品介紹來源：BLUB 官方商品說明；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "ceramicspeed-ufo-drip-all-conditions",
+   "url": "/parts/ceramicspeed-ufo-drip-all-conditions/",
+   "name": "CeramicSpeed UFO Drip All Conditions 鏈條蠟 100 ml",
+   "brand": "CeramicSpeed",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$900"
+   ],
+   "image": "https://tedbike.com.tw/img/lube-ufo.webp",
+   "source": "商品介紹來源：CeramicSpeed 官方網站；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "absoluteblack-graphenwax-2",
+   "url": "/parts/absoluteblack-graphenwax-2/",
+   "name": "absoluteBLACK GRAPHENwax 2.0 石墨烯熱熔鏈條蠟 325 g",
+   "brand": "absoluteBLACK",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$1,180"
+   ],
+   "image": "https://tedbike.com.tw/img/lube-graphenwax.webp",
+   "source": "商品介紹來源：absoluteBLACK 官方網站與包裝標示；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
   }
  ]
 }
