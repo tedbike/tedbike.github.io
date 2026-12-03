@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """把外連商品圖片下載回自家網站（img/x-*.webp），並改寫全站連結。
 
-由 GitHub Actions 執行（2026-12-03 眼鏡多角度圖）（.github/workflows/localize-images.yml），因為需要對外網路。
+由 GitHub Actions 執行（2026-12-03 Vision 換圖）��需要對外網路。
 下載失敗的圖片保留原外連，列在 tools/localize_report.txt。
 """
 import glob
