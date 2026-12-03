@@ -1214,6 +1214,20 @@
    "source": "商品介紹與圖片來源：KREX 官方網站。規格與價格以原廠公告及店內為準。"
   },
   {
+   "id": "pertual-avro-rise",
+   "url": "/parts/pertual-avro-rise/",
+   "name": "Pertual AVRO Rise 碳纖維抬升式一體把",
+   "brand": "Pertual",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$13,600"
+   ],
+   "image": "https://img.shoplineapp.com/media/image_clips/6a6717bf821ab4b7bfb78b65/original.jpg?1785141181=&owner_id=5c1700640856870001cc3085",
+   "source": "商品介紹與圖片來源：台灣代理商 Chrisus Sport 商品頁。價格以店內為準。"
+  },
+  {
    "id": "krex-kc150-se",
    "url": "/parts/krex-kc150-se/",
    "name": "KREX KC150 SE 公路車碳纖維輪組",
