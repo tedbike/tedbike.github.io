@@ -18,7 +18,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://tedbike.com.tw"
-HOSTS = r"(?:cdn\.shopify\.com|www\.no6\.racing|www\.krex\.com\.tw|cdn-general\.cybassets\.com|img\.91app\.com|www\.maxxis\.com|dxm\.contentcenter\.michelin\.com|embed\.widencdn\.net|panaracer\.com)"
+HOSTS = r"(?:cdn\.shopify\.com|shop\.visiontechusa\.com|www\.no6\.racing|www\.krex\.com\.tw|cdn-general\.cybassets\.com|img\.91app\.com|www\.maxxis\.com|dxm\.contentcenter\.michelin\.com|embed\.widencdn\.net|panaracer\.com)"
 URL = re.compile(r"https?://" + HOSTS + r"/[^\"\s,)'<>]+")
 WIDTHS = (600, 1200)
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
