@@ -2065,6 +2065,36 @@
    ],
    "image": "https://tedbike.com.tw/img/x-126088544b-1200.webp",
    "source": "商品介紹與圖片來源：100% 官方網站（100percent.com）。價格與現貨以店內為準。"
+  },
+  {
+   "id": "besv-psf2",
+   "url": "/bikes/besv-psf2/",
+   "name": "BESV PSF2 智慧動能電動折疊車",
+   "brand": "BESV",
+   "category": [
+    "車款總覽",
+    "電輔車"
+   ],
+   "price_text": [
+    "建議售價 NT$69,800"
+   ],
+   "image": "https://www.besv.com.tw/images/279684",
+   "source": "商品資料與圖片：BESV 台灣官方網站。實際庫存與價格以店內為準。"
+  },
+  {
+   "id": "besv-psa2",
+   "url": "/bikes/besv-psa2/",
+   "name": "BESV PSA2 小徑運動電輔車",
+   "brand": "BESV",
+   "category": [
+    "車款總覽",
+    "電輔車"
+   ],
+   "price_text": [
+    "建議售價 NT$50,800"
+   ],
+   "image": "https://www.besv.com.tw/images/279668",
+   "source": "商品資料與圖片：BESV 台灣官方網站。實際庫存與價格以店內為準。"
   }
  ]
 }
