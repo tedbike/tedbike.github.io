@@ -154,6 +154,21 @@
    "source": "規格資料與圖片來源：Wilier 官方網站。實際規格、配置與價格以店內報價為準。"
   },
   {
+   "id": "qicycle-ef1",
+   "url": "/bikes/qicycle-ef1/",
+   "name": "騎記 QiCYCLE EF1 電動輔助折疊車",
+   "brand": "騎記 QiCYCLE",
+   "category": [
+    "車款總覽",
+    "電輔車"
+   ],
+   "price_text": [
+    "驚喜價 NT$19,800"
+   ],
+   "image": "https://tedbike.com.tw/img/aee7762868-1200.webp",
+   "source": "商品資料與圖片：鐵德鐵馬到貨資訊。實際庫存與價格以店內為準。"
+  },
+  {
    "id": "men-atk-bib-grey",
    "url": "/gear/je22/men-atk-bib-grey/",
    "name": "JE22 ATK HexCore™ 3D Bib Shorts Light Grey",
