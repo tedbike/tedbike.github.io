@@ -105,6 +105,8 @@ def main(check=False):
                 chunk = chunk.replace(f'<p class="pbig">{html.escape(o, quote=False)}</p>',
                                       f'<p class="pbig">{html.escape(n, quote=False)}</p>')
             chunk = re.sub(r'(<dt>(?:售價|參考售價)</dt><dd>)([^<]*)', lambda m: m.group(1) + swap(m.group(2), mp), chunk)
+            chunk = re.sub(r'(<title>)([^<]*)', lambda m: m.group(1) + swap(m.group(2), mp), chunk)
+            chunk = re.sub(r'(<meta property="og:title" content=")([^"]*)', lambda m: m.group(1) + swap(m.group(2), mp), chunk)
             chunk = re.sub(r'(<meta (?:name="description"|property="og:description") content=")([^"]*)',
                            lambda m: m.group(1) + swap(m.group(2), mp), chunk)
             for o, n in mp.items():

@@ -169,6 +169,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
  .hero h1{font-size:clamp(56px,5vw,80px)}.hero h2{font-size:clamp(28px,2.4vw,36px);margin-bottom:12px}.hero p{max-width:28em}
 }
 
+/* hero v3 (2026-12-04): desktop only. Container 1320→1480 (+12%, header/sections follow --px), grid 35/65,
+   dedicated cropped + brightened bike image (img/hero-wilier-desk.webp, 946×717, bike ≈94% of its width) shown with contain,
+   capped at 860px so the bike is ≈+20–25% vs v2 at every width; never cropped, centred in its column. Mobile rules untouched. */
+@media(min-width:1000px){
+ :root{--px:max(28px,calc((100% - 1480px)/2))}
+ .hero{grid-template-columns:minmax(0,35fr) minmax(0,65fr);column-gap:clamp(24px,2.6vw,52px)}
+ .hero>picture{display:flex;align-items:center;justify-content:center;-webkit-mask-image:none;mask-image:none}
+ .hero>picture img{width:min(100%,860px);height:auto;max-height:100%;object-fit:contain;object-position:50% 50%;animation:none;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 3%,#000 97%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 9%,#000 91%,transparent 100%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 3%,#000 97%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 9%,#000 91%,transparent 100%);mask-composite:intersect}
+ .hero h1{font-size:clamp(60px,5.2vw,84px)}.hero .zh{font-size:24px}.hero .tg{font-size:14px;margin-top:12px}
+ .hero h2{font-size:clamp(30px,2.6vw,40px);margin-bottom:14px}.hero p{font-size:clamp(17px,1.1vw,18.5px);max-width:30em;word-break:keep-all;overflow-wrap:anywhere}
+ .hero .bt{gap:14px;margin-top:30px}.hero .btn{padding:16px 30px;font-size:16.5px;letter-spacing:.04em}
+}
+
 /* fitting process */
 .fx{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:0}.fx li{padding:14px 0 14px 30px;border-top:1px solid var(--ln);position:relative;font-size:15px;line-height:1.8}.fx li:before{content:"";position:absolute;left:4px;top:22px;width:12px;height:7px;border-left:2px solid var(--cu);border-bottom:2px solid var(--cu);transform:rotate(-45deg)}.fx b{color:var(--nv)}
 .fw{list-style:none;padding:0;margin:14px 0 0}.fw li{padding:8px 0 8px 18px;position:relative;font-size:15px}.fw li:before{content:"";position:absolute;left:2px;top:19px;width:6px;height:6px;border-radius:50%;background:var(--cu)}
