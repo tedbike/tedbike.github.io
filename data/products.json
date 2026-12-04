@@ -1214,6 +1214,76 @@
    "source": "商品介紹與圖片來源：KREX 官方網站。規格與價格以原廠公告及店內為準。"
   },
   {
+   "id": "hammerhead-karoo-force",
+   "url": "/parts/hammerhead-karoo-force/",
+   "name": "Hammerhead Karoo GPS 碼錶 SRAM Force 限量版",
+   "brand": "Hammerhead",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$15,990"
+   ],
+   "image": "https://tedbike.com.tw/img/x-7937a962ef-1200.webp",
+   "source": "商品介紹與圖片來源：SRAM／Hammerhead 官方網站與台灣經銷商品頁；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
+   "id": "bryton-rider-s510t",
+   "url": "/parts/bryton-rider-s510t/",
+   "name": "Bryton Rider S510T GPS 碼錶 全配版（含心跳、踏頻、速度感測器）",
+   "brand": "Bryton",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$10,490"
+   ],
+   "image": "https://tedbike.com.tw/img/x-4e773b3638-1200.webp",
+   "source": "商品介紹與圖片來源：Bryton 官方資料與台灣經銷商品頁；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
+   "id": "igpsport-bsc100max",
+   "url": "/parts/igpsport-bsc100max/",
+   "name": "iGPSPORT BSC100Max GPS 碼錶",
+   "brand": "iGPSPORT",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$1,690"
+   ],
+   "image": "https://tedbike.com.tw/img/x-c7fff1de68-1200.webp",
+   "source": "商品介紹與圖片來源：iGPSPORT 官方產品資料與經銷商品頁；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
+   "id": "stage-gps-computer",
+   "url": "/parts/stage-gps-computer/",
+   "name": "STAGE GPS 自行車碼錶",
+   "brand": "STAGE",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$989"
+   ],
+   "image": "https://tedbike.com.tw/img/stage-gps-shop-1200.webp",
+   "source": "商品介紹來源：台灣經銷商品頁；商品照片由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
+   "id": "cycplus-as2-pro",
+   "url": "/parts/cycplus-as2-pro/",
+   "name": "CYCPLUS AS2 Pro 電動打氣機",
+   "brand": "CYCPLUS",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$3,280"
+   ],
+   "image": "https://tedbike.com.tw/img/x-90334774f4-1200.webp",
+   "source": "商品介紹與圖片來源：CYCPLUS 官方網站；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
    "id": "vision-metron-5d-acr-evo",
    "url": "/parts/vision-metron-5d-acr-evo/",
    "name": "Vision Metron 5D ACR EVO 碳纖維空力一體把",
