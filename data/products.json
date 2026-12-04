@@ -1,6 +1,6 @@
 {
  "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "products": [
   {
    "id": "cannondale-supersix-evo-himod",
@@ -1680,6 +1680,66 @@
    ],
    "image": "https://tedbike.com.tw/img/x-2407ee16c6-1200.webp",
    "source": "商品介紹與圖片來源：KARMOR 官方型錄、Cycling FABRO 官方購物網。價格與現貨以店內為準。"
+  },
+  {
+   "id": "sunrimoon-s42-michael-starry-black",
+   "url": "/gear/helmets/sunrimoon-s42-michael-starry-black/",
+   "name": "SUNRIMOON 森瑞夢 S42 Michael 公路安全帽 星辰黑",
+   "brand": "SUNRIMOON",
+   "category": [
+    "人身部品",
+    "安全帽"
+   ],
+   "price_text": [
+    "售價 NT$2,680"
+   ],
+   "image": "https://tedbike.com.tw/img/x-c9f7401f5f-1200.webp",
+   "source": "商品介紹與圖片來源：SUNRIMOON 森瑞夢官方網站；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
+   "id": "sunrimoon-s42-michael-snow-charm",
+   "url": "/gear/helmets/sunrimoon-s42-michael-snow-charm/",
+   "name": "SUNRIMOON 森瑞夢 S42 Michael 公路安全帽 雪魅白",
+   "brand": "SUNRIMOON",
+   "category": [
+    "人身部品",
+    "安全帽"
+   ],
+   "price_text": [
+    "售價 NT$2,680"
+   ],
+   "image": "https://tedbike.com.tw/img/x-5fbef43d6e-1200.webp",
+   "source": "商品介紹與圖片來源：SUNRIMOON 森瑞夢官方網站；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
+   "id": "sunrimoon-s42-michael-night-elf",
+   "url": "/gear/helmets/sunrimoon-s42-michael-night-elf/",
+   "name": "SUNRIMOON 森瑞夢 S42 Michael 公路安全帽 暗夜精靈",
+   "brand": "SUNRIMOON",
+   "category": [
+    "人身部品",
+    "安全帽"
+   ],
+   "price_text": [
+    "售價 NT$2,680"
+   ],
+   "image": "https://tedbike.com.tw/img/x-e133a1297d-1200.webp",
+   "source": "商品介紹與圖片來源：SUNRIMOON 森瑞夢官方網站；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
+  },
+  {
+   "id": "sunrimoon-s42-michael-peacock-blue",
+   "url": "/gear/helmets/sunrimoon-s42-michael-peacock-blue/",
+   "name": "SUNRIMOON 森瑞夢 S42 Michael 公路安全帽 孔雀藍",
+   "brand": "SUNRIMOON",
+   "category": [
+    "人身部品",
+    "安全帽"
+   ],
+   "price_text": [
+    "售價 NT$2,680"
+   ],
+   "image": "https://tedbike.com.tw/img/x-92b8d7ea2a-1200.webp",
+   "source": "商品介紹與圖片來源：SUNRIMOON 森瑞夢官方網站；店內實拍由鐵德鐵馬拍攝。價格與現貨以店內為準。"
   },
   {
    "id": "100-slendale-matte-black-smoke",
