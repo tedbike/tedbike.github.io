@@ -1,6 +1,6 @@
 {
  "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "products": [
   {
    "id": "cannondale-supersix-evo-himod",
@@ -2095,6 +2095,34 @@
    ],
    "image": "https://tedbike.com.tw/img/x-9359778661-1200.webp",
    "source": "商品資料與圖片：BESV 台灣官方網站。實際庫存與價格以店內為準。"
+  },
+  {
+   "id": "chamois-buttr-anti-chafe",
+   "url": "/parts/chamois-buttr-anti-chafe/",
+   "name": "Chamois Butt'r 防磨擦霜 235 ml",
+   "brand": "Chamois Butt'r",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$780"
+   ],
+   "image": "https://images.bike24.com/media/510/i/mb/4c/92/1c/chamois-buttr-original-anti-chafe-235ml-1-1954829.jpg",
+   "source": "商品介紹來源：Chamois Butt'r 官方網站與各國經銷通路商品資料；商品圖來源：BIKE24；「店內現貨」照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "blact-honey-lemon-gel",
+   "url": "/parts/blact-honey-lemon-gel/",
+   "name": "BLACT 蜂蜜檸檬電解質果膠（10 條入）",
+   "brand": "BLACT 堡醫師黑科技",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$1,200"
+   ],
+   "image": "https://img.blact.co/gel-p2/01.webp",
+   "source": "商品介紹、營養標示與官方圖來源：BLACT 堡醫師黑科技官方網站；「店內現貨」照片為鐵德鐵馬實拍。完整標示以實際包裝為準，價格與現貨以店內為準。"
   }
  ]
 }
