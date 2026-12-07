@@ -9,6 +9,17 @@
 - 提交前執行 `python3 tools/sync.py --check`，必須顯示「檢查通過」。
 - 新增商品時：先建立商品頁，再把商品加進 products.json 與 search.json，最後跑 `--check`。
 
+## 最新消息：唯一資料來源
+
+- 新增消息：先建立 `news/<id>/index.html`，再在 `data/news.json` 加一筆（實際發布日期、分類、標題、banner 短標題、摘要、主圖、fit），執行 `python3 tools/news.py`。
+- 會自動同步：首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、`/news/` 列表、NewsArticle JSON-LD、og:image、search.json（消息、文章、服務頁）、sitemap。
+- 不要手動改首頁公告或最新消息區塊。提交前執行 `python3 tools/news.py --check`。
+- 新增專業文章後也執行一次 `tools/news.py`，文章會加入站內搜尋。
+
+## 設計規範
+
+- 色彩、字級、斷點、元件、圖片比例見 `docs/DESIGN-SYSTEM.md`；資料欄位與功能評估見 `docs/PRODUCT-DATA.md`。
+
 ## 其他規則
 
 - 改 `assets/style.css` 後，所有 HTML 的 `style.css?v=N` 要一起加 1（快取更新）。

@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /tests/
+Disallow: /docs/
+Disallow: /tools/
 
 Sitemap: https://tedbike.com.tw/sitemap.xml

@@ -1,0 +1,56 @@
+{
+ "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。",
+ "items": [
+  {
+   "id": "lava-dapeng-2026",
+   "title": "10 年後重返鐵人賽場｜鐵德完賽 LAVA 大鵬灣 50.3",
+   "banner": "鐵德 10 年後重返鐵人賽，完賽 LAVA 大鵬灣",
+   "category": "店內動態",
+   "date": "2026-12-07",
+   "summary": "18 年服務職業選手，這次親身下海；關門前 3 分鐘進站，完賽成功。附完賽影片。",
+   "image": "/img/lava-dapeng-2026-poster.jpg",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
+   "id": "colnago-y1rs-2027-team-livery",
+   "title": "新色曝光｜Colnago Y1Rs 2027 車隊版塗裝 Dark Matter",
+   "banner": "Colnago Y1Rs 2027 車隊版塗裝曝光",
+   "category": "新色曝光",
+   "date": "2026-12-04",
+   "summary": "UAE 車隊 2027 賽季用車塗裝；車架組 NT$256,000（暫訂），已開放預訂。",
+   "image": "/img/y1rs-2027-dark-matter-1200.webp",
+   "fit": "cover"
+  },
+  {
+   "id": "shimano-spd-slr-rc910-rc810",
+   "title": "新產品到貨｜SHIMANO SPD-SLR 卡踏系統與 RC910、RC810 車鞋",
+   "banner": "SHIMANO SPD-SLR 新品到貨",
+   "category": "新產品到貨",
+   "date": "2026-12-01",
+   "summary": "RC910 NT$13,400、RC810 NT$10,200、DURA-ACE R9300 SPD-SLR 踏板 NT$8,300；40～46 號現貨。",
+   "image": "/img/0549112688-1200.webp",
+   "fit": "contain"
+  },
+  {
+   "id": "qicycle-ef1",
+   "title": "到貨通知｜騎記電輔車 EF1",
+   "banner": "到貨通知｜騎記電輔車 EF1",
+   "category": "到貨通知",
+   "date": "2026-11-30",
+   "summary": "每台原價 NT$26,800，驚喜價 NT$19,800；可加價購三件組 NT$899。",
+   "image": "/img/aee7762868-1200.webp",
+   "fit": "contain"
+  },
+  {
+   "id": "berd-sparrow",
+   "title": "新產品介紹｜BERD Sparrow 超輕量碳纖輪組",
+   "banner": "BERD Sparrow 超輕量碳纖輪組",
+   "category": "新產品介紹",
+   "date": "2026-11-27",
+   "summary": "建議售價 NT$76,800，特價 NT$69,120。",
+   "image": "/img/6c6bc83fcb-1200.webp",
+   "fit": "contain"
+  }
+ ]
+}

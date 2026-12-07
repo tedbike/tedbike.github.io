@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""TEDBIKE 最新消息與內容頁同步工具
+
+data/news.json 是最新消息的唯一資料來源。新增或修改消息後執行：
+
+    python3 tools/news.py          # 同步
+    python3 tools/news.py --check  # 只檢查（網頁與資料不一致時回傳錯誤）
+
+同步範圍：
+  1. 首頁頂部公告輪播（最新 3 則）
+  2. 首頁「最新消息」區塊（最新 3 則，含圖片、分類與日期）
+  3. /news/ 列表（全部，依日期新到舊）
+  4. 各消息頁：缺少 NewsArticle 結構化資料時補上；og:image 若仍是預設圖則改為消息主圖
+  5. sitemap.xml：消息頁不存在時新增；只有實際變動的頁面才更新 lastmod
+  6. search.json：消息、專業文章與服務頁（t 欄位）重新產生；商品條目不動，價格仍由 sync.py 管理
+"""
+import datetime
+import glob
+import html
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://tedbike.com.tw"
+NEW_DAYS = 14  # 與最新一則相差 14 天內標示 NEW
+E = lambda s: html.escape(s, quote=True)
+
+
+def rd(p):
+    with open(os.path.join(ROOT, p), encoding="utf-8") as f:
+        return f.read()
+
+
+def wr(p, s):
+    with open(os.path.join(ROOT, p), "w", encoding="utf-8") as f:
+        f.write(s)
+
+
+def thumb(it, sizes):
+    img = it["image"]
+    m = re.match(r"(/img/.+)-1200\.webp$", img)
+    srcset = ""
+    if m and os.path.exists(os.path.join(ROOT, m.group(1).lstrip("/") + "-640.webp")):
+        srcset = f' srcset="{m.group(1)}-640.webp 640w, {img} 1200w" sizes="{sizes}"'
+    if it.get("fit") == "cover":
+        pos = f' style="object-position:{it["pos"]}"' if it.get("pos") else ""
+        return f'<div class="ph"><img src="{img}"{srcset} loading="lazy" decoding="async" class="dk"{pos} alt=""></div>'
+    return f'<div class="ph wb"><img src="{img}"{srcset} loading="lazy" decoding="async" class="wb" alt=""></div>'
+
+
+def banner(items):
+    newest = datetime.date.fromisoformat(items[0]["date"])
+    links = []
+    for i, it in enumerate(items[:3]):
+        fresh = (newest - datetime.date.fromisoformat(it["date"])).days <= NEW_DAYS
+        badge = "NEW" if fresh else "消息"
+        cls = "nw n2" if i == 2 else "nw"
+        links.append(f'<a class="{cls}" href="/news/{it["id"]}/"><span class="nb">{badge}</span><span class="nt">{E(it["banner"])}</span><span class="na" aria-hidden="true">›</span></a>')
+    dots = "".join('<i class="on"></i>' if i == 0 else "<i></i>" for i in range(len(links)))
+    return ('<div class="nwc" role="region" aria-roledescription="carousel" aria-label="最新消息公告">'
+            f'<div class="nws" tabindex="-1">{"".join(links)}</div>'
+            f'<div class="nwd"><span aria-hidden="true">{dots}</span>'
+            '<button type="button" class="nwp" aria-label="暫停公告輪播" aria-pressed="false"></button></div></div>')
+
+
+def home_block(items):
+    cards = []
+    for it in items[:3]:
+        cards.append(f'<a class="card" href="/news/{it["id"]}/">{thumb(it, "(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw")}'
+                     f'<div class="cb"><div class="yr">{E(it["category"])}｜<time datetime="{it["date"]}">{it["date"]}</time></div>'
+                     f'<h3>{E(it["title"].split("｜")[-1] if it["title"].startswith(it["category"]) else it["title"])}</h3>'
+                     f'<p>{E(it["summary"])}</p><span class="go">查看詳情 ›</span></div></a>')
+    return ('<section class="sec"><div class="shd"><h2>最新消息</h2><a class="more" href="/news/">更多消息</a></div><div class="grid c3 nwg">\n'
+            + "\n".join(cards) + "</div></section>")
+
+
+def news_list(items):
+    li = []
+    for it in items:
+        li.append(f'<li><a href="/news/{it["id"]}/">{thumb(it, "160px")}<span class="nlt">'
+                  f'<span class="yr">{E(it["category"])}｜<time datetime="{it["date"]}">{it["date"]}</time></span>'
+                  f'<b>{E(it["title"])}</b><span class="nls">{E(it["summary"])}</span></span></a></li>')
+    return '<ul class="nlist">' + "".join(li) + "</ul>"
+
+
+def article_ld(it, page):
+    return json.dumps({
+        "@context": "https://schema.org", "@type": "NewsArticle",
+        "headline": it["title"], "description": it["summary"],
+        "datePublished": it["date"], "dateModified": it.get("updated", it["date"]),
+        "image": [SITE + it["image"]],
+        "author": {"@type": "Person", "name": "陳彥霖"},
+        "publisher": {"@id": SITE + "/#store"},
+        "mainEntityOfPage": SITE + f"/news/{it['id']}/",
+    }, ensure_ascii=False, separators=(",", ":"))
+
+
+def meta(s, prop):
+    m = re.search(rf'<meta (?:name|property)="{prop}" content="([^"]*)"', s)
+    return html.unescape(m.group(1)) if m else ""
+
+
+def page_entries(items):
+    """search.json entries for news, articles and service/info pages."""
+    out = []
+    for it in items:
+        out.append({"n": it["title"], "u": f"/news/{it['id']}/", "p": "", "i": it["image"], "c": "最新消息",
+                    "b": "", "d": it["summary"], "x": it["category"] + " 消息 新聞 公告", "k": 0, "t": "news"})
+    for f in sorted(glob.glob("articles/*/index.html", root_dir=ROOT)):
+        s = rd(f)
+        title = re.search(r"<title>([^<｜]+)", s).group(1).strip()
+        img = meta(s, "og:image").replace(SITE, "")
+        out.append({"n": html.unescape(title), "u": "/" + f[:-10], "p": "", "i": img, "c": "專業文章",
+                    "b": "", "d": meta(s, "description"), "x": "文章 知識 Fitting 騎姿", "k": 0, "t": "article"})
+    pages = [("fitting/index.html", "專業 Bike Fitting", "Fitting", "Fitting 騎姿 調整 座墊 Velogicfit 3D 動態分析 車架尺寸 預約"),
+             ("services/index.html", "維修、組裝與調校", "服務", "維修 保養 組裝 調校 變速 煞車 Shimano SSC SRAM Campagnolo"),
+             ("about/index.html", "關於我們", "關於我們", "品牌故事 鐵德 Ted 陳彥霖 李牧鴻"),
+             ("contact/index.html", "門市資訊與預約", "聯絡", "地址 電話 營業時間 交通 停車 預約 彰化")]
+    for f, n, c, x in pages:
+        s = rd(f)
+        out.append({"n": n, "u": "/" + f[:-10], "p": "", "i": meta(s, "og:image").replace(SITE, ""), "c": c,
+                    "b": "", "d": meta(s, "description"), "x": x, "k": 0, "t": "page"})
+    return out
+
+
+def main(check=False):
+    items = sorted(json.loads(rd("data/news.json"))["items"], key=lambda x: x["date"], reverse=True)
+    errors, files = [], {}
+
+    def get(p):
+        if p not in files:
+            files[p] = rd(p)
+        return files[p]
+
+    for it in items:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", it["date"]):
+            errors.append(f"{it['id']}: date 格式錯誤")
+        if not os.path.exists(os.path.join(ROOT, f"news/{it['id']}/index.html")):
+            errors.append(f"{it['id']}: 找不到 news/{it['id']}/index.html")
+        if not os.path.exists(os.path.join(ROOT, it["image"].lstrip("/"))):
+            errors.append(f"{it['id']}: 找不到圖片 {it['image']}")
+    if errors:
+        print("\n".join(errors)); return 1
+
+    # 1-2 home
+    s = get("index.html")
+    s = re.sub(r'<div class="nwc".*?</button></div></div>|<div class="nwc".*?<div class="nwd"[^>]*>(?:<i[^>]*></i>)*</div></div>',
+               lambda m: banner(items), s, count=1, flags=re.S)
+    s = re.sub(r'<section class="sec"><div class="shd"><h2>最新消息</h2>.*?</section>', lambda m: home_block(items), s, count=1, flags=re.S)
+    files["index.html"] = s
+
+    # 3 list
+    files["news/index.html"] = re.sub(r'<ul class="(?:alist|nlist)">.*?</ul>', lambda m: news_list(items), get("news/index.html"), count=1, flags=re.S)
+
+    # 4 article pages
+    for it in items:
+        p = f"news/{it['id']}/index.html"
+        t = get(p)
+        if '"@type":"NewsArticle"' not in t:
+            t = t.replace("</head>", f'<script type="application/ld+json">{article_ld(it, t)}</script>\n</head>', 1)
+        t = t.replace(f'property="og:image" content="{SITE}/img/og-home.jpg"', f'property="og:image" content="{SITE}{it["image"]}"')
+        files[p] = t
+
+    changed = [p for p, t in files.items() if t != rd(p)]
+
+    # 5 sitemap
+    sm = rd("sitemap.xml")
+    sm_new = sm
+    for it in items:
+        loc = f"{SITE}/news/{it['id']}/"
+        if f"<loc>{loc}</loc>" not in sm_new:
+            sm_new = sm_new.replace("</urlset>", f"<url><loc>{loc}</loc><lastmod>{it['date']}</lastmod></url>\n</urlset>")
+    if not check:
+        today = datetime.date.today().isoformat()
+        for p in changed:
+            loc = SITE + "/" + (p[:-10] if p.endswith("index.html") else p)
+            sm_new = re.sub(rf"(<loc>{re.escape(loc)}</loc><lastmod>)[^<]*", rf"\g<1>{today}", sm_new)
+
+    # 6 search
+    search = json.loads(rd("search.json"))
+    search_new = [e for e in search if "t" not in e] + page_entries(items)
+    search_changed = search_new != search
+
+    if check:
+        bad = changed + (["sitemap.xml"] if sm_new != sm else []) + (["search.json"] if search_changed else [])
+        if bad:
+            print("最新消息與網頁不一致，請執行 python3 tools/news.py：", ", ".join(bad)); return 1
+        print(f"檢查通過：{len(items)} 則最新消息，首頁、列表、搜尋與 sitemap 一致"); return 0
+
+    for p in changed:
+        wr(p, files[p])
+    if sm_new != sm:
+        wr("sitemap.xml", sm_new)
+    if search_changed:
+        wr("search.json", json.dumps(search_new, ensure_ascii=False, separators=(",", ":")))
+    print(f"同步完成：更新 {len(changed)} 個頁面" + ("、search.json" if search_changed else "") + ("、sitemap.xml" if sm_new != sm else ""))
+    for p in changed:
+        print("  ", p)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(check="--check" in sys.argv))
