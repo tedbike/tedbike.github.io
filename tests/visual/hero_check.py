@@ -47,6 +47,7 @@ try:
         for w, h in DESKTOP + MOBILE:
             pg = br.new_page(viewport={"width": w, "height": h}, reduced_motion="reduce")
             pg.route("**/*googletagmanager*", lambda r: r.abort())
+            pg.route("**/*cloudflareinsights*", lambda r: r.abort())
             pg.goto(f"http://127.0.0.1:{PORT}/", wait_until="networkidle")
             pg.wait_for_timeout(300)
             m = pg.evaluate(JS, BOX)
