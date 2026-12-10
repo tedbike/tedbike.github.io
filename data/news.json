@@ -2,6 +2,17 @@
  "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。",
  "items": [
   {
+   "id": "xlab-ad9-delivery",
+   "title": "交車實錄｜6.965kg 的空力猛獸：X-LAB AD9 客訂新車",
+   "banner": "交車實錄｜X-LAB AD9 整車 6.965kg",
+   "category": "交車實錄",
+   "date": "2026-12-10",
+   "summary": "L 尺寸、No.6 輪組 52／58、SRAM Force E1，完整配置整車 6.965kg；車主已預約 3D 動態 Fitting。",
+   "image": "/img/xlab-ad9-delivery-01-1200.webp",
+   "fit": "cover",
+   "pos": "30% 70%"
+  },
+  {
    "id": "wilier-filante-slr-id2-delivery",
    "title": "交車實錄｜Wilier Filante SLR ID2：當公路車也有藝術品等級",
    "banner": "交車實錄｜Wilier Filante SLR ID2",
