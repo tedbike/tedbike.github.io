@@ -210,3 +210,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .sre{margin:0 0 22px;padding:18px 20px;border:1px solid var(--ln);background:var(--iv)}.sre p{font-size:15px;line-height:1.8}.sre a{text-decoration:underline}
 .sre .sre-l{margin-top:10px}.sre .sre-l a{display:inline-block;margin:6px 14px 0 0;text-decoration:none;font-weight:700;color:var(--nv);border-bottom:1px solid var(--cu)}
 .nw,.nw .nt{min-width:0}
+/* 首頁手機版排列（<1000px）：Hero → 最新消息 → Fitting → 四大品牌 → 主打車款 → 來店看車；桌機版維持 HTML 原順序 */
+@media(max-width:999px){main.home{display:flex;flex-direction:column}main.home>*{min-width:0}main.home>.sec{order:1}main.home>.hm-fit{order:2}main.home>.hm-b{order:3}main.home>.hm-f{order:4}main.home>.hm-s{order:5;background:var(--iv)}}
