@@ -26,6 +26,6 @@
 - 首頁 Hero 桌機版（≥1000px）以 style.css 的 `hero v3` 區塊為準：容器最大寬 1480px（`--px` 桌機版覆寫，Header 與各區塊同步對齊）、文字 35／圖片 65 Grid、桌機專用圖 `img/hero-wilier-desk.webp`（已裁切並提亮的車身圖，object-fit: contain，最寬 860px，不得裁切車輪）。Hero 高度沿用 v2 的 clamp，不要同時改高度與圖片尺寸。手機版規則不要動。
 - 改首頁 Hero 或全站 CSS 後執行 `python3 tests/visual/hero_check.py`（Playwright 截 1366／1440／1920／2560／3440／390px，檢查車身完整、置中、尺寸，手機版須與基準逐像素相同）。確認新畫面後才用 `--update` 更新 `tests/visual/baseline/`。
 - 首頁手機版（<1000px）區塊順序由 style.css 末段的 `main.home` flex order 控制：Hero → 最新消息 → Fitting（`hm-fit`）→ 四大品牌（`hm-b`）→ 主打車款（`hm-f`）→ 來店看車（`hm-s`）。桌機版維持 HTML 原順序。最新消息區塊由 news.py 產生，不加 class（預設 order:1）。
-- 工具頁放在 `calculators/`（`tools/` 是維護腳本，不要放網頁）。胎壓計算器：15% 下沉公式、前後負重 48/52、整體 ×0.94（對齊 SRAM 計算器）、無勾上限 72.5 psi；頁面必須保留免責聲明。
+- 工具頁放在 `calculators/`，選單位置：服務 → 工具 → 各工具（桌機 dd2、手機 mg2）（`tools/` 是維護腳本，不要放網頁）。胎壓計算器：15% 下沉公式、前後負重 48/52、整體 ×0.94（對齊 SRAM 計算器）、無勾上限 72.5 psi；頁面必須保留免責聲明。
 - 不得虛構價格、庫存、評價、證照；未確認的資料不上線。
 - 品牌一律寫「經銷商」，不寫代理商。
