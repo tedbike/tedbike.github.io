@@ -2,6 +2,17 @@
  "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。",
  "items": [
   {
+   "id": "wilier-filante-slr-id2-delivery",
+   "title": "交車實錄｜Wilier Filante SLR ID2：當公路車也有藝術品等級",
+   "banner": "交車實錄｜Wilier Filante SLR ID2",
+   "category": "交車實錄",
+   "date": "2026-12-10",
+   "summary": "金屬藍車架、紅色一體把，Dura-Ace Di2 搭 Miche Kleos 50。賽車，還是藝術品？",
+   "image": "/img/wilier-filante-delivery-01-1200.webp",
+   "fit": "cover",
+   "pos": "50% 60%"
+  },
+  {
    "id": "lava-dapeng-2026",
    "title": "10 年後重返鐵人賽場｜鐵德完賽 LAVA 大鵬灣 50.3",
    "banner": "鐵德 10 年後重返鐵人賽，完賽 LAVA 大鵬灣",
