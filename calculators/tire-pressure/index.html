@@ -62,7 +62,7 @@
 
 <h2>計算方式</h2>
 <p>本工具採用「15% 輪胎下沉」原則：騎士與車重壓在輪胎上時，輪胎高度下沉約 15%，被視為滾動阻力、舒適與操控之間的平衡點。這個原則來自 Frank Berto 的輪胎量測研究，後來由 Jan Heine（Bicycle Quarterly）實測驗證。</p>
-<ul class="ft2"><li><b>公式</b>：胎壓（psi）＝ 153.6 × 單輪負重（磅）÷ 實際胎寬（mm）<sup>1.5785</sup> − 7.1685（依 Berto 量測圖表回歸的公開公式）</li><li><b>前後輪負重</b>：以前輪 45%、後輪 55% 估算。</li><li><b>實際胎寬</b>：外胎標示寬度以內寬 19 mm 輪框為基準；內寬每增加 1 mm，胎寬約增加 0.4 mm。</li><li><b>無勾輪框</b>：依 ISO／ETRTO 規範，無勾輪框最高胎壓為 5 bar（72.5 psi），超過時結果會自動以上限顯示並提醒。</li></ul>
+<ul class="ft2"><li><b>公式</b>：胎壓（psi）＝ 153.6 × 單輪負重（磅）÷ 實際胎寬（mm）<sup>1.5785</sup> − 7.1685（依 Berto 量測圖表回歸的公開公式）</li><li><b>前後輪負重</b>：以前輪 48%、後輪 52% 估算。</li><li><b>校正</b>：公式結果再乘以 0.94，讓整體數值接近主流廠牌胎壓計算器的建議。</li><li><b>實際胎寬</b>：外胎標示寬度以內寬 19 mm 輪框為基準；內寬每增加 1 mm，胎寬約增加 0.4 mm。</li><li><b>無勾輪框</b>：依 ISO／ETRTO 規範，無勾輪框最高胎壓為 5 bar（72.5 psi），超過時結果會自動以上限顯示並提醒。</li></ul>
 <p>本工具與 SRAM、Zipp 等品牌的胎壓計算器使用不同方法，結果會有些差異，兩者都只是起點。</p>
 
 <h2>需要協助？</h2>
@@ -75,9 +75,9 @@ var $=function(i){return document.getElementById(i)},hookless=false;
 function calc(){
  var rw=parseFloat($('rw').value),bw=parseFloat($('bw').value),tw=parseFloat($('tw').value),rim=parseFloat($('rim').value),w1=$('w1'),msg=[];
  if(!(rw>=30&&rw<=150&&bw>=4&&bw<=25&&rim>=13&&rim<=30)){['fp','rp','fb','rb','aw','sw'].forEach(function(i){$(i).textContent='–'});w1.style.display='block';w1.textContent='請輸入合理的數值：體重 30～150 kg、車重 4～25 kg、內寬 13～30 mm。';return}
- var sys=rw+bw,aw=tw+0.4*(rim-19),lb=2.20462;
- function p(load){return 153.6*load*lb/Math.pow(aw,1.5785)-7.1685}
- var f=p(sys*0.45),r=p(sys*0.55),cap=72.5,capped=false;
+ var K=0.94,sys=rw+bw,aw=tw+0.4*(rim-19),lb=2.20462;
+ function p(load){return K*(153.6*load*lb/Math.pow(aw,1.5785)-7.1685)}
+ var f=p(sys*0.48),r=p(sys*0.52),cap=72.5,capped=false;
  if(hookless&&(f>cap||r>cap)){capped=true;f=Math.min(f,cap);r=Math.min(r,cap)}
  if(f<25||r<25){msg.push('計算結果偏低，已以 25 psi 顯示；請依外胎標示的最低胎壓為準。');f=Math.max(f,25);r=Math.max(r,25)}
  if(capped)msg.push('無勾輪框最高胎壓為 5 bar（72.5 psi），計算結果超過上限，已以上限顯示。建議改用更寬的外胎，或確認外胎是否適合無勾輪框。');
