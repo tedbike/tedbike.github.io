@@ -116,6 +116,7 @@ def page_entries(items):
                     "b": "", "d": meta(s, "description"), "x": "文章 知識 Fitting 騎姿", "k": 0, "t": "article"})
     pages = [("fitting/index.html", "專業 Bike Fitting", "Fitting", "Fitting 騎姿 調整 座墊 Velogicfit 3D 動態分析 車架尺寸 預約"),
              ("services/index.html", "維修、組裝與調校", "服務", "維修 保養 組裝 調校 變速 煞車 Shimano SSC SRAM Campagnolo"),
+             ("calculators/tire-pressure/index.html", "公路車胎壓計算器", "工具", "胎壓 計算器 psi bar 輪胎 外胎 內寬 無勾 hookless 工具"),
              ("about/index.html", "關於我們", "關於我們", "品牌故事 鐵德 Ted 陳彥霖 李牧鴻"),
              ("contact/index.html", "門市資訊與預約", "聯絡", "地址 電話 營業時間 交通 停車 預約 彰化")]
     for f, n, c, x in pages:
