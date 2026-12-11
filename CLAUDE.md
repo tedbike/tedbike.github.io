@@ -20,8 +20,8 @@
 ## 專業計算器（胎壓、尺寸推估）
 
 - 公式與車款資料唯一來源：`assets/calc.js`（`TB.tire`、`TB.frame`、`TB.FRAME.models`）。網頁與測試共用，不要在頁面裡另寫一份公式。共用介面（分享、複製、GA4）在 `assets/calc-ui.js`。
-- 版本：`TB.VERSION`（胎壓公式 v1.2、尺寸資料 2026.12，2026-12-11）。改公式或資料時：版本號、頁面「公式版本／資料版本／最後更新」、JSON-LD `softwareVersion`／`dateModified`、本檔一起更新；`tests/calc` 會檢查頁面版本與核心一致。
-- 胎壓：15% 下沉（Berto 回歸式）×1.17（對齊 Zipp／SRAM）、前後負重 48.5/51.5、胎寬校正 標示寬＋0.4×(內寬−19)、1 bar＝14.5038 psi。無勾上限＝5 bar（`5×14.5038` psi）；使用者可填外胎／輪框標示上限（bar 或 psi），結果與「畫面顯示的整數 psi、0.1 bar」都不得高於上限；有勾輪框未填上限且 >100 psi 時要提醒核對；下限顯示 25 psi。頁面必須保留免責聲明與計算方式。
+- 版本：`TB.VERSION`（胎壓公式 v1.3、尺寸資料 2026.12，2026-12-11）。改公式或資料時：版本號、頁面「公式版本／資料版本／最後更新」、JSON-LD `softwareVersion`／`dateModified`、本檔一起更新；`tests/calc` 會檢查頁面版本與核心一致。
+- 胎壓：15% 下沉（Berto 回歸式）×1.2（以 SRAM／Zipp 兩組實測對準）、前後負重 48.5/51.5、胎寬校正 標示寬＋0.4×(內寬−19)、1 bar＝14.5038 psi。無勾上限＝5 bar（`5×14.5038` psi）；使用者可填外胎／輪框標示上限（bar 或 psi），結果與「畫面顯示的整數 psi、0.1 bar」都不得高於上限；有勾輪框未填上限且 >100 psi 時要提醒核對；下限顯示 25 psi。頁面必須保留免責聲明與計算方式。
 - 尺寸：Colnago（V5Rs／C72、Y1Rs）用官方身高／跨下長度尺寸表、Cannondale SuperSix EVO Gen 5 用官方建議身高 →「原廠尺寸表」；Wilier Filante SLR ID2、Pinarello Dogma F 以同身高 Cannondale＋Colnago Y1Rs 建議尺寸的 stack／reach 平均對照官方幾何（stack 為主、reach 權重 0.5）→「網站推估」，兩者在頁面上用標籤分開。耐力幾何（Rapida、New Dogma X）、ACOL、X-LAB 不推估。新增車款只能用官方資料，並在 `url` 放原廠連結。尺寸頁由 `python3 tools/build_frame_size.py` 產生（內容在 `tools/frame_size_body.html`，以胎壓頁為範本沿用選單與頁尾，會換掉結構化資料）。
 - 分享網址把輸入放在 `#` 後面；兩個計算器頁的 gtag config 固定 `page_location` 不含 `#`。GA4 只送事件名與 `calculator` 名稱，**不得送出身高、體重、跨下長度、胎壓等數值或個人資料**。
 - GA4 事件：`calculator_start`、`calculator_complete`、`calculator_share`、`calculator_to_fitting`、`calculator_to_product`（連結上 `data-evt`，可用空白分隔多個事件）、`case_view`（案例頁 `<body data-case>`）、`product_inquiry`、`fitting_inquiry`。
