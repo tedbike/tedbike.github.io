@@ -9,7 +9,7 @@ data/news.json 是最新消息的唯一資料來源。新增或修改消息後�
 同步範圍：
   1. 首頁頂部公告輪播（最新 3 則）
   2. 首頁「最新消息」區塊（最新 3 則，含圖片、分類與日期）
-  3. /news/ 列表（全部，依日期新到舊）
+  3. /news/ 文章總覽：最新消息、交車實錄、改裝升級分區列出（依日期新到舊），專業知識沿用 /articles/ 列表
   4. 各消息頁：缺少 NewsArticle 結構化資料時補上；og:image 若仍是預設圖則改為消息主圖
   5. sitemap.xml：消息頁不存在時新增；只有實際變動的頁面才更新 lastmod
   6. search.json：消息、專業文章與服務頁（t 欄位）重新產生；商品條目不動，價格仍由 sync.py 管理
@@ -76,13 +76,36 @@ def home_block(items):
             + "\n".join(cards) + "</div></section>")
 
 
-def news_list(items):
-    li = []
-    for it in items:
-        li.append(f'<li><a href="/news/{it["id"]}/">{thumb(it, "160px")}<span class="nlt">'
-                  f'<span class="yr">{E(it["category"])}｜<time datetime="{it["date"]}">{it["date"]}</time></span>'
-                  f'<b>{E(it["title"])}</b><span class="nls">{E(it["summary"])}</span></span></a></li>')
-    return '<ul class="nlist">' + "".join(li) + "</ul>"
+GROUPS = [("latest", "最新消息", "到貨通知、新產品、新色與店內動態。"),
+          ("delivery", "交車實錄", "每一台交到車主手上的車。"),
+          ("mods", "改裝升級", "零件升級與客製配置案例。")]
+
+
+def group(it):
+    return {"交車實錄": "delivery", "改裝升級": "mods"}.get(it["category"], "latest")
+
+
+def group_name(it):
+    return {g: n for g, n, _ in GROUPS}[group(it)]
+
+
+def news_list(items, alist):
+    """/news/ 文章總覽：最新消息、交車實錄、改裝升級三類由 news.json 產生，專業知識沿用 /articles/ 的列表。"""
+    tabs = [f'<a href="#{g}">{n}</a>' for g, n, _ in GROUPS] + ['<a href="#knowledge">自行車專業知識</a>']
+    out = ['<div class="ncat"><section class="sec" style="padding-top:0;padding-bottom:0"><nav class="chips" aria-label="文章分類">' + "".join(tabs) + "</nav></section>"]
+    for g, n, lead in GROUPS:
+        li = []
+        for it in items:
+            if group(it) != g:
+                continue
+            li.append(f'<li><a href="/news/{it["id"]}/">{thumb(it, "160px")}<span class="nlt">'
+                      f'<span class="yr">{E(it["category"])}｜<time datetime="{it["date"]}">{it["date"]}</time></span>'
+                      f'<b>{E(it["title"])}</b><span class="nls">{E(it["summary"])}</span></span></a></li>')
+        body = '<ul class="nlist">' + "".join(li) + "</ul>" if li else '<p class="lead">即將上線。</p>'
+        out.append(f'<section class="sec" id="{g}" style="scroll-margin-top:90px"><div class="shd"><h2>{n}</h2></div><p>{lead}</p>{body}</section>')
+    out.append('<section class="sec" id="knowledge" style="scroll-margin-top:90px"><div class="shd"><h2>自行車專業知識</h2>'
+               '<a class="more" href="/articles/">全部知識文章</a></div><p>Bike Fitting、車架尺寸與買車前的準備。</p>' + alist + "</section>")
+    return "".join(out) + "</div>"
 
 
 def article_ld(it, page):
@@ -106,7 +129,7 @@ def page_entries(items):
     """search.json entries for news, articles and service/info pages."""
     out = []
     for it in items:
-        out.append({"n": it["title"], "u": f"/news/{it['id']}/", "p": "", "i": it["image"], "c": "最新消息",
+        out.append({"n": it["title"], "u": f"/news/{it['id']}/", "p": "", "i": it["image"], "c": group_name(it),
                     "b": "", "d": it["summary"], "x": it["category"] + " 消息 新聞 公告", "k": 0, "t": "news"})
     for f in sorted(glob.glob("articles/*/index.html", root_dir=ROOT)):
         s = rd(f)
@@ -154,7 +177,9 @@ def main(check=False):
     files["index.html"] = s
 
     # 3 list
-    files["news/index.html"] = re.sub(r'<ul class="(?:alist|nlist)">.*?</ul>', lambda m: news_list(items), get("news/index.html"), count=1, flags=re.S)
+    alist = re.search(r'<ul class="alist">.*?</ul>', get("articles/index.html"), re.S).group(0)
+    files["news/index.html"] = re.sub(r'<div class="ncat">.*?</div>(?=\s*</main>)|<section class="sec"><ul class="(?:alist|nlist)">.*?</ul></section>',
+                                      lambda m: news_list(items, alist), get("news/index.html"), count=1, flags=re.S)
 
     # 4 article pages
     for it in items:
