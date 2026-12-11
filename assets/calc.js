@@ -14,12 +14,12 @@
   /* ---------- 胎壓 ---------- */
   var PSI_PER_BAR = 14.5038, LB_PER_KG = 2.20462;
   TB.TIRE = {
-    /* 以 SRAM AXS 胎壓指南（公路車、乾地、標準胎體、700c、有鉤框）7 組實測最小平方回歸：
+    /* 以 7 組公路車參考胎壓數據（乾地、一般胎體、700c、有鉤框）最小平方回歸：
      * 後輪 psi ＝ (C0 ＋ C1 × 系統總重 kg) × (實際胎寬 mm ÷ 30)^−WW；前輪 ＝ 後輪 × FRONT_RATIO；無內胎 ×TUBELESS
-     * 對照點（系統重 kg／標示胎寬／內寬／內胎 → SRAM 前／後）：80.1/28/21 有 63.9/68、無 62.7/66.7；
+     * 對照點（系統重 kg／標示胎寬／內寬／內胎 → 參考值 前／後）：80.1/28/21 有 63.9/68、無 62.7/66.7；
      * 80.1/30/22 有 59.4/63.2、無 58.3/62；66.8/28/21 無 57.9/61.6；46/30/22 有 47.9/51；120/30/22 有 72.2/76.8 */
     C0: 36.33, C1: 0.3624, WW: 0.9288,
-    FRONT_RATIO: 0.94,       // SRAM 各組前／後比皆約 0.94
+    FRONT_RATIO: 0.94,       // 各組前／後比皆約 0.94
     TUBELESS: 0.982,         // 無內胎比有內胎低約 1.8%
     BASE_RIM: 19,            // 標示胎寬的基準輪框內寬（mm）
     RIM_GAIN: 0.4,           // 內寬每 +1 mm，實際胎寬約 +0.4 mm
@@ -31,7 +31,7 @@
   TB.psiToBar = function (p) { return p / PSI_PER_BAR; };
   TB.barToPsi = function (b) { return b * PSI_PER_BAR; };
 
-  /* 後輪參考胎壓（有內胎）：SRAM AXS 實測回歸 */
+  /* 後輪參考胎壓（有內胎）：參考數據回歸 */
   TB.rearPsi = function (sysKg, widthMm) {
     var T = TB.TIRE;
     return (T.C0 + T.C1 * sysKg) * Math.pow(widthMm / 30, -T.WW);
