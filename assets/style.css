@@ -224,3 +224,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .geo thead th{background:var(--nv);color:var(--iv);font-weight:700}
 .geo tbody th{text-align:left;color:var(--nv);font-weight:700;position:sticky;left:0;background:#fff}
 .geo tbody tr:nth-child(even) td,.geo tbody tr:nth-child(even) th{background:#F8F6F1}
+/* five brands on home */
+@media(max-width:999px){.bwg{grid-template-columns:1fr 1fr}.bwg .bwm:last-child:nth-child(odd){grid-column:1/-1}}
+@media(min-width:1000px){.bwg{grid-template-columns:repeat(5,1fr)}}
