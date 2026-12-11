@@ -214,3 +214,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 @media(max-width:999px){main.home{display:flex;flex-direction:column}main.home>*{min-width:0}main.home>.sec{order:1}main.home>.hm-fit{order:2}main.home>.hm-b{order:3}main.home>.hm-f{order:4}main.home>.hm-s{order:5;background:var(--iv)}}
 /* 首頁手機版：Fitting 區塊影片放在文字前面 */
 @media(max-width:999px){main.home .hm-fit .split{display:flex;flex-direction:column}main.home .hm-fit .split>figure{order:-1;margin:0 0 28px}}
+/* bike detail: design points, specs, geometry table */
+.dpts{display:grid;gap:22px 48px;max-width:1100px}.dpts h3{font-size:17px;color:var(--nv);margin:0 0 6px}.dpts p{margin:0;line-height:1.85;font-size:15px}
+@media(min-width:760px){.dpts{grid-template-columns:1fr 1fr}}
+.info.specs{max-width:860px}.info.specs>div{grid-template-columns:7.5em 1fr}
+.geo{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--ln);background:#fff;max-width:1100px}
+.geo table{border-collapse:collapse;width:100%;min-width:560px;font-size:13.5px;font-variant-numeric:tabular-nums}
+.geo th,.geo td{padding:9px 10px;border-bottom:1px solid var(--ln);text-align:center;white-space:nowrap}
+.geo thead th{background:var(--nv);color:var(--iv);font-weight:700}
+.geo tbody th{text-align:left;color:var(--nv);font-weight:700;position:sticky;left:0;background:#fff}
+.geo tbody tr:nth-child(even) td,.geo tbody tr:nth-child(even) th{background:#F8F6F1}

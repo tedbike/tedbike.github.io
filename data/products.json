@@ -1,6 +1,6 @@
 {
  "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "products": [
   {
    "id": "cannondale-supersix-evo-himod",
@@ -2165,6 +2165,66 @@
    ],
    "image": "https://tedbike.com.tw/img/oxo-pro-tpu-85.webp",
    "source": "商品規格依 OXO PRO 原廠包裝標示；照片為鐵德鐵馬實拍。價格與現貨以店內為準。"
+  },
+  {
+   "id": "acol-impero-xp",
+   "url": "/bikes/acol-impero-xp/",
+   "name": "ACOL IMPERO XP",
+   "brand": "ACOL",
+   "category": [
+    "車款總覽",
+    "ACOL"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$108,000（含一體把、座管）"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0757/1269/2373/files/ACOL_ACOL_IMPERO.webp",
+   "source": "規格資料與圖片來源：ACOL 台灣代理商（馭捷單車選品）。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "acol-divinus-xp",
+   "url": "/bikes/acol-divinus-xp/",
+   "name": "ACOL DIVINUS XP",
+   "brand": "ACOL",
+   "category": [
+    "車款總覽",
+    "ACOL"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$118,000（含一體把、座管）"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0757/1269/2373/files/ACOL-Divinus-Green.avif",
+   "source": "規格資料與圖片來源：ACOL 台灣代理商（馭捷單車選品）。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "acol-sl",
+   "url": "/bikes/acol-sl/",
+   "name": "ACOL SL",
+   "brand": "ACOL",
+   "category": [
+    "車款總覽",
+    "ACOL"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$148,000（含一體把、座管）"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0757/1269/2373/files/ACOL_ACOL_SL.webp",
+   "source": "規格資料與圖片來源：ACOL 台灣代理商（馭捷單車選品）。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "acol-tuscia",
+   "url": "/bikes/acol-tuscia/",
+   "name": "ACOL TUSCIA",
+   "brand": "ACOL",
+   "category": [
+    "車款總覽",
+    "ACOL"
+   ],
+   "price_text": [
+    "整車建議售價 NT$128,000（客訂）"
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0757/1269/2373/files/tusia26-white.avif",
+   "source": "規格資料與圖片來源：ACOL 台灣代理商（馭捷單車選品）。實際規格、配置與價格以店內報價為準。"
   }
  ]
 }
