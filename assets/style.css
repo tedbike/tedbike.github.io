@@ -227,3 +227,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 /* five brands on home */
 @media(max-width:999px){.bwg{grid-template-columns:1fr 1fr}.bwg .bwm:last-child:nth-child(odd){grid-column:1/-1}}
 @media(min-width:1000px){.bwg{grid-template-columns:repeat(3,1fr)}}
+
+/* brand tiles v2：品牌經銷改為大字品牌名，格子縮小 */
+.bwg2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.bwm2{display:flex;flex-direction:column;background:#fff;border:1px solid var(--ln);transition:border-color .2s}
+.bwm2:hover{border-color:var(--cu)}
+.bwm2 .bn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:20px 8px 16px;text-align:center}
+.bwm2 b{font:800 clamp(18px,5vw,34px)/1.1 var(--lgf);letter-spacing:0;color:var(--nv);white-space:nowrap}
+.bwm2 .y{font-size:12px;color:var(--gr);letter-spacing:.04em}
+.bwm2 .t{display:block;background:var(--nv);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 6px;letter-spacing:.04em}
+.bwm2:hover .t{background:var(--cu)}
+@media(min-width:700px){.bwg2{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.bwm2 .bn{padding:26px 10px 20px}.bwm2 b{font-size:34px}.bwm2 .y{font-size:13px}.bwm2 .t{font-size:14px;padding:10px 6px}}
