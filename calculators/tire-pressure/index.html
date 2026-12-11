@@ -17,7 +17,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-8G19ME0WJ4",{page_location:location.origin+location.pathname});</script>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b76d6ea28863467584a721a303a426ec"}'></script><!-- End Cloudflare Web Analytics -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"公路車胎壓計算器","url":"https://tedbike.com.tw/calculators/tire-pressure/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"zh-Hant-TW","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"description":"依騎士體重、車重、外胎標示寬度、輪框內寬、輪框類型與內胎／無內胎，依 SRAM AXS 胎壓指南實測回歸估算公路車前後輪參考胎壓（psi／bar），並套用無勾輪框 5 bar 與使用者填入的標示上限。","softwareVersion":"2.0","dateModified":"2026-12-11","provider":{"@id":"https://tedbike.com.tw/#store"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"公路車胎壓計算器","url":"https://tedbike.com.tw/calculators/tire-pressure/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"zh-Hant-TW","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"description":"依騎士體重、車重、外胎標示寬度、輪框內寬、輪框類型與內胎／無內胎，依 SRAM AXS 胎壓指南實測回歸估算公路車前後輪參考胎壓（psi／bar），並套用無勾輪框 5 bar 與使用者填入的標示上限。","softwareVersion":"2.1","dateModified":"2026-12-11","provider":{"@id":"https://tedbike.com.tw/#store"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tedbike.com.tw/"},{"@type":"ListItem","position":2,"name":"服務","item":"https://tedbike.com.tw/services/"},{"@type":"ListItem","position":3,"name":"公路車胎壓計算器","item":"https://tedbike.com.tw/calculators/tire-pressure/"}]}</script>
 </head>
 <body>
@@ -72,10 +72,10 @@
 <ul class="ft2"><li><b>路面粗糙或下雨</b>：可以從參考值往下降 3～5 psi，增加抓地力與舒適性。</li><li><b>平整路面、比賽</b>：維持參考值即可，不需要再打更高。</li><li><b>使用內胎</b>：胎壓太低容易夾破內胎，不建議低於參考值太多。</li><li><b>不得超過上限</b>：外胎側邊與輪框都有最高胎壓標示，以兩者中較低的為準；在上方填入後，計算器會自動限制。</li></ul>
 
 <h2>計算方式</h2>
-<p>本工具以 SRAM AXS 胎壓指南為比對基準：在公路車、乾燥路面、標準胎體、700c、有勾輪框的條件下，用多組不同體重、胎寬、內寬與內胎／無內胎的實測結果回歸出公式，讓結果與 SRAM 的建議值相差約 1 psi 以內。</p>
-<ul class="ft2"><li><b>公式</b>：後輪胎壓（psi）＝ 212.92 × 系統總重（kg）<sup>0.4407</sup> ÷ 實際胎寬（mm）<sup>0.9146</sup>；系統總重＝騎士體重＋車重。</li><li><b>前輪</b>：後輪 × 0.94（SRAM 各組結果的前後比例都約為 0.94）。</li><li><b>無內胎</b>：比有內胎低約 1.8%（約 1 psi）。</li><li><b>實際胎寬</b>：外胎標示寬度以內寬 19 mm 輪框為基準；內寬每增加 1 mm，胎寬約增加 0.4 mm。</li><li><b>單位換算</b>：1 bar ＝ 14.5038 psi。</li><li><b>無勾輪框</b>：依 ETRTO／ISO 規範，無勾輪框最高胎壓為 5 bar（72.5 psi），超過時結果會自動以上限顯示並提醒。</li><li><b>標示上限</b>：填入外胎／輪框標示的最高胎壓後，結果不會超過該數值；有勾輪框沒有填上限、結果又超過 100 psi 時，會提醒先核對標示。</li><li><b>顯示下限</b>：結果低於 25 psi 時以 25 psi 顯示並提醒，請以外胎標示的最低胎壓為準。</li></ul>
+<p>本工具以 SRAM AXS 胎壓指南為比對基準：在公路車、乾燥路面、標準胎體、700c、有勾輪框的條件下，用多組不同體重、胎寬、內寬與內胎／無內胎的實測結果回歸出公式，讓結果與 SRAM 的建議值相差約 0.2 psi 以內。</p>
+<ul class="ft2"><li><b>公式</b>：後輪胎壓（psi）＝（36.33 ＋ 0.3624 × 系統總重 kg）×（30 ÷ 實際胎寬 mm）<sup>0.9288</sup>；系統總重＝騎士體重＋車重。以 7 組 SRAM 實測（系統總重 46～120 kg）回歸，誤差約 0.2 psi 以內。</li><li><b>前輪</b>：後輪 × 0.94（SRAM 各組結果的前後比例都約為 0.94）。</li><li><b>無內胎</b>：比有內胎低約 1.8%（約 1 psi）。</li><li><b>實際胎寬</b>：外胎標示寬度以內寬 19 mm 輪框為基準；內寬每增加 1 mm，胎寬約增加 0.4 mm。</li><li><b>單位換算</b>：1 bar ＝ 14.5038 psi。</li><li><b>無勾輪框</b>：依 ETRTO／ISO 規範，無勾輪框最高胎壓為 5 bar（72.5 psi），超過時結果會自動以上限顯示並提醒。</li><li><b>標示上限</b>：填入外胎／輪框標示的最高胎壓後，結果不會超過該數值；有勾輪框沒有填上限、結果又超過 100 psi 時，會提醒先核對標示。</li><li><b>顯示下限</b>：結果低於 25 psi 時以 25 psi 顯示並提醒，請以外胎標示的最低胎壓為準。</li></ul>
 <p>SRAM 計算器還能選路面濕滑、胎體種類與其他輪徑，本工具只對應最常見的公路車設定；結果都只是起點，請依實際騎乘微調。</p>
-<p class="ver">公式版本 <span id="vt">v2.0</span>｜最後更新 2026-12-11｜參考資料：<a href="https://axs.sram.com/guides/tire/pressure" target="_blank" rel="noopener" style="text-decoration:underline">SRAM AXS 胎壓指南</a>（比對基準）、ETRTO 無勾輪框 5 bar 上限規範。</p>
+<p class="ver">公式版本 <span id="vt">v2.1</span>｜最後更新 2026-12-11｜參考資料：<a href="https://axs.sram.com/guides/tire/pressure" target="_blank" rel="noopener" style="text-decoration:underline">SRAM AXS 胎壓指南</a>（比對基準）、ETRTO 無勾輪框 5 bar 上限規範。</p>
 
 <h2>需要協助？</h2>
 <p>不確定輪框內寬、外胎是否相容無勾輪框，或想換更寬的外胎，歡迎來店或來電詢問。騎姿與重心分配也會影響前後輪負重，做一次 Fitting 可以讓設定更貼近你的實際騎乘。</p>

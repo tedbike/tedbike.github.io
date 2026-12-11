@@ -7,18 +7,18 @@
   'use strict';
   var TB = {};
   TB.VERSION = {
-    tire: { formula: 'v2.0', updated: '2026-12-11' },
+    tire: { formula: 'v2.1', updated: '2026-12-11' },
     frame: { data: '2026.12', updated: '2026-12-11' }
   };
 
   /* ---------- 胎壓 ---------- */
   var PSI_PER_BAR = 14.5038, LB_PER_KG = 2.20462;
   TB.TIRE = {
-    /* 以 SRAM AXS 胎壓指南（公路車、乾地、標準胎體、700c、有鉤框）實測回歸：
-     * 後輪 psi ＝ A × 系統總重(kg)^WE ÷ 實際胎寬(mm)^WW；前輪 ＝ 後輪 × FRONT_RATIO；無內胎 ×TUBELESS
-     * 對照點（72.5+7.6 kg）：28c/21 有內胎 63.9/68、無內胎 62.7/66.7；30c/22 有內胎 59.4/63.2、無內胎 58.3/62；
-     * （60+6.8 kg）28c/21 無內胎 57.9/61.6 */
-    A: 212.92, WE: 0.4407, WW: 0.9146,
+    /* 以 SRAM AXS 胎壓指南（公路車、乾地、標準胎體、700c、有鉤框）7 組實測最小平方回歸：
+     * 後輪 psi ＝ (C0 ＋ C1 × 系統總重 kg) × (實際胎寬 mm ÷ 30)^−WW；前輪 ＝ 後輪 × FRONT_RATIO；無內胎 ×TUBELESS
+     * 對照點（系統重 kg／標示胎寬／內寬／內胎 → SRAM 前／後）：80.1/28/21 有 63.9/68、無 62.7/66.7；
+     * 80.1/30/22 有 59.4/63.2、無 58.3/62；66.8/28/21 無 57.9/61.6；46/30/22 有 47.9/51；120/30/22 有 72.2/76.8 */
+    C0: 36.33, C1: 0.3624, WW: 0.9288,
     FRONT_RATIO: 0.94,       // SRAM 各組前／後比皆約 0.94
     TUBELESS: 0.982,         // 無內胎比有內胎低約 1.8%
     BASE_RIM: 19,            // 標示胎寬的基準輪框內寬（mm）
@@ -34,7 +34,7 @@
   /* 後輪參考胎壓（有內胎）：SRAM AXS 實測回歸 */
   TB.rearPsi = function (sysKg, widthMm) {
     var T = TB.TIRE;
-    return T.A * Math.pow(sysKg, T.WE) / Math.pow(widthMm, T.WW);
+    return (T.C0 + T.C1 * sysKg) * Math.pow(widthMm / 30, -T.WW);
   };
 
   /* 輸入：{rider, bike, width, rim, hookless, tubeless(選填), maxPsi(選填，外胎／輪框標示上限中較低者)} */

@@ -23,14 +23,15 @@ test('胎壓：單位換算', () => {
   const r = T({});
   assert.ok(Math.abs(r.frontBar * 14.5038 - r.frontPsi) < 1e-9);
 });
-test('胎壓：對照 SRAM AXS 實測點，誤差 1.5 psi 以內', () => {
+test('胎壓：對照 SRAM AXS 實測點，誤差 0.5 psi 以內', () => {
   const pts = [
     [72.5, 7.6, 28, 21, false, 63.9, 68], [72.5, 7.6, 28, 21, true, 62.7, 66.7],
     [72.5, 7.6, 30, 22, false, 59.4, 63.2], [72.5, 7.6, 30, 22, true, 58.3, 62],
-    [60, 6.8, 28, 21, true, 57.9, 61.6]];
+    [60, 6.8, 28, 21, true, 57.9, 61.6],
+    [40, 6, 30, 22, false, 47.9, 51], [110, 10, 30, 22, false, 72.2, 76.8]];
   for (const [rider, bike, width, rim, tubeless, f, r] of pts) {
     const x = T({ rider, bike, width, rim, tubeless });
-    assert.ok(Math.abs(x.frontPsi - f) <= 1.5 && Math.abs(x.rearPsi - r) <= 1.5, JSON.stringify({ rider, width, tubeless, f: x.frontPsi, r: x.rearPsi }));
+    assert.ok(Math.abs(x.frontPsi - f) <= 0.5 && Math.abs(x.rearPsi - r) <= 0.5, JSON.stringify({ rider, width, tubeless, f: x.frontPsi, r: x.rearPsi }));
   }
   assert.ok(T({ tubeless: true }).rearPsi < T({}).rearPsi);
 });
