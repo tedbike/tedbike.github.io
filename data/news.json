@@ -2,6 +2,17 @@
  "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。",
  "items": [
   {
+   "id": "colnago-c68-carbon-ti",
+   "title": "改裝升級｜COLNAGO C68 × Carbon-Ti 碳纖維齒片",
+   "banner": "改裝升級｜C68 × Carbon-Ti 碳纖維齒片",
+   "category": "改裝升級",
+   "date": "2026-12-11",
+   "summary": "C68 車主升級義大利 Carbon-Ti 碳纖維齒片，Pogačar 與 UAE Team Emirates-XRG 戰駒上的同款品牌。",
+   "image": "/img/colnago-c68-carbon-ti-01-1200.webp",
+   "fit": "cover",
+   "pos": "60% 60%"
+  },
+  {
    "id": "dogma-f-family-delivery",
    "title": "交車實錄｜11 年後再回來：一家人一起訂下兩台 Pinarello Dogma F",
    "banner": "交車實錄｜11 年後，一家人的兩台 Dogma F",
