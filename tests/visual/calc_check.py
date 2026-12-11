@@ -29,9 +29,9 @@ with sync_playwright() as p:
         pg = ctx.new_page()
         # 胎壓
         pg.goto(BASE + "/calculators/tire-pressure/")
-        check(pg.text_content("#fp") == "52" and pg.text_content("#rp") == "57", "胎壓預設 70+8kg 28c 21mm → 52/57 psi")
+        check(pg.text_content("#fp") == "63" and pg.text_content("#rp") == "67", "胎壓預設 70+8kg 28c 21mm → 63/67 psi")
         pg.fill("#rw", "85"); pg.wait_for_timeout(100)
-        check(int(pg.text_content("#rp")) > 57, "改體重後結果更新")
+        check(int(pg.text_content("#rp")) > 67, "改體重後結果更新")
         pg.click("#hl"); pg.fill("#rw", "130"); pg.select_option("#tw", "25"); pg.wait_for_timeout(100)
         check(float(pg.text_content("#rp")) <= 72.5 and "5 bar" in pg.text_content("#w1"), "無勾輪框限制在 72.5 psi 並提醒")
         pg.click("#hk"); pg.fill("#mx", "6"); pg.select_option("#mxu", "bar"); pg.wait_for_timeout(100)

@@ -7,15 +7,20 @@
   'use strict';
   var TB = {};
   TB.VERSION = {
-    tire: { formula: 'v1.3', updated: '2026-12-11' },
+    tire: { formula: 'v2.0', updated: '2026-12-11' },
     frame: { data: '2026.12', updated: '2026-12-11' }
   };
 
   /* ---------- 胎壓 ---------- */
   var PSI_PER_BAR = 14.5038, LB_PER_KG = 2.20462;
   TB.TIRE = {
-    K: 1.2,                  // 整體校正：以 SRAM AXS／Zipp 胎壓指南兩組實測對準（66.8 kg 28c 內寬21 → 57.9／61.6；80.1 kg 30c 內寬22 → 59.2／63 psi）
-    FRONT: 0.485, REAR: 0.515, // 前後輪負重
+    /* 以 SRAM AXS 胎壓指南（公路車、乾地、標準胎體、700c、有鉤框）實測回歸：
+     * 後輪 psi ＝ A × 系統總重(kg)^WE ÷ 實際胎寬(mm)^WW；前輪 ＝ 後輪 × FRONT_RATIO；無內胎 ×TUBELESS
+     * 對照點（72.5+7.6 kg）：28c/21 有內胎 63.9/68、無內胎 62.7/66.7；30c/22 有內胎 59.4/63.2、無內胎 58.3/62；
+     * （60+6.8 kg）28c/21 無內胎 57.9/61.6 */
+    A: 212.92, WE: 0.4407, WW: 0.9146,
+    FRONT_RATIO: 0.94,       // SRAM 各組前／後比皆約 0.94
+    TUBELESS: 0.982,         // 無內胎比有內胎低約 1.8%
     BASE_RIM: 19,            // 標示胎寬的基準輪框內寬（mm）
     RIM_GAIN: 0.4,           // 內寬每 +1 mm，實際胎寬約 +0.4 mm
     HOOKLESS_MAX: 5 * PSI_PER_BAR, // ETRTO／ISO：無勾輪框最高 5 bar（約 72.5 psi）
@@ -26,12 +31,13 @@
   TB.psiToBar = function (p) { return p / PSI_PER_BAR; };
   TB.barToPsi = function (b) { return b * PSI_PER_BAR; };
 
-  /* Berto 量測圖表回歸式：psi = 153.6 × 單輪負重(lb) ÷ 實際胎寬(mm)^1.5785 − 7.1685 */
-  TB.bertoPsi = function (loadKg, widthMm) {
-    return 153.6 * loadKg * LB_PER_KG / Math.pow(widthMm, 1.5785) - 7.1685;
+  /* 後輪參考胎壓（有內胎）：SRAM AXS 實測回歸 */
+  TB.rearPsi = function (sysKg, widthMm) {
+    var T = TB.TIRE;
+    return T.A * Math.pow(sysKg, T.WE) / Math.pow(widthMm, T.WW);
   };
 
-  /* 輸入：{rider, bike, width, rim, hookless, maxPsi(選填，外胎／輪框標示上限中較低者)} */
+  /* 輸入：{rider, bike, width, rim, hookless, tubeless(選填), maxPsi(選填，外胎／輪框標示上限中較低者)} */
   TB.tire = function (i) {
     var T = TB.TIRE, L = T.LIMITS, err = [];
     var num = function (v) { return typeof v === 'number' && isFinite(v); };
@@ -43,8 +49,7 @@
     if (err.length) return { ok: false, errors: err };
 
     var sys = i.rider + i.bike, aw = i.width + T.RIM_GAIN * (i.rim - T.BASE_RIM);
-    var raw = function (share) { return T.K * TB.bertoPsi(sys * share, aw); };
-    var f = raw(T.FRONT), r = raw(T.REAR), notes = [], cap = Infinity, capBy = '';
+    var r = TB.rearPsi(sys, aw) * (i.tubeless ? T.TUBELESS : 1), f = r * T.FRONT_RATIO, notes = [], cap = Infinity, capBy = '';
     if (i.hookless) { cap = T.HOOKLESS_MAX; capBy = 'hookless'; }
     if (i.maxPsi != null && i.maxPsi < cap) { cap = i.maxPsi; capBy = 'label'; }
     var capped = false;

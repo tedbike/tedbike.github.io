@@ -12,8 +12,8 @@ const T = (o) => TB.tire({ ...base, ...o });
 test('胎壓：基準案例（70 kg＋8 kg、28c、內寬 21 mm、有勾）結果鎖定', () => {
   const r = T({});
   assert.equal(r.ok, true);
-  assert.equal(Math.round(r.frontPsi), 68);
-  assert.equal(Math.round(r.rearPsi), 73);
+  assert.equal(Math.round(r.frontPsi), 63);
+  assert.equal(Math.round(r.rearPsi), 67);
   assert.equal(r.actualWidth.toFixed(1), '28.8');
   assert.equal(r.systemKg, 78);
 });
@@ -23,8 +23,19 @@ test('胎壓：單位換算', () => {
   const r = T({});
   assert.ok(Math.abs(r.frontBar * 14.5038 - r.frontPsi) < 1e-9);
 });
-test('胎壓：重量分配前 48%／後 52%，後輪較高', () => {
-  assert.equal(TB.TIRE.FRONT + TB.TIRE.REAR, 1);
+test('胎壓：對照 SRAM AXS 實測點，誤差 1.5 psi 以內', () => {
+  const pts = [
+    [72.5, 7.6, 28, 21, false, 63.9, 68], [72.5, 7.6, 28, 21, true, 62.7, 66.7],
+    [72.5, 7.6, 30, 22, false, 59.4, 63.2], [72.5, 7.6, 30, 22, true, 58.3, 62],
+    [60, 6.8, 28, 21, true, 57.9, 61.6]];
+  for (const [rider, bike, width, rim, tubeless, f, r] of pts) {
+    const x = T({ rider, bike, width, rim, tubeless });
+    assert.ok(Math.abs(x.frontPsi - f) <= 1.5 && Math.abs(x.rearPsi - r) <= 1.5, JSON.stringify({ rider, width, tubeless, f: x.frontPsi, r: x.rearPsi }));
+  }
+  assert.ok(T({ tubeless: true }).rearPsi < T({}).rearPsi);
+});
+test('胎壓：前輪約為後輪 0.94，後輪較高', () => {
+  assert.equal(TB.TIRE.FRONT_RATIO, 0.94);
   const r = T({});
   assert.ok(r.rearPsi > r.frontPsi);
 });
@@ -77,9 +88,9 @@ test('胎壓：全範圍掃描，任何組合都不超過安全上限', () => {
             }
   assert.ok(n > 2000);
 });
-test('胎壓：結果過低時以 25 psi 顯示並提醒', () => {
-  const r = T({ rider: 30, bike: 4, width: 35, rim: 30 });
-  assert.ok(r.floored && r.frontPsi === 25 && r.notes.includes('floor'));
+test('胎壓：最輕、最寬的輸入仍不低於 25 psi 顯示下限', () => {
+  const r = T({ rider: 30, bike: 4, width: 35, rim: 30, tubeless: true });
+  assert.ok(r.frontPsi >= TB.TIRE.FLOOR && !r.floored);
 });
 test('胎壓：輸入邊界值', () => {
   for (const [k, ok, bad] of [['rider', [30, 150], [29.9, 150.1]], ['bike', [4, 25], [3.9, 25.1]], ['rim', [13, 30], [12.9, 30.1]]]) {

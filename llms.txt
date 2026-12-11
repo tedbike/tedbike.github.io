@@ -10,7 +10,7 @@
 - [零件](https://tedbike.com.tw/parts/): SHIMANO 卡踏現貨（DURA-ACE PD-R9300、ULTEGRA PD-R8200 含長軸版、PD-R8000、105 PD-R7000、XTR PD-M9220、XT PD-T8000、PD-ES600、PD-EH510、PD-T421），依台灣總代理建議售價；公路輪胎 MAXXIS High Road（第三代，內胎／TR／膚色邊）、High Road SL TR、MICHELIN Power Cup TLR（黑／奶油色）、Pro5、Panaracer AGILEST；Vision Metron RS 碳纖輪組 60 RS CS Silver Edition、60 RS、45 RS、37 RS（建議售價 NT$100,800）；Elitewheels 碳纖輪組 Drive 50D II、Drive SL 58D CS；No.6 Racing 碳纖輪組 Superlight All Round 42/48、Superlight Aero 52/58（建議售價 NT$66,000）；KREX 公路車碳纖維輪組 KC150、KC150 SE、ARES T1（40／50 mm）；Vision Metron 5D ACR EVO 碳纖維空力一體把（NT$24,200）；Pertual AVRO Rise 碳纖維抬升式一體把（NT$13,600，含頭碗上蓋轉接，工資另計）
 - [專業 Bike Fitting](https://tedbike.com.tw/fitting/): Velogicfit 動態 Fitting、ORBBEC 3D 動作捕捉、Prologo MyOwn 座墊壓力分析；NT$9,800／次，約 3 小時
 - [維修、組裝與調校](https://tedbike.com.tw/services/)
-- [公路車胎壓計算器](https://tedbike.com.tw/calculators/tire-pressure/): 依體重、車重、外胎寬度、輪框內寬與有勾／無勾估算前後輪參考胎壓；15% 輪胎下沉原則（Berto 回歸式 ×0.94、前後 48/52），無勾輪框上限 5 bar，可填外胎／輪框標示上限；公式 v1.1（2026-12-11）
+- [公路車胎壓計算器](https://tedbike.com.tw/calculators/tire-pressure/): 依體重、車重、外胎寬度、輪框內寬、有勾／無勾與內胎／無內胎估算前後輪參考胎壓；以 SRAM AXS 胎壓指南實測回歸，無勾輪框上限 5 bar，可填外胎／輪框標示上限；公式 v1.1（2026-12-11）
 - [公路車尺寸推估器](https://tedbike.com.tw/calculators/frame-size/): 依身高與跨下長度對照 Colnago（V5Rs／C72、Y1Rs）與 Cannondale SuperSix EVO 官方尺寸表，並依官方 stack／reach 推估 Wilier Filante SLR ID2、Pinarello Dogma F；資料版本 2026.12
 - 品牌頁：[Colnago](https://tedbike.com.tw/brands/colnago/)、[Wilier](https://tedbike.com.tw/brands/wilier/)、[Pinarello](https://tedbike.com.tw/brands/pinarello/)、[Cannondale](https://tedbike.com.tw/brands/cannondale/)、[ACOL](https://tedbike.com.tw/brands/acol/)、[X-LAB](https://tedbike.com.tw/brands/xlab/)
 - [關於我們](https://tedbike.com.tw/about/)
