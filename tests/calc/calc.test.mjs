@@ -12,8 +12,8 @@ const T = (o) => TB.tire({ ...base, ...o });
 test('胎壓：基準案例（70 kg＋8 kg、28c、內寬 21 mm、有勾）結果鎖定', () => {
   const r = T({});
   assert.equal(r.ok, true);
-  assert.equal(Math.round(r.frontPsi), 52);
-  assert.equal(Math.round(r.rearPsi), 57);
+  assert.equal(Math.round(r.frontPsi), 66);
+  assert.equal(Math.round(r.rearPsi), 71);
   assert.equal(r.actualWidth.toFixed(1), '28.8');
   assert.equal(r.systemKg, 78);
 });

@@ -7,15 +7,15 @@
   'use strict';
   var TB = {};
   TB.VERSION = {
-    tire: { formula: 'v1.1', updated: '2026-12-11' },
+    tire: { formula: 'v1.2', updated: '2026-12-11' },
     frame: { data: '2026.12', updated: '2026-12-11' }
   };
 
   /* ---------- 胎壓 ---------- */
   var PSI_PER_BAR = 14.5038, LB_PER_KG = 2.20462;
   TB.TIRE = {
-    K: 0.94,                 // 整體校正，對齊主流廠牌計算器
-    FRONT: 0.48, REAR: 0.52, // 前後輪負重
+    K: 1.17,                 // 整體校正：對齊 Zipp／SRAM 胎壓指南（80.1 kg、30c、內寬 22 mm 有勾 → 59／63 psi）
+    FRONT: 0.485, REAR: 0.515, // 前後輪負重
     BASE_RIM: 19,            // 標示胎寬的基準輪框內寬（mm）
     RIM_GAIN: 0.4,           // 內寬每 +1 mm，實際胎寬約 +0.4 mm
     HOOKLESS_MAX: 5 * PSI_PER_BAR, // ETRTO／ISO：無勾輪框最高 5 bar（約 72.5 psi）
