@@ -2225,6 +2225,51 @@
    ],
    "image": "https://tedbike.com.tw/img/x-c72f13db25-1200.webp",
    "source": "規格資料與圖片來源：ACOL 台灣代理商（馭捷單車選品）。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "xlab-ad9",
+   "url": "/bikes/xlab-ad9/",
+   "name": "X-LAB AD9",
+   "brand": "X-LAB",
+   "category": [
+    "車款總覽",
+    "X-LAB"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$70,000（含一體把、座管）"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11712896/2/639298304852530000",
+   "source": "規格資料與圖片來源：昇陽自行車（SYB）官網 X-LAB 商品頁。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "xlab-ad9-frameset",
+   "url": "/bikes/xlab-ad9-frameset/",
+   "name": "X-LAB AD9（無車手把）",
+   "brand": "X-LAB",
+   "category": [
+    "車款總覽",
+    "X-LAB"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$61,000（不含車手把）"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12090177/6/639298311455170000",
+   "source": "規格資料與圖片來源：昇陽自行車（SYB）官網 X-LAB 商品頁。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "xlab-rt9",
+   "url": "/bikes/xlab-rt9/",
+   "name": "X-LAB RT9",
+   "brand": "X-LAB",
+   "category": [
+    "車款總覽",
+    "X-LAB"
+   ],
+   "price_text": [
+    "車架組建議售價 NT$75,000（含一體把、座管）"
+   ],
+   "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/11713080/4/639298304854800000",
+   "source": "規格資料與圖片來源：昇陽自行車（SYB）官網 X-LAB 商品頁。實際規格、配置與價格以店內報價為準。"
   }
  ]
 }
