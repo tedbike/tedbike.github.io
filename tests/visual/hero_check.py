@@ -52,6 +52,8 @@ try:
             pg.wait_for_timeout(300)
             m = pg.evaluate(JS, BOX)
             shot = os.path.join(OUT if not UPDATE else BASE, f"hero-{w}.png")
+            # 頂部公告會隨最新消息變動，截圖前隱藏文字，避免每次發文都誤判為版面改變
+            pg.add_style_tag(content=".nwc .nt,.nwc .nb{visibility:hidden!important}")
             pg.screenshot(path=shot)
             pg.close()
             print(f"{w}px  {m['src']}  bike {m['w']:.0f}px  center ({m['cx']:+.1f},{m['cy']:+.1f})  clip={m['clip']}")

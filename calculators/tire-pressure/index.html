@@ -7,16 +7,18 @@
 <meta name="description" content="輸入體重、車重、外胎寬度與內框寬，依 15% 輪胎下沉原則估算公路車前後輪參考胎壓（psi／bar），並提醒無勾輪框 5 bar 上限。鐵德鐵馬提供。">
 <link rel="canonical" href="https://tedbike.com.tw/calculators/tire-pressure/">
 
-<meta property="og:type" content="article"><meta property="og:site_name" content="鐵德鐵馬 TEDBIKE"><meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website"><meta property="og:site_name" content="鐵德鐵馬 TEDBIKE"><meta property="og:locale" content="zh_TW">
 <meta property="og:title" content="公路車胎壓計算器｜依體重、胎寬、內框寬估算前後輪胎壓｜彰化鐵德鐵馬"><meta property="og:description" content="輸入體重、車重、外胎寬度與內框寬，依 15% 輪胎下沉原則估算公路車前後輪參考胎壓（psi／bar），並提醒無勾輪框 5 bar 上限。鐵德鐵馬提供。"><meta property="og:url" content="https://tedbike.com.tw/calculators/tire-pressure/"><meta property="og:image" content="https://tedbike.com.tw/img/og-home.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#172B3B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=18">
+<link rel="stylesheet" href="/assets/style.css?v=19">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8G19ME0WJ4"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-8G19ME0WJ4");</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-8G19ME0WJ4",{page_location:location.origin+location.pathname});</script>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b76d6ea28863467584a721a303a426ec"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"公路車胎壓計算器","url":"https://tedbike.com.tw/calculators/tire-pressure/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"zh-Hant-TW","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"description":"依騎士體重、車重、外胎標示寬度、輪框內寬與輪框類型，以 15% 輪胎下沉原則估算公路車前後輪參考胎壓（psi／bar），並套用無勾輪框 5 bar 與使用者填入的標示上限。","softwareVersion":"1.1","dateModified":"2026-12-11","provider":{"@id":"https://tedbike.com.tw/#store"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tedbike.com.tw/"},{"@type":"ListItem","position":2,"name":"服務","item":"https://tedbike.com.tw/services/"},{"@type":"ListItem","position":3,"name":"公路車胎壓計算器","item":"https://tedbike.com.tw/calculators/tire-pressure/"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -32,10 +34,13 @@
 .tp label{display:block;font-weight:700;color:var(--nv);font-size:15px;margin-bottom:6px}
 .tp .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .tp input,.tp select{width:100%;font:inherit;font-size:17px;padding:12px 12px;border:1px solid var(--ln);background:#fff;color:var(--nv);border-radius:0;-webkit-appearance:none;appearance:none}
+.tp input[aria-invalid="true"]{border-color:#C0392B;background:#FFF7F5}
 .tp .hint{font-size:12.5px;color:#6B7378;margin-top:4px;line-height:1.5}
+.tp .ferr{font-size:12.5px;color:#A93226;margin-top:4px;font-weight:700}
 .tp .seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ln)}
 .tp .seg button{font:inherit;font-size:15px;padding:12px 6px;border:0;background:#fff;color:var(--nv)}
 .tp .seg button[aria-pressed="true"]{background:var(--nv);color:#F3F0E9;font-weight:700}
+.tp .mx{display:grid;grid-template-columns:1fr 92px;gap:8px}
 .tpr{background:var(--nv);color:#F3F0E9;padding:22px 20px;margin:4px 0 10px}
 .tpr .g{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}
 .tpr .k{font-size:13px;letter-spacing:.12em;color:#B78B58;font-weight:700}
@@ -43,55 +48,79 @@
 .tpr .v small{font-size:16px;font-weight:400;margin-left:4px}
 .tpr .b{font-size:14px;color:#CFCABD}
 .tpr .w{margin-top:14px;font-size:13px;color:#CFCABD;text-align:center}
+.tpa{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 10px}
+.tpa button{font:inherit;font-size:15px;font-weight:700;padding:12px 8px;border:1px solid var(--nv);background:#fff;color:var(--nv);cursor:pointer}
 .tpwarn{border-left:3px solid #C0392B;background:#FBEDEA;color:#7A2418;padding:10px 14px;font-size:14px;margin:10px 0;display:none}
+.tpwarn p{margin:0 0 6px}.tpwarn p:last-child{margin:0}
+.ver{font-size:13px;color:#6B7378;border-top:1px solid var(--ln);padding-top:10px;margin-top:18px}
 </style>
-<form class="tp" id="tp" onsubmit="return false">
-<div class="row"><div><label for="rw">騎士體重（kg）</label><input id="rw" type="number" inputmode="decimal" min="30" max="150" step="0.5" value="70"></div>
-<div><label for="bw">車重（kg）</label><input id="bw" type="number" inputmode="decimal" min="5" max="20" step="0.1" value="8"><div class="hint">含水壺、碼錶等裝備</div></div></div>
+<form class="tp" id="tp" onsubmit="return false" novalidate>
+<div class="row"><div><label for="rw">騎士體重（kg）</label><input id="rw" type="number" inputmode="decimal" min="30" max="150" step="0.5" value="70" required><div class="hint">30～150 kg</div></div>
+<div><label for="bw">車重（kg）</label><input id="bw" type="number" inputmode="decimal" min="4" max="25" step="0.1" value="8" required><div class="hint">含水壺、碼錶等裝備，4～25 kg</div></div></div>
 <div class="row"><div><label for="tw">外胎標示寬度</label><select id="tw"><option value="25">25c</option><option value="26">26c</option><option value="28" selected>28c</option><option value="30">30c</option><option value="32">32c</option><option value="35">35c</option></select><div class="hint">看外胎側邊，例如 700×28c</div></div>
-<div><label for="rim">輪框內寬（mm）</label><input id="rim" type="number" inputmode="decimal" min="13" max="30" step="0.5" value="21"><div class="hint">輪組規格表的「內寬」</div></div></div>
+<div><label for="rim">輪框內寬（mm）</label><input id="rim" type="number" inputmode="decimal" min="13" max="30" step="0.5" value="21" required><div class="hint">輪組規格表的「內寬」，13～30 mm</div></div></div>
 <div><label>輪框類型</label><div class="seg" role="group" aria-label="輪框類型"><button type="button" id="hk" aria-pressed="true">有勾（Hooked）</button><button type="button" id="hl" aria-pressed="false">無勾（Hookless）</button></div></div>
+<div><label for="mx">外胎／輪框標示最高胎壓（選填）</label><div class="mx"><input id="mx" type="number" inputmode="decimal" step="0.1" placeholder="例如 7 或 100"><select id="mxu" aria-label="最高胎壓單位"><option value="bar">bar</option><option value="psi">psi</option></select></div><div class="hint">外胎側邊與輪框各有標示，請填<b>兩者中較低</b>的數值；填入後結果一定不會超過這個上限。</div></div>
 </form>
 <div class="tpr" aria-live="polite"><div class="g"><div><div class="k">前輪 FRONT</div><div class="v"><span id="fp">–</span><small>psi</small></div><div class="b"><span id="fb">–</span> bar</div></div><div><div class="k">後輪 REAR</div><div class="v"><span id="rp">–</span><small>psi</small></div><div class="b"><span id="rb">–</span> bar</div></div></div><div class="w">估算實際胎寬約 <span id="aw">–</span> mm｜系統總重 <span id="sw">–</span> kg</div></div>
-<div class="tpwarn" id="w1"></div>
-<div style="border:1px solid var(--ln);background:#fff;padding:14px 16px;margin:14px 0 6px;font-size:14px;line-height:1.75"><b>⚠️ 免責聲明</b><br>本計算器的結果僅為一般柏油路面的<b>起始參考值</b>，不代表適用於所有騎士、車輛與路況。實際胎壓會受外胎型號、輪框、內胎或無內胎、溫度與路面影響，請依實際騎乘感受微調。設定胎壓時，<b>不得超過外胎側邊與輪框標示的最高胎壓</b>（以兩者中較低者為準），也不得低於外胎標示的最低胎壓。鐵德鐵馬不對依本工具結果設定胎壓所造成的任何損失或傷害負責；如有疑問，請洽專業技師。</div>
+<div class="tpwarn" id="w1" role="status"></div>
+<div class="tpa"><button type="button" id="cp">複製計算結果</button><button type="button" id="sh">分享這組設定</button></div>
+<div style="border:1px solid var(--ln);background:#fff;padding:14px 16px;margin:14px 0 6px;font-size:14px;line-height:1.75"><b>⚠️ 免責聲明</b><br>本計算器的結果僅為一般柏油路面的<b>初步參考值</b>，不代表適用於所有騎士、車輛與路況，也不能取代外胎、輪框原廠的安全規範與專業技師的判斷。實際胎壓會受外胎型號、輪框、內胎或無內胎、溫度與路面影響，請依實際騎乘感受微調。設定胎壓時，<b>不得超過外胎側邊與輪框標示的最高胎壓</b>（以兩者中較低者為準），也不得低於外胎標示的最低胎壓。鐵德鐵馬不對依本工具結果設定胎壓所造成的任何損失或傷害負責；如有疑問，請洽專業技師。</div>
 
 <h2>怎麼使用這個結果</h2>
-<ul class="ft2"><li><b>路面粗糙或下雨</b>：可以從參考值往下降 3～5 psi，增加抓地力與舒適性。</li><li><b>平整路面、比賽</b>：維持參考值即可，不需要再打更高。</li><li><b>使用內胎</b>：胎壓太低容易夾破內胎，不建議低於參考值太多。</li><li><b>不得超過上限</b>：外胎側邊與輪框都有最高胎壓標示，以兩者中較低的為準。</li></ul>
+<ul class="ft2"><li><b>路面粗糙或下雨</b>：可以從參考值往下降 3～5 psi，增加抓地力與舒適性。</li><li><b>平整路面、比賽</b>：維持參考值即可，不需要再打更高。</li><li><b>使用內胎</b>：胎壓太低容易夾破內胎，不建議低於參考值太多。</li><li><b>不得超過上限</b>：外胎側邊與輪框都有最高胎壓標示，以兩者中較低的為準；在上方填入後，計算器會自動限制。</li></ul>
 
 <h2>計算方式</h2>
 <p>本工具採用「15% 輪胎下沉」原則：騎士與車重壓在輪胎上時，輪胎高度下沉約 15%，被視為滾動阻力、舒適與操控之間的平衡點。這個原則來自 Frank Berto 的輪胎量測研究，後來由 Jan Heine（Bicycle Quarterly）實測驗證。</p>
-<ul class="ft2"><li><b>公式</b>：胎壓（psi）＝ 153.6 × 單輪負重（磅）÷ 實際胎寬（mm）<sup>1.5785</sup> − 7.1685（依 Berto 量測圖表回歸的公開公式）</li><li><b>前後輪負重</b>：以前輪 48%、後輪 52% 估算。</li><li><b>校正</b>：公式結果再乘以 0.94，讓整體數值接近主流廠牌胎壓計算器的建議。</li><li><b>實際胎寬</b>：外胎標示寬度以內寬 19 mm 輪框為基準；內寬每增加 1 mm，胎寬約增加 0.4 mm。</li><li><b>無勾輪框</b>：依 ISO／ETRTO 規範，無勾輪框最高胎壓為 5 bar（72.5 psi），超過時結果會自動以上限顯示並提醒。</li></ul>
+<ul class="ft2"><li><b>公式</b>：胎壓（psi）＝ 153.6 × 單輪負重（磅）÷ 實際胎寬（mm）<sup>1.5785</sup> − 7.1685（依 Berto 量測圖表回歸的公開公式；1 kg ＝ 2.20462 磅）</li><li><b>前後輪負重</b>：以前輪 48%、後輪 52% 估算。</li><li><b>校正</b>：公式結果再乘以 0.94，讓整體數值接近主流廠牌胎壓計算器（以 SRAM AXS 胎壓指南為比對基準）。</li><li><b>實際胎寬</b>：外胎標示寬度以內寬 19 mm 輪框為基準；內寬每增加 1 mm，胎寬約增加 0.4 mm。</li><li><b>單位換算</b>：1 bar ＝ 14.5038 psi。</li><li><b>無勾輪框</b>：依 ETRTO／ISO 規範，無勾輪框最高胎壓為 5 bar（72.5 psi），超過時結果會自動以上限顯示並提醒。</li><li><b>標示上限</b>：填入外胎／輪框標示的最高胎壓後，結果不會超過該數值；有勾輪框沒有填上限、結果又超過 100 psi 時，會提醒先核對標示。</li><li><b>顯示下限</b>：結果低於 25 psi 時以 25 psi 顯示並提醒，請以外胎標示的最低胎壓為準。</li></ul>
 <p>本工具與 SRAM、Zipp 等品牌的胎壓計算器使用不同方法，結果會有些差異，兩者都只是起點。</p>
+<p class="ver">公式版本 <span id="vt">v1.1</span>｜最後更新 2026-12-11｜參考資料：<a href="https://axs.sram.com/guides/tire/pressure" target="_blank" rel="noopener" style="text-decoration:underline">SRAM AXS 胎壓指南</a>（比對基準）、ETRTO 無勾輪框 5 bar 上限規範、Frank Berto／Jan Heine《Bicycle Quarterly》輪胎下沉研究。</p>
 
 <h2>需要協助？</h2>
-<p>不確定輪框內寬、外胎是否相容無勾輪框，或想換更寬的外胎，歡迎來店或來電詢問。</p>
-<div class="bt"><a class="btn cu" href="/parts/#tires-outer">看外胎</a><a class="btn" href="/parts/#wheels">看輪組</a><a class="btn" href="tel:0916026267">電話詢問 0916-026267</a></div>
+<p>不確定輪框內寬、外胎是否相容無勾輪框，或想換更寬的外胎，歡迎來店或來電詢問。騎姿與重心分配也會影響前後輪負重，做一次 Fitting 可以讓設定更貼近你的實際騎乘。</p>
+<div class="bt"><a class="btn cu" href="/parts/#tires-outer" data-evt="calculator_to_product">看外胎</a><a class="btn" href="/parts/#wheels" data-evt="calculator_to_product">看輪組</a><a class="btn" href="/fitting/" data-evt="calculator_to_fitting fitting_inquiry">預約專業 Bike Fitting</a><a class="btn" href="tel:0916026267">電話詢問 0916-026267</a></div>
+<p>也可以試試 <a href="/calculators/frame-size/" style="text-decoration:underline">公路車尺寸推估器</a>。</p>
 </div></article>
+<script src="/assets/calc.js?v=1"></script>
+<script src="/assets/calc-ui.js?v=1"></script>
 <script>
 (function(){
-var $=function(i){return document.getElementById(i)},hookless=false;
+var $=function(i){return document.getElementById(i)},hookless=false,L=TB.TIRE.LIMITS,life=TBUI.lifecycle('tire_pressure'),last=null;
+var MSG={rider:'體重請填 '+L.rider[0]+'～'+L.rider[1]+' kg',bike:'車重請填 '+L.bike[0]+'～'+L.bike[1]+' kg',rim:'內寬請填 '+L.rim[0]+'～'+L.rim[1]+' mm',maxPsi:'上限請填 2～15 bar（約 30～220 psi）'};
+var FIELD={rider:'rw',bike:'bw',rim:'rim',maxPsi:'mx'};
+var NOTE={cap_hookless:'無勾輪框最高胎壓為 5 bar（72.5 psi），計算結果超過上限，已以上限顯示。建議改用更寬的外胎，或確認外胎是否適合無勾輪框。',
+ cap_label:'計算結果超過你填入的標示上限，已以上限顯示。建議改用更寬的外胎，或洽技師確認。',
+ floor:'計算結果偏低，已以 25 psi 顯示；請依外胎標示的最低胎壓為準。',
+ label_below_floor:'你填入的上限低於 25 psi，請再確認標示數值與單位。',
+ hookless_narrow:'多數無勾輪框建議搭配 28c 以上的外胎，請先確認輪框與外胎的相容表。',
+ check_label:'計算結果超過 100 psi：請先在上方填入外胎與輪框標示的最高胎壓，確認沒有超過上限再使用。'};
+function num(id){var v=$(id).value.trim();return v===''?null:parseFloat(v)}
+function input(){var mx=num('mx'),u=$('mxu').value;return {rider:num('rw'),bike:num('bw'),width:parseFloat($('tw').value),rim:num('rim'),hookless:hookless,maxPsi:mx==null?null:(u==='bar'?TB.barToPsi(mx):mx)}}
 function calc(){
- var rw=parseFloat($('rw').value),bw=parseFloat($('bw').value),tw=parseFloat($('tw').value),rim=parseFloat($('rim').value),w1=$('w1'),msg=[];
- if(!(rw>=30&&rw<=150&&bw>=4&&bw<=25&&rim>=13&&rim<=30)){['fp','rp','fb','rb','aw','sw'].forEach(function(i){$(i).textContent='–'});w1.style.display='block';w1.textContent='請輸入合理的數值：體重 30～150 kg、車重 4～25 kg、內寬 13～30 mm。';return}
- var K=0.94,sys=rw+bw,aw=tw+0.4*(rim-19),lb=2.20462;
- function p(load){return K*(153.6*load*lb/Math.pow(aw,1.5785)-7.1685)}
- var f=p(sys*0.48),r=p(sys*0.52),cap=72.5,capped=false;
- if(hookless&&(f>cap||r>cap)){capped=true;f=Math.min(f,cap);r=Math.min(r,cap)}
- if(f<25||r<25){msg.push('計算結果偏低，已以 25 psi 顯示；請依外胎標示的最低胎壓為準。');f=Math.max(f,25);r=Math.max(r,25)}
- if(capped)msg.push('無勾輪框最高胎壓為 5 bar（72.5 psi），計算結果超過上限，已以上限顯示。建議改用更寬的外胎，或確認外胎是否適合無勾輪框。');
- if(hookless&&tw<28)msg.push('多數無勾輪框建議搭配 28c 以上的外胎，請先確認輪框與外胎的相容表。');
- $('fp').textContent=Math.round(f);$('rp').textContent=Math.round(r);
- $('fb').textContent=(f/14.5038).toFixed(1);$('rb').textContent=(r/14.5038).toFixed(1);
- $('aw').textContent=aw.toFixed(1);$('sw').textContent=sys.toFixed(1);
- w1.style.display=msg.length?'block':'none';w1.textContent=msg.join(' ');
+ var i=input(),r=TB.tire(i),w1=$('w1');
+ Object.keys(FIELD).forEach(function(k){TBUI.fieldError($(FIELD[k]),r.ok||r.errors.indexOf(k)<0?'':MSG[k])});
+ if(!r.ok){['fp','rp','fb','rb','aw','sw'].forEach(function(id){$(id).textContent='–'});w1.style.display='block';w1.innerHTML='<p>請修正標示紅框的欄位，才能計算胎壓。</p>';last=null;life.result(false);return}
+ $('fp').textContent=r.show.frontPsi;$('rp').textContent=r.show.rearPsi;
+ $('fb').textContent=r.show.frontBar;$('rb').textContent=r.show.rearBar;
+ $('aw').textContent=r.actualWidth.toFixed(1);$('sw').textContent=r.systemKg.toFixed(1);
+ w1.style.display=r.notes.length?'block':'none';w1.innerHTML=r.notes.map(function(n){return '<p>'+NOTE[n]+'</p>'}).join('');
+ last={i:i,r:r};life.result(true);
 }
 function seg(h){hookless=h;$('hk').setAttribute('aria-pressed',String(!h));$('hl').setAttribute('aria-pressed',String(h));calc()}
-$('hk').onclick=function(){seg(false)};$('hl').onclick=function(){seg(true)};
-['rw','bw','tw','rim'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
-calc();
+$('hk').onclick=function(){life.input();seg(false)};$('hl').onclick=function(){life.input();seg(true)};
+['rw','bw','tw','rim','mx','mxu'].forEach(function(id){$(id).addEventListener('input',function(){life.input();calc()});$(id).addEventListener('change',calc)});
+function params(){return {rw:$('rw').value,bw:$('bw').value,tw:$('tw').value,rim:$('rim').value,hl:hookless?1:0,mx:$('mx').value,mxu:$('mx').value?$('mxu').value:''}}
+$('cp').onclick=function(){if(!last){return}var r=last.r,i=last.i;
+ var t='鐵德鐵馬 公路車胎壓計算器（參考值）\n前輪 '+r.show.frontPsi+' psi／'+r.show.frontBar+' bar\n後輪 '+r.show.rearPsi+' psi／'+r.show.rearBar+' bar\n'+i.width+'c 外胎、內寬 '+i.rim+' mm、'+(i.hookless?'無勾':'有勾')+'輪框'+(i.maxPsi!=null?'、標示上限 '+$('mx').value+' '+$('mxu').value:'')+'\n不得超過外胎與輪框標示的最高胎壓。\n'+TBUI.shareUrl(params());
+ TBUI.copy(t,$('cp'));TBUI.track('calculator_share','tire_pressure')};
+$('sh').onclick=function(){TBUI.share('公路車胎壓計算器｜鐵德鐵馬',TBUI.shareUrl(params()),$('sh'));TBUI.track('calculator_share','tire_pressure')};
+var h=TBUI.readHash();
+if(h.rw)$('rw').value=h.rw;if(h.bw)$('bw').value=h.bw;if(h.rim)$('rim').value=h.rim;if(h.mx)$('mx').value=h.mx;if(h.mxu==='psi'||h.mxu==='bar')$('mxu').value=h.mxu;
+if(h.tw&&$('tw').querySelector('option[value="'+h.tw+'"]'))$('tw').value=h.tw;
+if(h.hl==='1')seg(true);else calc();
 })();
 </script>
+
 </main>
 <footer class="fto"><div class="fg">
 <div><h3>TEDBIKE 鐵德鐵馬</h3><p>彰化市民族路129巷14號</p><p>電話：<a href="tel:0916026267">0916-026267</a></p><p>營業時間：週一至週五 11:00–20:00，週六 11:00–18:00，週日店休</p></div>
@@ -99,5 +128,5 @@ calc();
 <div><h3>服務與資訊</h3><ul><li><a href="/fitting/">專業 Bike Fitting</a></li><li><a href="/services/">維修、組裝與調校</a></li><li><a href="/about/">關於我們</a></li><li><a href="/articles/">自行車知識</a></li><li><a href="/calculators/tire-pressure/">胎壓計算器</a></li><li><a href="/calculators/frame-size/">尺寸推估器</a></li><li><a href="/news/">最新消息</a></li><li><a href="/contact/">門市資訊與預約</a></li><li><a href="https://www.facebook.com/TedBikeTaiwan/" target="_blank" rel="noopener">Facebook 粉絲專頁</a></li><li><a href="/privacy/">隱私權政策</a></li></ul></div>
 </div><div class="fine">鐵德鐵馬為 COLNAGO、WILIER、PINARELLO、CANNONDALE、ACOL、X-LAB 的經銷商。車款圖片來自各品牌官方網站。本網站使用 Google Analytics 統計瀏覽情形，詳見<a href="/privacy/" style="text-decoration:underline">隱私權政策</a>。<br>© 2020–2026 鐵德鐵馬 TEDBIKE</div></footer>
 <nav class="dock" aria-label="底部選單"><a href="/bikes/">車款</a><a href="/fitting/">Fitting</a><a href="tel:0916026267">撥打電話</a><a href="/contact/">來店預約</a></nav>
-<script src="/assets/app.js?v=7" defer></script>
+<script src="/assets/app.js?v=8" defer></script>
 </body></html>

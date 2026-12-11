@@ -1,5 +1,5 @@
 {
- "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。",
+ "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。 交車實錄、改裝升級另可加 case：{\"brand\": 品牌頁代號, \"related\": [[網址, 連結文字], ...]}，news.py 會在文章底部產生統一的「案例相關連結」區塊，並加上 case_view 分析事件；內容格式見 docs/CASE-TEMPLATE.md。",
  "items": [
   {
    "id": "colnago-c68-carbon-ti",
@@ -10,7 +10,11 @@
    "summary": "C68 車主升級義大利 Carbon-Ti 碳纖維齒片，Pogačar 與 UAE Team Emirates-XRG 戰駒上的同款品牌。",
    "image": "/img/colnago-c68-carbon-ti-01-1200.webp",
    "fit": "cover",
-   "pos": "60% 60%"
+   "pos": "60% 60%",
+   "case": {
+    "brand": "colnago",
+    "related": []
+   }
   },
   {
    "id": "dogma-f-family-delivery",
@@ -21,7 +25,16 @@
    "summary": "11 年前買下第一台 Kuota，這次與家人一起回來，訂下兩台 Pinarello Dogma F。",
    "image": "/img/dogma-f-family-delivery-02-1200.webp",
    "fit": "cover",
-   "pos": "50% 70%"
+   "pos": "50% 70%",
+   "case": {
+    "brand": "pinarello",
+    "related": [
+     [
+      "/bikes/pinarello-dogma-f/",
+      "Pinarello Dogma F 車款頁"
+     ]
+    ]
+   }
   },
   {
    "id": "xlab-ad9-delivery",
@@ -32,7 +45,24 @@
    "summary": "L 尺寸、No.6 輪組 52／58、SRAM Force E1，完整配置整車 6.965kg；車主已預約 3D 動態 Fitting。",
    "image": "/img/xlab-ad9-delivery-01-1200.webp",
    "fit": "cover",
-   "pos": "30% 70%"
+   "pos": "30% 70%",
+   "case": {
+    "brand": "xlab",
+    "related": [
+     [
+      "/bikes/xlab-ad9/",
+      "X-LAB AD9 車款頁"
+     ],
+     [
+      "/parts/no6-superlight-52-58/",
+      "No.6 Superlight 52／58 輪組"
+     ],
+     [
+      "/parts/maxxis-high-road/",
+      "MAXXIS High Road 外胎"
+     ]
+    ]
+   }
   },
   {
    "id": "wilier-filante-slr-id2-delivery",
@@ -43,7 +73,16 @@
    "summary": "金屬藍車架、紅色一體把，Dura-Ace Di2 搭 Miche Kleos 50。賽車，還是藝術品？",
    "image": "/img/wilier-filante-delivery-01-1200.webp",
    "fit": "cover",
-   "pos": "50% 60%"
+   "pos": "50% 60%",
+   "case": {
+    "brand": "wilier",
+    "related": [
+     [
+      "/bikes/wilier-filante-slr-id2/",
+      "Wilier Filante SLR ID2 車款頁"
+     ]
+    ]
+   }
   },
   {
    "id": "lava-dapeng-2026",

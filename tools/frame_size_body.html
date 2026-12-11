@@ -1,0 +1,78 @@
+<section class="pgh"><nav class="crumb" aria-label="麵包屑"><a href="/">首頁</a><span>›</span><a href="/services/">服務</a><span>›</span>工具<span>›</span>尺寸推估器</nav><h1>公路車尺寸推估器</h1><p class="lead">輸入身高與跨下長度，依各品牌官方資料，推估鐵德鐵馬經銷競賽車款的初步尺寸範圍。</p></section>
+<article class="art"><div class="in">
+<style>
+.tp{display:grid;gap:16px;margin:8px 0 22px}
+.tp label{display:block;font-weight:700;color:var(--nv);font-size:15px;margin-bottom:6px}
+.tp .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tp input,.tp select{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid var(--ln);background:#fff;color:var(--nv);border-radius:0;-webkit-appearance:none;appearance:none}
+.tp input[aria-invalid="true"]{border-color:#C0392B;background:#FFF7F5}
+.tp .hint{font-size:12.5px;color:#6B7378;margin-top:4px;line-height:1.5}
+.tp .ferr{font-size:12.5px;color:#A93226;margin-top:4px;font-weight:700}
+.fsh{background:var(--nv);color:#F3F0E9;padding:18px 20px;margin:0 0 14px;display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}
+.fsh .k{font-size:12.5px;letter-spacing:.1em;color:#B78B58;font-weight:700}.fsh .v{font-size:30px;font-weight:700;line-height:1.2}.fsh .v small{font-size:14px;font-weight:400;margin-left:3px}
+.fsl{list-style:none;margin:0 0 10px;padding:0;border-top:1px solid var(--ln)}
+.fsl li{padding:14px 0;border-bottom:1px solid var(--ln);display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline}
+.fsl .n{font-weight:700;color:var(--nv);font-size:15.5px}.fsl .n small{display:block;font-weight:400;font-size:12.5px;color:#B78B58;letter-spacing:.06em}
+.fsl .s{font-size:24px;font-weight:700;color:var(--nv);text-align:right;white-space:nowrap}.fsl .s em{font-style:normal;font-size:14px;font-weight:400;color:#6B7378}
+.fsl .d{grid-column:1/-1;font-size:12.5px;color:#6B7378;line-height:1.6}
+.in .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;padding:2px 7px;margin:0 6px 0 0;vertical-align:1px}
+.in .tag.o{background:var(--nv);color:#F3F0E9}.in .tag.e{background:#fff;color:#8A5A2B;border:1px solid #B78B58}
+.fsw{border-left:3px solid #C0392B;background:#FBEDEA;color:#7A2418;padding:10px 14px;font-size:14px;margin:10px 0;display:none}
+.fsw p{margin:0 0 6px}.fsw p:last-child{margin:0}
+.tpa{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 10px}
+.tpa button{font:inherit;font-size:15px;font-weight:700;padding:12px 8px;border:1px solid var(--nv);background:#fff;color:var(--nv);cursor:pointer}
+.lgd{font-size:13px;color:#6B7378;margin:0 0 12px;line-height:1.8}
+.ver{font-size:13px;color:#6B7378;border-top:1px solid var(--ln);padding-top:10px;margin-top:18px}
+.ver ul{margin:6px 0 0;padding-left:18px}
+</style>
+<form class="tp" onsubmit="return false" novalidate><div class="row"><div><label for="ht">身高（cm）</label><input id="ht" type="number" inputmode="decimal" min="145" max="205" step="0.5" value="175" required><div class="hint">145～205 cm</div></div>
+<div><label for="ins">跨下長度（cm）</label><input id="ins" type="number" inputmode="decimal" min="60" max="105" step="0.5" value="82" required><div class="hint">赤腳靠牆，書本夾在胯下往上頂，量書本上緣到地面（60～105 cm）</div></div></div></form>
+<div class="fsh" aria-live="polite"><div><div class="k">參考座墊高度</div><div class="v"><span id="sh">–</span><small>cm</small></div></div><div><div class="k">腿長比例</div><div class="v"><span id="lr">–</span><small>%</small></div></div></div>
+<div class="fsw" id="fw" role="status"></div>
+<p class="lgd"><span class="tag o">原廠尺寸表</span>品牌官方直接提供的身高／跨下長度尺寸建議　<span class="tag e">網站推估</span>品牌未公布身高表，由本站依官方幾何推估</p>
+<ul class="fsl" id="fl" aria-live="polite"></ul>
+<div class="tpa"><button type="button" id="cp">複製推估結果</button><button type="button" id="sb">分享這組數據</button></div>
+<p style="font-size:13.5px;color:#6B7378;margin:0 0 10px">Wilier Rapida、Pinarello New Dogma X 屬於耐力幾何，ACOL、X-LAB 車款請參考各車款頁的官方幾何表；這些車款品牌未公布身高對照表，無法用同樣方式推估，請來店量測後再建議尺寸。</p>
+<div style="border:1px solid var(--ln);background:#fff;padding:14px 16px;margin:14px 0 6px;font-size:14px;line-height:1.75"><b>⚠️ 免責聲明</b><br>本工具的結果只是依身高與跨下長度推估的<b>初步尺寸範圍</b>，不是購車建議，也不能取代原廠尺寸規範與專業 Fitting。手臂與軀幹長度、柔軟度、騎乘目標與習慣，都會影響適合的尺寸；一體把車款更難事後調整。各品牌官方資料若有更新，以官方最新資料為準。購買前請先預約 Fitting，由專業人員實際量測後再決定。鐵德鐵馬不對依本工具結果購買車架所造成的任何損失負責。</div>
+<div class="bt"><a class="btn cu" href="/fitting/" data-evt="calculator_to_fitting fitting_inquiry">預約 Fitting，確認真正尺寸</a><a class="btn" href="/bikes/" data-evt="calculator_to_product">看車款</a><a class="btn" href="tel:0916026267">電話詢問 0916-026267</a></div>
+
+<h2>怎麼推估的</h2>
+<ul class="ft2"><li><b>Colnago（原廠尺寸表）</b>：直接對照 Colnago 官方尺寸表（身高、跨下長度對應尺寸）。身高與跨下長度對到不同尺寸時，兩個都列出。</li><li><b>Cannondale（原廠尺寸表）</b>：對照 Cannondale 官方各尺寸的建議身高範圍，身高落在兩個尺寸重疊區時，兩個都列出。</li><li><b>Wilier Filante SLR ID2、Pinarello Dogma F（網站推估）</b>：這兩個品牌沒有公布官方身高對照表。本工具先查出同身高騎士在 Cannondale、Colnago Y1Rs 官方建議尺寸的車架 stack（高度）與 reach（長度）平均值，再找出 Wilier、Pinarello 官方幾何表中最接近的尺寸；距離計算以 stack 為主、reach 權重 0.5（reach 可由龍頭長度調整），兩個尺寸差距很小時兩個都列出。</li><li><b>參考座墊高度</b>：跨下長度 × 0.883，從五通中心量到座墊頂部（LeMond 公式），結果與 Colnago 官方表的座墊高度相近。</li><li><b>腿長比例</b>：跨下長度 ÷ 身高。一般約 45～47%；比例低於 42% 或高於 50% 時會提醒，代表上半身與腿的比例和一般人不同，更需要實際量測。</li><li><b>超出表格範圍</b>：Colnago 官方表涵蓋身高 155～196 cm、跨下長度 68～94 cm，超出時以最接近的列對照並提醒。</li></ul>
+<p>想了解 stack、reach 與尺寸怎麼選，可以看 <a href="/articles/road-bike-frame-size/" style="text-decoration:underline">公路車車架尺寸怎麼選？不能只看身高</a>；也可以試試 <a href="/calculators/tire-pressure/" style="text-decoration:underline">公路車胎壓計算器</a>。</p>
+<div class="ver">資料版本 <span id="vf">2026.12</span>｜最後核對 2026-12-11（各品牌 2026 年款官方資料）<ul>
+<li><a href="https://www.colnago.com/en-ae/size-guide" target="_blank" rel="noopener" style="text-decoration:underline">Colnago 官方尺寸表</a>：V5Rs／C72 Road、Y1Rs（原廠尺寸表）</li>
+<li><a href="https://www.cannondale.com/en/bikes/road/race/supersix-evo/supersix-evo-lab71-frameset" target="_blank" rel="noopener" style="text-decoration:underline">Cannondale SuperSix EVO（Gen 5）</a>：官方建議身高與幾何（原廠尺寸表）</li>
+<li><a href="https://usa.wilier.com/products/filante-slr-id2/" target="_blank" rel="noopener" style="text-decoration:underline">Wilier Filante SLR ID2</a>：官方幾何 stack／reach（網站推估）</li>
+<li><a href="https://pinarello.com/europe/en/bikes/road/competition/new-dogma-f" target="_blank" rel="noopener" style="text-decoration:underline">Pinarello Dogma F</a>：官方幾何 stack／reach（網站推估）</li>
+</ul></div>
+</div></article>
+<script src="/assets/calc.js?v=1"></script>
+<script src="/assets/calc-ui.js?v=1"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},L=TB.FRAME.LIMITS,life=TBUI.lifecycle('frame_size'),last=null;
+var MSG={height:'身高請填 '+L.height[0]+'～'+L.height[1]+' cm',inseam:'跨下長度請填 '+L.inseam[0]+'～'+L.inseam[1]+' cm'},FIELD={height:'ht',inseam:'ins'};
+function num(id){var v=$(id).value.trim();return v===''?null:parseFloat(v)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function calc(){
+ var r=TB.frame({height:num('ht'),inseam:num('ins')}),w=$('fw'),Lst=$('fl'),msg=[];
+ Object.keys(FIELD).forEach(function(k){TBUI.fieldError($(FIELD[k]),r.ok||r.errors.indexOf(k)<0?'':MSG[k])});
+ if(!r.ok){w.style.display='block';w.innerHTML='<p>請修正標示紅框的欄位，才能推估尺寸。</p>';Lst.innerHTML='';$('sh').textContent='–';$('lr').textContent='–';last=null;life.result(false);return}
+ $('sh').textContent=r.saddleCm.toFixed(1);$('lr').textContent=r.ratio.toFixed(1);
+ if(r.notes.indexOf('ratio')>=0)msg.push('腿長比例（'+r.ratio.toFixed(1)+'%）和一般人差異較大，請再確認跨下長度的量法；如果數字正確，代表更需要實際 Fitting 來決定尺寸。');
+ if(r.notes.indexOf('out_of_chart')>=0)msg.push('身高超出部分品牌官方尺寸表的範圍（155～196 cm），結果僅供參考。');
+ Lst.innerHTML=r.models.map(function(m){
+  return '<li><span class="n"><small>'+esc(m.brand.toUpperCase())+'</small>'+esc(m.name)+'</span><span class="s">'+m.sizes.map(esc).join(' <em>或</em> ')+'</span><span class="d"><span class="tag '+(m.official?'o">原廠尺寸表':'e">網站推估')+'</span>'+esc(m.basis)+'</span></li>'}).join('');
+ w.style.display=msg.length?'block':'none';w.innerHTML=msg.map(function(t){return '<p>'+t+'</p>'}).join('');
+ last=r;life.result(true);
+}
+['ht','ins'].forEach(function(id){$(id).addEventListener('input',function(){life.input();calc()})});
+function params(){return {ht:$('ht').value,ins:$('ins').value}}
+$('cp').onclick=function(){if(!last)return;
+ var t='鐵德鐵馬 公路車尺寸推估器（初步參考）\n身高 '+$('ht').value+' cm、跨下長度 '+$('ins').value+' cm\n參考座墊高度 '+last.saddleCm.toFixed(1)+' cm\n'+last.models.map(function(m){return m.name+'：'+m.sizes.join(' 或 ')+'（'+(m.official?'原廠尺寸表':'網站推估')+'）'}).join('\n')+'\n實際尺寸請以專業 Fitting 量測為準。\n'+TBUI.shareUrl(params());
+ TBUI.copy(t,$('cp'));TBUI.track('calculator_share','frame_size')};
+$('sb').onclick=function(){TBUI.share('公路車尺寸推估器｜鐵德鐵馬',TBUI.shareUrl(params()),$('sb'));TBUI.track('calculator_share','frame_size')};
+var h=TBUI.readHash();if(h.ht)$('ht').value=h.ht;if(h.ins)$('ins').value=h.ins;
+calc();
+})();
+</script>

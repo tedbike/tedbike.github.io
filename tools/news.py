@@ -10,7 +10,8 @@ data/news.json 是最新消息的唯一資料來源。新增或修改消息後�
   1. 首頁頂部公告輪播（最新 3 則）
   2. 首頁「最新消息」區塊（最新 3 則，含圖片、分類與日期）
   3. /news/ 文章總覽：最新消息、交車實錄、改裝升級分區列出（依日期新到舊），專業知識沿用 /articles/ 列表
-  4. 各消息頁：缺少 NewsArticle 結構化資料時補上；og:image 若仍是預設圖則改為消息主圖
+  4. 各消息頁：缺少 NewsArticle 結構化資料時補上；og:image 若仍是預設圖則改為消息主圖；
+     交車實錄／改裝升級加上 <body data-case>（GA4 case_view）與統一的「案例相關連結」區塊
   5. sitemap.xml：消息頁不存在時新增；只有實際變動的頁面才更新 lastmod
   6. search.json：消息、專業文章與服務頁（t 欄位）重新產生；商品條目不動，價格仍由 sync.py 管理
 """
@@ -73,7 +74,7 @@ def home_block(items):
                      f'<h3>{E(it["title"].split("｜")[-1] if it["title"].startswith(it["category"]) else it["title"])}</h3>'
                      f'<p>{E(it["summary"])}</p><span class="go">查看詳情 ›</span></div></a>')
     return ('<section class="sec"><div class="shd"><h2>最新消息</h2><a class="more" href="/news/">更多消息</a></div><div class="grid c3 nwg">\n'
-            + "\n".join(cards) + "</div></section>")
+            + "\n".join(cards) + '</div><div class="hcase"><span>精選案例</span><a href="/news/#delivery">交車實錄 ›</a><a href="/news/#mods">改裝升級 ›</a></div></section>')
 
 
 GROUPS = [("latest", "最新消息", "到貨通知、新產品、新色與店內動態。"),
@@ -106,6 +107,25 @@ def news_list(items, alist):
     out.append('<section class="sec" id="knowledge" style="scroll-margin-top:90px"><div class="shd"><h2>自行車專業知識</h2>'
                '<a class="more" href="/articles/">全部知識文章</a></div><p>Bike Fitting、車架尺寸與買車前的準備。</p>' + alist + "</section>")
     return "".join(out) + "</div>"
+
+
+BRANDS = {"colnago": "Colnago", "wilier": "Wilier", "pinarello": "Pinarello", "cannondale": "Cannondale", "acol": "ACOL", "xlab": "X-LAB"}
+
+
+def case_box(it):
+    """交車實錄／改裝升級文章底部的統一連結區塊（品牌、相關商品、Fitting、詢價、同類案例）。"""
+    c, g = it.get("case") or {}, group(it)
+    links = []
+    if c.get("brand") in BRANDS:
+        links.append(f'<a href="/brands/{c["brand"]}/">{BRANDS[c["brand"]]} 品牌與車款</a>')
+    links += [f'<a href="{E(u)}" data-evt="case_to_product">{E(t)}</a>' for u, t in c.get("related", [])]
+    links.append('<a href="/fitting/" data-evt="fitting_inquiry">專業 Bike Fitting</a>')
+    links.append(f'<a href="/news/#{g}">更多{group_name(it)}案例</a>')
+    return ('<div class="casebox"><h2>想要一台相同配置的車？</h2>'
+            '<p>車架尺寸、輪組與零件都可以依你的身體條件與預算調整。先 Fitting 再決定配置，交車時一起完成座艙設定。</p>'
+            '<ul class="ft2">' + "".join(f"<li>{x}</li>" for x in links) + '</ul>'
+            '<div class="bt"><a class="btn cu" href="tel:0916026267" data-evt="product_inquiry">電話詢價 0916-026267</a>'
+            '<a class="btn" href="https://www.facebook.com/TedBikeTaiwan/" target="_blank" rel="noopener" data-evt="product_inquiry">Facebook 私訊詢價</a></div></div>')
 
 
 def article_ld(it, page):
@@ -142,7 +162,14 @@ def page_entries(items):
              ("calculators/frame-size/index.html", "公路車尺寸推估器", "工具", "尺寸 車架尺寸 身高 跨高 跨下長度 座墊高度 stack reach Colnago Wilier Pinarello Cannondale 工具"),
              ("calculators/tire-pressure/index.html", "公路車胎壓計算器", "工具", "胎壓 計算器 psi bar 輪胎 外胎 內寬 無勾 hookless 工具"),
              ("about/index.html", "關於我們", "關於我們", "品牌故事 鐵德 Ted 陳彥霖 李牧鴻"),
-             ("contact/index.html", "門市資訊與預約", "聯絡", "地址 電話 營業時間 交通 停車 預約 彰化")]
+             ("contact/index.html", "門市資訊與預約", "聯絡", "地址 電話 營業時間 交通 停車 預約 彰化"),
+             ("brands/colnago/index.html", "Colnago 品牌與車款", "品牌", "Colnago 柯納哥 義大利 V5Rs C72 Y1Rs 經銷 公路車"),
+             ("brands/wilier/index.html", "Wilier 品牌與車款", "品牌", "Wilier Triestina 威廉 義大利 Filante Rapida 經銷 公路車"),
+             ("brands/pinarello/index.html", "Pinarello 品牌與車款", "品牌", "Pinarello 皮納瑞羅 義大利 Dogma F Dogma X 經銷 公路車"),
+             ("brands/cannondale/index.html", "Cannondale 品牌與車款", "品牌", "Cannondale 美國 SuperSix EVO LAB71 HiMod 經銷 公路車"),
+             ("brands/acol/index.html", "ACOL 品牌與車款", "品牌", "ACOL Alessandro Colnago WIAWIS 石墨烯 碳纖 IMPERO DIVINUS TUSCIA 經銷 公路車"),
+             ("brands/xlab/index.html", "X-LAB 品牌與車款", "品牌", "X-LAB XDS 喜德盛 Astana AD9 RT9 經銷 公路車"),
+             ("news/index.html", "文章總覽：最新消息、交車實錄、改裝升級", "文章", "文章 最新消息 交車實錄 交車 改裝 升級 案例 知識")]
     for f, n, c, x in pages:
         s = rd(f)
         out.append({"n": n, "u": "/" + f[:-10], "p": "", "i": meta(s, "og:image").replace(SITE, ""), "c": c,
@@ -188,6 +215,13 @@ def main(check=False):
         if '"@type":"NewsArticle"' not in t:
             t = t.replace("</head>", f'<script type="application/ld+json">{article_ld(it, t)}</script>\n</head>', 1)
         t = t.replace(f'property="og:image" content="{SITE}/img/og-home.jpg"', f'property="og:image" content="{SITE}{it["image"]}"')
+        if group(it) in ("delivery", "mods"):
+            t = re.sub(r'<body(?: data-case="[a-z]+")?>', f'<body data-case="{group(it)}">', t, count=1)
+            box = case_box(it)
+            if '<div class="casebox">' in t:
+                t = re.sub(r'<div class="casebox">.*?</div></div>', lambda m: box, t, count=1, flags=re.S)
+            else:
+                t = t.replace('<p class="src">', box + '\n<p class="src">', 1)
         files[p] = t
 
     changed = [p for p, t in files.items() if t != rd(p)]

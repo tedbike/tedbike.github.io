@@ -1,8 +1,9 @@
 (function(){
 function ev(n,p){try{if(window.gtag)gtag('event',n,Object.assign({page_path:location.pathname},p||{}))}catch(e){}}
 document.addEventListener('click',function(e){var a=e.target.closest('a,button');if(!a)return;var h=a.getAttribute('href')||'',d=a.getAttribute('data-evt');
- if(d){ev(d,{link_text:(a.textContent||'').trim().slice(0,40)});return}
+ if(d){d.split(/\s+/).forEach(function(n){if(n)ev(n,{link_text:(a.textContent||'').trim().slice(0,40)})});return}
  if(h.indexOf('tel:')==0)ev('click_phone');else if(h.indexOf('facebook.com')>-1||h.indexOf('m.me/')>-1)ev('click_facebook');else if(h.indexOf('google.com/maps')>-1||h.indexOf('maps.app.goo.gl')>-1)ev('click_map')});
+var cs=document.body&&document.body.getAttribute('data-case');if(cs)ev('case_view',{case_type:cs});
 /* news banner: auto-rotate every 5 s; pauses on hover/focus/touch; pause button; arrow keys */
 var w=document.querySelector('.nws');
 if(w){var dots=document.querySelectorAll('.nwd i'),n=w.children.length,t=null,hold=false,paused=false,pb=document.querySelector('.nwp');
