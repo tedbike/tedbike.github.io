@@ -156,9 +156,12 @@ section{padding-block:clamp(64px,9vw,120px)}
 @media(max-width:860px){.hcap{flex-direction:column;gap:2px;font-size:12px}}
 @keyframes rise{from{opacity:0;transform:translateX(40px)}}
 .trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ln)}
-.trust div{padding:22px 20px;border-right:1px solid var(--ln);font-size:14px}
-.trust div:last-child{border-right:0}
+.trust a{position:relative;display:block;padding:22px 44px 22px 20px;border-right:1px solid var(--ln);font-size:14px;color:var(--gr);transition:background .25s}
+.trust a:last-child{border-right:0}
+.trust a:hover{background:var(--wh)}
 .trust b{display:block;color:var(--nv);font-size:15px;margin-bottom:2px}
+.trust i{position:absolute;right:18px;top:50%;transform:translateY(-50%);font-style:normal;color:var(--cu);transition:transform .25s}
+.trust a:hover i{transform:translate(4px,-50%)}
 @media(max-width:860px){
  .hg{grid-template-columns:1fr;min-height:0;padding-top:28px;gap:8px}
  .hv{order:-1;margin-inline:-6px}
@@ -166,8 +169,8 @@ section{padding-block:clamp(64px,9vw,120px)}
  .ht .zh{margin:18px 0 10px}
  .hb .btn{flex:1 1 140px}
  .trust{grid-template-columns:1fr 1fr}
- .trust div:nth-child(2){border-right:0}.trust div:nth-child(-n+2){border-bottom:1px solid var(--ln)}
- .trust div{padding:16px 14px;font-size:13px}
+ .trust a:nth-child(2){border-right:0}.trust a:nth-child(-n+2){border-bottom:1px solid var(--ln)}
+ .trust a{padding:16px 30px 16px 14px;font-size:13px}.trust i{right:10px}
 }
 </style>
 <main id="top">
@@ -193,12 +196,12 @@ section{padding-block:clamp(64px,9vw,120px)}
    <div class="hd2" role="group" aria-label="切換車款"><button aria-label="Wilier Filante SLR ID2" aria-pressed="true"></button><button aria-label="Colnago Y1Rs 2027 車隊版" aria-pressed="false"></button></div>
   </div>
  </div>
- <div class="trust wrap">
-  <div><b>六大品牌經銷</b>Colnago・Wilier・Pinarello 等</div>
-  <div><b>先 Fitting 後買車</b>Velogicfit 3D 動態分析</div>
-  <div><b>專業組裝調校</b>Shimano SSC 服務</div>
-  <div><b>彰化門市</b>下交流道約 5 分鐘</div>
- </div>
+ <nav class="trust wrap" aria-label="服務重點">
+  <a href="/bikes/"><b>六大品牌經銷</b>Colnago・Wilier・Pinarello 等<i>→</i></a>
+  <a href="/fitting/"><b>先 Fitting 後買車</b>Velogicfit 3D 動態分析<i>→</i></a>
+  <a href="/services/"><b>專業組裝調校</b>Shimano SSC 服務<i>→</i></a>
+  <a href="/contact/"><b>彰化門市</b>下交流道約 5 分鐘<i>→</i></a>
+ </nav>
 </section>
 
 <style>
