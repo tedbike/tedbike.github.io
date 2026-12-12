@@ -107,7 +107,6 @@ section{padding-block:clamp(64px,9vw,120px)}
   </nav>
   <div class="ha">
    <a class="ic" href="/search/" aria-label="站內搜尋"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
-   <button class="ic" id="cOpen" aria-label="詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="cnt" id="cnt"></span></button>
    <a class="btn b1 hbk" data-evt="fitting_inquiry" href="#fitting">預約 Fitting</a>
   </div>
  </div>
@@ -473,7 +472,7 @@ footer .lg small{color:#AFB7BD}
 @media(max-width:860px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}}
 .tb{display:none}
 @media(max-width:860px){
- .tb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom)}
+ .tb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom)}
  .tb a,.tb button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:58px;font-size:11px;font-weight:700;color:var(--nv);position:relative}
  .tb svg{width:21px;height:21px}
  .tb .hl{color:var(--cud)}
@@ -505,66 +504,26 @@ footer .lg small{color:#AFB7BD}
  <a href="/bikes/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h6l2 7M10 9 8.5 6H7"/></svg>車款</a>
  <a href="#cats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg>分類</a>
  <a class="hl" data-evt="fitting_inquiry" href="#fitting"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="5" r="2"/><path d="M12 8v6l-3 6M12 14l3 6M7 11h10"/></svg>Fitting</a>
- <button id="cOpen2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>詢價清單<span class="cnt" id="cnt2"></span></button>
 </nav>
 
-<div class="dw r" id="cart" aria-hidden="true">
- <div class="sc0" data-close></div>
- <div class="pn" role="dialog" aria-label="詢價清單">
-  <div class="dh"><b>詢價清單</b><button class="ic" data-close aria-label="關閉"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-  <div class="ql" id="ql"></div>
-  <div class="dfoot">
-   <span class="demo">線上購物車與結帳尚未開放，目前請以電話或 Facebook 私訊詢價</span>
-   <button class="btn b1" id="copyQ">複製清單，私訊詢價</button>
-   <a class="btn b2" href="tel:0916026267">撥打 0916-026267</a>
-  </div>
- </div>
-</div>
-<div class="toast" id="toast" role="status"></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lgo" viewBox="26 34 89 53"><path fill="currentColor" d="M 44.722656 50.789062 C 35.550781 50.789062 28.089844 58.539062 28.089844 68.066406 C 28.089844 77.59375 35.550781 85.347656 44.722656 85.347656 C 53.890625 85.347656 61.351562 77.59375 61.351562 68.066406 C 61.351562 58.539062 53.890625 50.789062 44.722656 50.789062 M 44.722656 86.65625 C 34.828125 86.65625 26.78125 78.316406 26.78125 68.066406 C 26.78125 57.820312 34.828125 49.480469 44.722656 49.480469 C 54.613281 49.480469 62.660156 57.820312 62.660156 68.066406 C 62.660156 78.316406 54.613281 86.65625 44.722656 86.65625"/><path fill="currentColor" d="M 96.566406 50.789062 C 87.394531 50.789062 79.933594 58.539062 79.933594 68.066406 C 79.933594 77.59375 87.394531 85.347656 96.566406 85.347656 C 105.738281 85.347656 113.199219 77.59375 113.199219 68.066406 C 113.199219 58.539062 105.738281 50.789062 96.566406 50.789062 M 96.566406 86.65625 C 86.675781 86.65625 78.625 78.316406 78.625 68.066406 C 78.625 57.820312 86.675781 49.480469 96.566406 49.480469 C 106.457031 49.480469 114.503906 57.820312 114.503906 68.066406 C 114.503906 78.316406 106.457031 86.65625 96.566406 86.65625"/><path fill="currentColor" d="M 44.722656 68.722656 C 44.578125 68.722656 44.4375 68.675781 44.316406 68.582031 C 44.03125 68.355469 43.984375 67.945312 44.207031 67.664062 L 69.480469 35.71875 L 50.972656 35.71875 C 50.613281 35.71875 50.320312 35.425781 50.320312 35.0625 C 50.320312 34.703125 50.613281 34.410156 50.972656 34.410156 L 70.832031 34.410156 C 71.085938 34.410156 71.3125 34.554688 71.421875 34.78125 C 71.53125 35.003906 71.5 35.273438 71.347656 35.46875 L 45.234375 68.472656 C 45.105469 68.636719 44.914062 68.722656 44.722656 68.722656"/><path fill="currentColor" d="M 96.566406 68.816406 C 96.371094 68.816406 96.183594 68.730469 96.054688 68.570312 L 80.527344 49.070312 L 61.0625 48.976562 C 60.703125 48.976562 60.410156 48.679688 60.414062 48.320312 C 60.414062 47.960938 60.707031 47.667969 61.066406 47.667969 L 61.070312 47.667969 L 80.847656 47.765625 C 81.046875 47.765625 81.230469 47.855469 81.355469 48.011719 L 97.074219 67.757812 C 97.300781 68.039062 97.253906 68.449219 96.972656 68.675781 C 96.855469 68.769531 96.707031 68.816406 96.566406 68.816406"/><path fill="#F08438" d="M 97.6875 77.742188 C 94.117188 77.742188 90.519531 75.871094 88.519531 72.96875 C 88.414062 72.808594 88.234375 72.714844 88.039062 72.714844 L 53.335938 72.714844 C 53.144531 72.714844 52.964844 72.808594 52.855469 72.96875 C 50.855469 75.871094 47.257812 77.742188 43.691406 77.742188 C 40.421875 77.742188 37.589844 76.160156 35.957031 73.472656 L 40.472656 73.472656 C 42.402344 73.472656 43.972656 72.148438 43.972656 70.523438 L 43.972656 65.613281 C 43.972656 63.988281 42.402344 62.667969 40.472656 62.667969 L 35.957031 62.667969 C 37.589844 59.972656 40.417969 58.394531 43.691406 58.394531 C 47.257812 58.394531 50.855469 60.269531 52.855469 63.167969 C 52.964844 63.324219 53.144531 63.417969 53.335938 63.417969 L 88.039062 63.417969 C 88.234375 63.417969 88.414062 63.324219 88.519531 63.167969 C 90.519531 60.269531 94.117188 58.394531 97.6875 58.394531 C 100.957031 58.394531 103.785156 59.972656 105.421875 62.667969 L 100.90625 62.667969 C 98.976562 62.667969 97.410156 63.988281 97.410156 65.613281 L 97.410156 70.523438 C 97.410156 72.148438 98.976562 73.472656 100.90625 73.472656 L 105.421875 73.472656 C 103.785156 76.160156 100.957031 77.742188 97.6875 77.742188"/></symbol></svg>
 
 <script src="/assets/app.js" defer></script>
 <script>
 {
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const P=[{"id": "krex-kc150-se", "n": "KREX KC150 SE 公路車碳纖維輪組", "pr": "售價 NT$23,800", "img": "/img/v2/p-kc150se.webp"}, {"id": "krex-ares-t1-50", "n": "KREX ARES T1 碳纖維輪組（框高 50 mm）", "pr": "售價 NT$35,800", "img": "/img/v2/p-arest1.webp"}, {"id": "rt-z50", "n": "RT Z 50 碳纖維輪組", "pr": "售價 NT$39,800", "img": "/img/v2/p-rt-z50.webp"}, {"id": "camp-sr5-pro", "n": "CAMP SR5 Pro 公路車", "pr": "售價 NT$34,800", "img": "/img/v2/p-camp-sr5-pro.webp"}, {"id": "rc910-white", "n": "S-PHYRE RC910 公路車鞋 寬版 白色", "pr": "售價 NT$13,400", "img": "/img/v2/p-rc910.webp"}, {"id": "karmor-veliant-black", "n": "KARMOR Veliant 公路安全帽 霧黑", "pr": "售價 NT$8,800", "img": "/img/v2/p-veliant.webp"}, {"id": "100-speedcraft-polished-translucent-lavender", "n": "100% Speedcraft 運動太陽眼鏡 透紫框", "pr": "售價 NT$5,500", "img": "/img/v2/p-speedcraft.webp"}, {"id": "pd-r9300", "n": "DURA-ACE PD-R9300 卡踏", "pr": "售價 NT$8,300", "img": "/img/v2/p-r9300.webp"}];
 
 const hd=document.getElementById('hd');
 addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>10),{passive:true});
 
 function openD(el){el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
 function closeD(el){el.classList.remove('on');el.setAttribute('aria-hidden','true');document.body.style.overflow=''}
-const menu=document.getElementById('menu'),cart=document.getElementById('cart');
+const menu=document.getElementById('menu');
 document.getElementById('mOpen').onclick=()=>openD(menu);
-document.getElementById('cOpen').onclick=()=>{renderQ();openD(cart)};
-document.getElementById('cOpen2').onclick=()=>{renderQ();openD(cart)};
-document.querySelectorAll('[data-close]').forEach(e=>e.addEventListener('click',()=>{closeD(menu);closeD(cart)}));
-addEventListener('keydown',e=>{if(e.key==='Escape'){closeD(menu);closeD(cart)}});
+document.querySelectorAll('[data-close]').forEach(e=>e.addEventListener('click',()=>{closeD(menu)}));
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeD(menu)}});
 menu.querySelectorAll('.acc>button').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('op')));
 
-let Q=[];
-try{Q=JSON.parse(localStorage.getItem('tb2q')||'[]')}catch(e){}
-const save=()=>{try{localStorage.setItem('tb2q',JSON.stringify(Q))}catch(e){}};
-const toast=document.getElementById('toast');let tt;
-function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2200)}
-function sync(){
- const n=Q.length?String(Q.length):'';
- document.getElementById('cnt').textContent=n;document.getElementById('cnt2').textContent=n;
-}
-function renderQ(){
- const ql=document.getElementById('ql');
- const it=Q.map(id=>P.find(p=>p.id===id)).filter(Boolean);
- ql.innerHTML=it.length?it.map(p=>`<div class="qi"><img src="${esc(p.img)}" alt=""><div><b>${esc(p.n)}</b><span>${esc(p.pr)}</span></div><button data-rm="${p.id}" aria-label="移除">✕</button></div>`).join(''):'<p class="qe">清單是空的。在商品卡片點選購物袋圖示，即可加入詢價清單。</p>';
- ql.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{Q=Q.filter(x=>x!==b.dataset.rm);save();sync();renderQ()});
-}
-document.getElementById('copyQ').addEventListener('click',async()=>{
- const it=Q.map(id=>P.find(p=>p.id===id)).filter(Boolean);
- if(!it.length){say('清單是空的');return}
- const t='您好，想詢問以下商品：\n'+it.map(p=>'・'+p.n+'　'+p.pr).join('\n');
- try{await navigator.clipboard.writeText(t);say('已複製，可貼到 Facebook 私訊')}catch(e){say('無法自動複製，請直接來電詢問')}
-});
-sync();
 
 const hv=document.getElementById('hv');
 if(hv){const sls=[...hv.querySelectorAll('.sl')],dots=[...hv.querySelectorAll('.hd2 button')];
