@@ -52,6 +52,7 @@
 - 首頁區塊順序（桌機與手機相同）：Hero 雙車輪播（Wilier Filante SLR ID2、Colnago Y1Rs 2027 車隊版，白底圖）→ 選購分類 → 本週精選 → 新品上市 → 真實交車與改裝 → 最新消息（news.py 產生）→ Professional Bike Fitting → 品牌系列 → 來店看車。
 - 首頁所有價格都放在 `<a class="card" href="商品網址">…<div class="price">…</div></a>` 內，改 products.json 後跑 sync.py 會自動同步首頁價格。新增首頁商品時沿用這個結構；Hero 與 Filante 卡片的價格刻意寫「車架組 NT$238,000 起」（照片為皇家藍，屬 238,000 那組顏色）。
 - 「本週精選」與「真實交車與改裝」是手動挑選的內容，換商品或案例時直接改 index.html；「店內現貨」標籤只放在商品頁已註明現貨的商品。
+- 首頁本週精選的 RT Z 50（售價 NT$39,800）與 CAMP SR5 Pro（售價 NT$34,800）還沒有商品頁，也不在 products.json；價格寫死在首頁卡片（`<div class="card">`，非連結），照片為店主門市實拍（img/v2/p-rt-z50.webp、p-camp-sr5-pro.webp）。改價格要直接改 index.html；之後建立商品頁時改成 `<a class="card" href=…>` 並加進 products.json。
 - 詢價清單（購物袋圖示）只在瀏覽器內記錄、可複製到 Facebook 私訊；線上購物車與結帳尚未開放，頁面已如實說明，不要寫成可以結帳。
 - 工具頁放在 `calculators/`，選單位置：服務 → 工具 → 各工具（桌機 dd2、手機 mg2）（`tools/` 是維護腳本，不要放網頁）。規則見下方「專業計算器」。
 - 不得虛構價格、庫存、評價、證照；未確認的資料不上線。
