@@ -132,9 +132,9 @@ section{padding-block:clamp(64px,9vw,120px)}
 <style>
 .hero{position:relative;overflow:hidden}
 .hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:clamp(20px,4vw,60px);min-height:min(calc(100svh - 108px),760px);padding-block:clamp(40px,6vw,80px)}
-.ht h1{font:200 clamp(52px,8.4vw,116px)/.92 var(--en);letter-spacing:-.01em;color:var(--nv)}
-.ht h1 b{font-weight:800;display:block}
-.ht h1 .kick{display:block;font:600 12px/1.4 var(--en);letter-spacing:.22em;margin:0 0 14px}
+.ht .h1{font:200 clamp(52px,8.4vw,116px)/.92 var(--en);letter-spacing:-.01em;color:var(--nv)}
+.ht .h1 b{font-weight:800;display:block}
+.ht .h1 .kick{display:block;font:600 12px/1.4 var(--en);letter-spacing:.22em;margin:0 0 14px}
 .ht .zh{font-size:clamp(20px,2.2vw,28px);font-weight:700;color:var(--nv);margin:26px 0 16px;letter-spacing:.06em}
 .ht p.in{max-width:440px;color:var(--gr);margin:0 0 34px}
 .hb{display:flex;gap:12px;flex-wrap:wrap}
@@ -165,7 +165,7 @@ section{padding-block:clamp(64px,9vw,120px)}
 @media(max-width:860px){
  .hg{grid-template-columns:1fr;min-height:0;padding-top:28px;gap:8px}
  .hv{order:-1;margin-inline:-6px}
- .ht h1{font-size:clamp(48px,15vw,72px)}
+ .ht .h1{font-size:clamp(48px,15vw,72px)}
  .ht .zh{margin:18px 0 10px}
  .hb .btn{flex:1 1 140px}
  .trust{grid-template-columns:1fr 1fr}
@@ -174,34 +174,43 @@ section{padding-block:clamp(64px,9vw,120px)}
 }
 </style>
 <main id="top">
-<section class="hero" style="padding:0">
- <div class="hg wrap">
-  <div class="ht">
-   <h1><span class="kick">鐵德鐵馬 TEDBIKE・European Cycling Boutique</span>RIDE<b>BETTER.</b></h1>
-   <p class="zh">選對裝備，騎出更好的自己。</p>
-   <p class="in">彰化鐵德鐵馬，世界頂級自行車的經銷與選品店。從 Velogicfit 3D 動態 Fitting 到每一顆零件的組裝調校，我們先懂你的身體，再為你挑一台車。</p>
-   <div class="hb"><a class="btn b1" href="#selected">探索全部商品</a><a class="btn b2" data-evt="fitting_inquiry" href="#fitting">預約 Fitting</a></div>
-  </div>
-  <div class="hv" id="hv" aria-roledescription="輪播" aria-label="主打車款">
-   <div class="hs">
-    <figure class="sl on" aria-hidden="false">
-     <img src="/img/v2/hero-filante.webp" width="1600" height="977" alt="Wilier Filante SLR ID2 全能空力公路車" fetchpriority="high">
-     <figcaption class="hcap"><span><b>WILIER FILANTE SLR ID2</b>　義大利全能空力旗艦</span><a class="card" href="/bikes/wilier-filante-slr-id2/"><div class="price">車架組 NT$238,000 起</div> →</a></figcaption>
-    </figure>
-    <figure class="sl" aria-hidden="true">
-     <img src="/img/v2/hero-y1rs-2027.webp" width="886" height="541" alt="Colnago Y1Rs 2027 車隊版塗裝" decoding="async">
-     <figcaption class="hcap"><span><b>COLNAGO Y1Rs</b>　2027 車隊版塗裝</span><a href="/news/colnago-y1rs-2027-team-livery/" tabindex="-1">新塗裝供貨與價格請洽店內 →</a></figcaption>
-    </figure>
-   </div>
-   <div class="hd2" role="group" aria-label="切換車款"><button aria-label="Wilier Filante SLR ID2" aria-pressed="true"></button><button aria-label="Colnago Y1Rs 2027 車隊版" aria-pressed="false"></button></div>
+<section class="ft f0" id="fit-hero" aria-label="Professional Bike Fitting">
+ <div class="wrap f0g">
+  <figure class="f0v">
+   <video id="fvid" muted loop playsinline autoplay preload="metadata" poster="/img/v2/f-poster.webp" aria-label="Velogicfit × ORBBEC 3D 雙側同步動態捕捉畫面"><source src="/media/fitting-3d.mp4" type="video/mp4"></video>
+  </figure>
+  <div class="f0t">
+   <p class="kick">Professional Bike Fitting・彰化鐵德鐵馬</p>
+   <h1>先 Fitting，<br>後買車。</h1>
+   <p class="f0l">全面導入 Velogicfit 最高階系統，搭配 ORBBEC 3D 雙邊同步動態捕捉。不只調整座墊高低，而是找出左右踩踏差異、代償動作與力量流失點，讓身體與單車真正協同。</p>
+   <ul class="f0n">
+    <li><b>150</b><span>位 3D Fitting 客戶<br>2024–2026</span></li>
+    <li><b>3D</b><span>雙側同步<br>動態捕捉</span></li>
+   </ul>
+   <div class="hb"><a class="btn b1" href="/fitting/" data-evt="fitting_inquiry">了解 Fitting 服務</a><a class="btn b2" href="#selected">本週精選 ↓</a></div>
+   <p class="f0s">客戶來自台北、高雄到台東・彰化交流道下約 5 分鐘</p>
   </div>
  </div>
- <nav class="trust wrap" aria-label="服務重點">
-  <a href="/bikes/"><b>六大品牌經銷</b>Colnago・Wilier・Pinarello 等<i>→</i></a>
-  <a href="/fitting/"><b>先 Fitting 後買車</b>Velogicfit 3D 動態分析<i>→</i></a>
-  <a href="/services/"><b>專業組裝調校</b>Shimano SSC 服務<i>→</i></a>
-  <a href="/contact/"><b>彰化門市</b>下交流道約 5 分鐘<i>→</i></a>
- </nav>
+</section>
+
+<section class="sel" id="selected">
+ <div class="wrap">
+  <div class="sh"><div><p class="kick">TEDBIKE Selected</p><h2><b>本週</b>精選</h2><p>鐵德親自挑選、店內實際販售的商品。價格皆為店內建議售價，庫存以店內為準。</p></div><a class="more" href="/parts/">全部零件 →</a></div>
+  <div class="chips" role="group" aria-label="篩選精選商品">
+   <button aria-pressed="true" data-f="all">全部</button><button aria-pressed="false" data-f="bike">車款</button><button aria-pressed="false" data-f="wheel">碳纖維輪組</button><button aria-pressed="false" data-f="gear">人身部品</button><button aria-pressed="false" data-f="part">零件</button>
+  </div>
+  <div class="pg" id="pg">
+  <article class="pc" data-c="wheel" data-id="krex-kc150-se"><a class="card" href="/parts/krex-kc150-se/"><div class="pi"><img src="/img/v2/p-kc150se.webp" loading="lazy" decoding="async" width="800" height="800" alt="KREX KC150 SE 公路車碳纖維輪組"><span class="bd ok">店內現貨</span></div><div class="pb"><span class="br">KREX</span><h3>KREX KC150 SE 公路車碳纖維輪組</h3><p class="nt">整組約 1200 g</p><div class="price">售價 NT$23,800</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="krex-kc150-se" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <article class="pc" data-c="wheel" data-id="krex-ares-t1-50"><a class="card" href="/parts/krex-ares-t1-50/"><div class="pi"><img src="/img/v2/p-arest1.webp" loading="lazy" decoding="async" width="800" height="800" alt="KREX ARES T1 碳纖維輪組（框高 50 mm）"><span class="bd ok">店內現貨</span></div><div class="pb"><span class="br">KREX</span><h3>KREX ARES T1 碳纖維輪組（框高 50 mm）</h3><p class="nt">SHIMANO 棘輪座</p><div class="price">售價 NT$35,800</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="krex-ares-t1-50" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <article class="pc sp" data-c="wheel" data-id="rt-z50"><div class="card"><div class="pi"><img src="/img/v2/p-rt-z50.webp" loading="lazy" decoding="async" width="900" height="675" alt="RT Z 50 碳纖維輪組"><span class="bd">店內實拍</span></div><div class="pb"><span class="br">RT</span><h3>RT Z 50 碳纖維輪組</h3><p class="nt">Center Lock 碟煞輪組</p><div class="price">售價 NT$39,800</div><a class="dt" href="tel:0916026267" data-evt="product_inquiry">電話詢問</a></div></div><button class="qb" data-q="rt-z50" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <article class="pc sp" data-c="bike" data-id="camp-sr5-pro"><div class="card"><div class="pi"><img src="/img/v2/p-camp-sr5-pro.webp" loading="lazy" decoding="async" width="900" height="675" alt="CAMP SR5 Pro 公路車"><span class="bd">店內實拍</span></div><div class="pb"><span class="br">CAMP</span><h3>CAMP SR5 Pro 公路車</h3><p class="nt">SHIMANO 105 套件・店內有白、紫兩色</p><div class="price">售價 NT$34,800</div><a class="dt" href="tel:0916026267" data-evt="product_inquiry">電話詢問</a></div></div><button class="qb" data-q="camp-sr5-pro" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <article class="pc" data-c="gear" data-id="rc910-white"><a class="card" href="/gear/shoes/rc910-white/"><div class="pi"><img src="/img/v2/p-rc910.webp" loading="lazy" decoding="async" width="800" height="800" alt="S-PHYRE RC910 公路車鞋 寬版 白色"></div><div class="pb"><span class="br">SHIMANO</span><h3>S-PHYRE RC910 公路車鞋 寬版 白色</h3><p class="nt">旗艦公路車鞋</p><div class="price">售價 NT$13,400</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="rc910-white" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <article class="pc" data-c="gear" data-id="karmor-veliant-black"><a class="card" href="/gear/helmets/karmor-veliant-black/"><div class="pi"><img src="/img/v2/p-veliant.webp" loading="lazy" decoding="async" width="800" height="800" alt="KARMOR Veliant 公路安全帽 霧黑"></div><div class="pb"><span class="br">KARMOR</span><h3>KARMOR Veliant 公路安全帽 霧黑</h3><p class="nt">公路安全帽</p><div class="price">售價 NT$8,800</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="karmor-veliant-black" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <article class="pc" data-c="gear" data-id="100-speedcraft-polished-translucent-lavender"><a class="card" href="/gear/eyewear/speedcraft-polished-translucent-lavender/"><div class="pi"><img src="/img/v2/p-speedcraft.webp" loading="lazy" decoding="async" width="800" height="800" alt="100% Speedcraft 運動太陽眼鏡 透紫框"></div><div class="pb"><span class="br">100%</span><h3>100% Speedcraft 運動太陽眼鏡 透紫框</h3><p class="nt">紫鍍膜鏡片</p><div class="price">售價 NT$5,500</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="100-speedcraft-polished-translucent-lavender" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <article class="pc" data-c="part" data-id="pd-r9300"><a class="card" href="/parts/pd-r9300/"><div class="pi"><img src="/img/v2/p-r9300.webp" loading="lazy" decoding="async" width="800" height="800" alt="DURA-ACE PD-R9300 卡踏"></div><div class="pb"><span class="br">SHIMANO</span><h3>DURA-ACE PD-R9300 卡踏</h3><p class="nt">SPD-SL 旗艦卡踏</p><div class="price">售價 NT$8,300</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="pd-r9300" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  </div>
+  <p class="snote">「店內現貨」只標示於商品頁已註明現貨的商品；「店內實拍」為門市實車照片。實際庫存以店內為準。</p>
+ </div>
 </section>
 
 <style>
@@ -221,17 +230,12 @@ section{padding-block:clamp(64px,9vw,120px)}
 @media(max-width:900px){.cg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cc{aspect-ratio:1/1.08}.cc .cl{padding:14px}.cl i{width:32px;height:32px}.cl small{font-size:9px;letter-spacing:.14em}}
 @media(max-width:420px){.cl i{display:none}}
 </style>
-<section class="wrap" id="cats">
- <div class="sh"><div><p class="kick">Shop by category</p><h2><b>選購</b>分類</h2></div><a class="more" href="/bikes/">全部車款 →</a></div>
- <div class="cg">
-  <a class="cc ct" href="/bikes/"><img src="/img/v2/cat-bikes.webp" width="900" height="570" loading="lazy" decoding="async" alt="Pinarello 公路車"><div class="cl"><div><small>Bikes &amp; Frames</small><h3>整車與車架</h3></div><i>→</i></div></a>
-  <a class="cc ct" href="/parts/#wheels"><img src="/img/v2/cat-wheels.webp" width="900" height="900" loading="lazy" decoding="async" alt="Vision Metron 60 RS CS 碳纖維輪組"><div class="cl"><div><small>Carbon Wheels</small><h3>碳纖維輪組</h3></div><i>→</i></div></a>
-  <a class="cc ct" href="/parts/"><img src="/img/v2/cat-parts.webp" width="900" height="900" loading="lazy" decoding="async" alt="SHIMANO 卡踏"><div class="cl"><div><small>Components</small><h3>自行車零件</h3></div><i>→</i></div></a>
-  <a class="cc ct" href="/gear/"><img src="/img/v2/cat-gear.webp" width="900" height="900" loading="lazy" decoding="async" alt="SHIMANO S-PHYRE 車鞋"><div class="cl"><div><small>Rider Gear</small><h3>人身部品</h3></div><i>→</i></div></a>
-  <a class="cc" href="/news/#mods"><img src="/img/v2/cat-mods.webp" width="900" height="506" loading="lazy" decoding="async" alt="Colnago C68 改裝碳纖維齒片"><div class="cl"><div><small>Upgrades</small><h3>配件與改裝</h3></div><i>→</i></div></a>
-  <a class="cc" href="/fitting/"><img src="/img/v2/cat-fit.webp" width="900" height="914" loading="lazy" decoding="async" alt="Fitting 室動態量測" style="object-position:50% 30%"><div class="cl"><div><small>Bike Fitting</small><h3>專業 Fitting</h3></div><i>→</i></div></a>
- </div>
-</section>
+<div class="wrap nws2" id="news">
+<section class="sec"><div class="shd"><h2>最新消息</h2><a class="more" href="/news/">更多消息</a></div><div class="grid c3 nwg">
+<a class="card" href="/news/colnago-c68-carbon-ti/"><div class="ph"><img src="/img/colnago-c68-carbon-ti-01-1200.webp" srcset="/img/colnago-c68-carbon-ti-01-640.webp 640w, /img/colnago-c68-carbon-ti-01-1200.webp 1200w" sizes="(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw" loading="lazy" decoding="async" class="dk" style="object-position:60% 60%" alt=""></div><div class="cb"><div class="yr">改裝升級｜<time datetime="2026-12-11">2026-12-11</time></div><h3>COLNAGO C68 × Carbon-Ti 碳纖維齒片</h3><p>C68 車主升級義大利 Carbon-Ti 碳纖維齒片，Pogačar 與 UAE Team Emirates-XRG 戰駒上的同款品牌。</p><span class="go">查看詳情 ›</span></div></a>
+<a class="card" href="/news/dogma-f-family-delivery/"><div class="ph"><img src="/img/dogma-f-family-delivery-02-1200.webp" srcset="/img/dogma-f-family-delivery-02-640.webp 640w, /img/dogma-f-family-delivery-02-1200.webp 1200w" sizes="(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw" loading="lazy" decoding="async" class="dk" style="object-position:50% 70%" alt=""></div><div class="cb"><div class="yr">交車實錄｜<time datetime="2026-12-10">2026-12-10</time></div><h3>11 年後再回來：一家人一起訂下兩台 Pinarello Dogma F</h3><p>11 年前買下第一台 Kuota，這次與家人一起回來，訂下兩台 Pinarello Dogma F。</p><span class="go">查看詳情 ›</span></div></a>
+<a class="card" href="/news/xlab-ad9-delivery/"><div class="ph"><img src="/img/xlab-ad9-delivery-01-1200.webp" srcset="/img/xlab-ad9-delivery-01-640.webp 640w, /img/xlab-ad9-delivery-01-1200.webp 1200w" sizes="(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw" loading="lazy" decoding="async" class="dk" style="object-position:30% 70%" alt=""></div><div class="cb"><div class="yr">交車實錄｜<time datetime="2026-12-10">2026-12-10</time></div><h3>6.965kg 的空力猛獸：X-LAB AD9 客訂新車</h3><p>L 尺寸、No.6 輪組 52／58、SRAM Force E1，完整配置整車 6.965kg；車主已預約 3D 動態 Fitting。</p><span class="go">查看詳情 ›</span></div></a></div><div class="hcase"><span>精選案例</span><a href="/news/#delivery">交車實錄 ›</a><a href="/news/#mods">改裝升級 ›</a></div></section>
+</div>
 
 <style>
 .sel{background:var(--wh);border-block:1px solid var(--ln)}
@@ -265,23 +269,27 @@ section{padding-block:clamp(64px,9vw,120px)}
 @media(max-width:1000px){.pg{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.pc .price{font-size:15px}.dt{font-size:13px;margin-right:50px}.pg{grid-template-columns:repeat(2,minmax(0,1fr))}.pb{padding:12px}.pb h3{font-size:14px}.pr{font-size:17px}.pb .nt{display:none}.bd{top:8px;left:8px;font-size:11px;padding:3px 7px}.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--px)*-1);padding-inline:var(--px);scrollbar-width:none}.chips button{flex:none}}
 </style>
-<section class="sel" id="selected">
+<section class="ft" id="fitting">
  <div class="wrap">
-  <div class="sh"><div><p class="kick">TEDBIKE Selected</p><h2><b>本週</b>精選</h2><p>鐵德親自挑選、店內實際販售的商品。價格皆為店內建議售價，庫存以店內為準。</p></div><a class="more" href="/parts/">全部零件 →</a></div>
-  <div class="chips" role="group" aria-label="篩選精選商品">
-   <button aria-pressed="true" data-f="all">全部</button><button aria-pressed="false" data-f="bike">車款</button><button aria-pressed="false" data-f="wheel">碳纖維輪組</button><button aria-pressed="false" data-f="gear">人身部品</button><button aria-pressed="false" data-f="part">零件</button>
+  <div class="sh"><div><p class="kick">Fitting Equipment & Process</p><h2><b>Fitting</b> 設備與流程</h2><p>從訪談、身體評估到雙邊 3D 動態分析，每一步都有數據依據。</p></div><a class="more" href="/fitting/" style="color:#fff">完整介紹</a></div>
+  <div class="eq">
+   <div><small>3D DYNAMIC</small><h3>Velogicfit 3D</h3><p>在實際踩踏中即時調整騎乘姿勢。</p></div>
+   <div><small>MOTION CAPTURE</small><h3>ORBBEC 動態捕捉</h3><p>雙側同步，量測關節角度與踩踏軌跡。</p></div>
+   <div><small>PRESSURE MAP</small><h3>Prologo MyOwn</h3><p>座墊壓力分析，找出適合你的座墊。</p></div>
+   <div><small>SERVICE</small><h3>Shimano SSC</h3><p>專業服務與調校，Fitting 結果落實到車上。</p></div>
   </div>
-  <div class="pg" id="pg">
-  <article class="pc" data-c="wheel" data-id="krex-kc150-se"><a class="card" href="/parts/krex-kc150-se/"><div class="pi"><img src="/img/v2/p-kc150se.webp" loading="lazy" decoding="async" width="800" height="800" alt="KREX KC150 SE 公路車碳纖維輪組"><span class="bd ok">店內現貨</span></div><div class="pb"><span class="br">KREX</span><h3>KREX KC150 SE 公路車碳纖維輪組</h3><p class="nt">整組約 1200 g</p><div class="price">售價 NT$23,800</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="krex-kc150-se" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
-  <article class="pc" data-c="wheel" data-id="krex-ares-t1-50"><a class="card" href="/parts/krex-ares-t1-50/"><div class="pi"><img src="/img/v2/p-arest1.webp" loading="lazy" decoding="async" width="800" height="800" alt="KREX ARES T1 碳纖維輪組（框高 50 mm）"><span class="bd ok">店內現貨</span></div><div class="pb"><span class="br">KREX</span><h3>KREX ARES T1 碳纖維輪組（框高 50 mm）</h3><p class="nt">SHIMANO 棘輪座</p><div class="price">售價 NT$35,800</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="krex-ares-t1-50" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
-  <article class="pc sp" data-c="wheel" data-id="rt-z50"><div class="card"><div class="pi"><img src="/img/v2/p-rt-z50.webp" loading="lazy" decoding="async" width="900" height="675" alt="RT Z 50 碳纖維輪組"><span class="bd">店內實拍</span></div><div class="pb"><span class="br">RT</span><h3>RT Z 50 碳纖維輪組</h3><p class="nt">Center Lock 碟煞輪組</p><div class="price">售價 NT$39,800</div><a class="dt" href="tel:0916026267" data-evt="product_inquiry">電話詢問</a></div></div><button class="qb" data-q="rt-z50" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
-  <article class="pc sp" data-c="bike" data-id="camp-sr5-pro"><div class="card"><div class="pi"><img src="/img/v2/p-camp-sr5-pro.webp" loading="lazy" decoding="async" width="900" height="675" alt="CAMP SR5 Pro 公路車"><span class="bd">店內實拍</span></div><div class="pb"><span class="br">CAMP</span><h3>CAMP SR5 Pro 公路車</h3><p class="nt">SHIMANO 105 套件・店內有白、紫兩色</p><div class="price">售價 NT$34,800</div><a class="dt" href="tel:0916026267" data-evt="product_inquiry">電話詢問</a></div></div><button class="qb" data-q="camp-sr5-pro" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
-  <article class="pc" data-c="gear" data-id="rc910-white"><a class="card" href="/gear/shoes/rc910-white/"><div class="pi"><img src="/img/v2/p-rc910.webp" loading="lazy" decoding="async" width="800" height="800" alt="S-PHYRE RC910 公路車鞋 寬版 白色"></div><div class="pb"><span class="br">SHIMANO</span><h3>S-PHYRE RC910 公路車鞋 寬版 白色</h3><p class="nt">旗艦公路車鞋</p><div class="price">售價 NT$13,400</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="rc910-white" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
-  <article class="pc" data-c="gear" data-id="karmor-veliant-black"><a class="card" href="/gear/helmets/karmor-veliant-black/"><div class="pi"><img src="/img/v2/p-veliant.webp" loading="lazy" decoding="async" width="800" height="800" alt="KARMOR Veliant 公路安全帽 霧黑"></div><div class="pb"><span class="br">KARMOR</span><h3>KARMOR Veliant 公路安全帽 霧黑</h3><p class="nt">公路安全帽</p><div class="price">售價 NT$8,800</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="karmor-veliant-black" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
-  <article class="pc" data-c="gear" data-id="100-speedcraft-polished-translucent-lavender"><a class="card" href="/gear/eyewear/speedcraft-polished-translucent-lavender/"><div class="pi"><img src="/img/v2/p-speedcraft.webp" loading="lazy" decoding="async" width="800" height="800" alt="100% Speedcraft 運動太陽眼鏡 透紫框"></div><div class="pb"><span class="br">100%</span><h3>100% Speedcraft 運動太陽眼鏡 透紫框</h3><p class="nt">紫鍍膜鏡片</p><div class="price">售價 NT$5,500</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="100-speedcraft-polished-translucent-lavender" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
-  <article class="pc" data-c="part" data-id="pd-r9300"><a class="card" href="/parts/pd-r9300/"><div class="pi"><img src="/img/v2/p-r9300.webp" loading="lazy" decoding="async" width="800" height="800" alt="DURA-ACE PD-R9300 卡踏"></div><div class="pb"><span class="br">SHIMANO</span><h3>DURA-ACE PD-R9300 卡踏</h3><p class="nt">SPD-SL 旗艦卡踏</p><div class="price">售價 NT$8,300</div><span class="dt">商品詳細資訊</span></div></a><button class="qb" data-q="pd-r9300" aria-label="加入詢價清單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></button></article>
+  <ol class="fl" style="padding:0">
+   <li><b>深度訪談</b>了解騎乘習慣與目標</li>
+   <li><b>身體結構評估</b>量測關節活動度</li>
+   <li><b>扣片精確設定</b>奠定踩踏基石</li>
+   <li><b>雙邊 3D 動態分析</b>幾何角度與踩踏軌跡</li>
+   <li><b>完整報告輸出</b>數據化你的最佳姿勢</li>
+  </ol>
+  <div class="fp">
+   <div class="pz">NT$9,800<small>／次・單次約 3 小時</small></div>
+   <div class="bt"><a class="btn b1" href="tel:0916026267">電話預約 0916-026267</a><a class="btn b2" href="https://www.facebook.com/TedBikeTaiwan/">Facebook 私訊預約</a></div>
+   <p class="nb">預約時段由店內與你討論後安排，通常以約三個月內為主；目前尚未開放線上自助預約。</p>
   </div>
-  <p class="snote">「店內現貨」只標示於商品頁已註明現貨的商品；「店內實拍」為門市實車照片。實際庫存以店內為準。</p>
  </div>
 </section>
 
@@ -310,21 +318,6 @@ section{padding-block:clamp(64px,9vw,120px)}
 @media(max-width:900px){.na{grid-template-columns:1fr}.nl{grid-template-rows:none}}
 @media(max-width:520px){.ni>.card{grid-template-columns:120px minmax(0,1fr)}.ni h3{font-size:15px}.ni div{padding:12px 12px 12px 0}}
 </style>
-<section class="wrap" id="new">
- <div class="sh"><div><p class="kick">New Arrivals</p><h2><b>新品</b>上市</h2><p>當季旗艦車款與新塗裝。高階整車採預約看車與詢價，由鐵德協助尺寸與配置。</p></div><a class="more" href="/bikes/">車款總覽 →</a></div>
- <div class="na">
-  <div class="nf"><a class="card" href="/bikes/colnago-y1rs/">
-   <img src="/img/v2/n-y1rs-blue.webp" width="1400" height="906" loading="lazy" decoding="async" alt="Colnago Y1Rs 空力公路車">
-   <div class="tx"><span class="tag">AERO FLAGSHIP</span><h3>COLNAGO <b>Y1Rs</b></h3><p>Colnago 最新一代空力旗艦。顏色與供貨請洽店內。</p><div class="price">車架組建議售價 NT$256,000 起</div><span class="more" style="color:#fff">查看 Y1Rs 車款 →</span></div>
-  </a></div>
-  <div class="nl">
-   <div class="ni"><a class="card" href="/bikes/pinarello-dogma-x/"><img src="/img/v2/n-dogmax.webp" width="900" height="570" loading="lazy" decoding="async" alt="Pinarello New Dogma X 耐力空力旗艦"><div><span class="br">Pinarello</span><h3>New Dogma X 耐力空力旗艦</h3><div class="price">車架（含一體把）建議售價 NT$273,000 起</div></div></a></div>
-   <div class="ni"><a class="card" href="/bikes/wilier-filante-slr-id2/"><img src="/img/v2/n-filante.webp" width="900" height="550" loading="lazy" decoding="async" alt="Wilier Filante SLR ID2 全能空力"><div><span class="br">Wilier</span><h3>Filante SLR ID2 全能空力</h3><div class="price">車架組 NT$238,000 起</div></div></a></div>
-   <div class="ni"><a class="card" href="/bikes/xlab-ad9/"><img src="/img/v2/n-ad9.webp" width="900" height="900" loading="lazy" decoding="async" alt="X-LAB AD9 空力車架組"><div><span class="br">X-LAB</span><h3>AD9 空力車架組</h3><div class="price">車架組建議售價 NT$70,000（含一體把、座管）</div></div></a></div>
-  </div>
- </div>
-</section>
-
 <style>
 .rr{background:var(--lg)}
 .mg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,44px)}
@@ -343,22 +336,15 @@ section{padding-block:clamp(64px,9vw,120px)}
 .mf:hover img,.ma:hover img{filter:brightness(1.06)}
 @media(max-width:900px){.mg{grid-template-columns:1fr}.ma{grid-template-columns:130px minmax(0,1fr)}}
 </style>
-<section class="rr" id="rides">
- <div class="wrap">
-  <div class="sh"><div><p class="kick">Real Rides</p><h2><b>真實</b>交車與改裝</h2><p>每一台都是店內實際完成的作品：客訂交車、輪組升級、零件改裝與實秤重量。</p></div><a class="more" href="/news/#delivery">全部交車實錄 →</a></div>
-  <div class="mg">
-   <a class="mf" href="/news/colnago-c68-carbon-ti/">
-    <img src="/img/v2/r-c68.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Colnago C68 換裝 Carbon-Ti 碳纖維齒片">
-    <div class="mt"><span class="cat">改裝升級</span><span>2026.12.11</span></div>
-    <h3>COLNAGO C68 × Carbon-Ti 碳纖維齒片</h3>
-    <p>經典義大利車架，換上 Carbon-Ti 碳纖維齒片。完整改裝紀錄與安裝細節。</p>
-   </a>
-   <div class="ml">
-    <a class="ma" href="/news/xlab-ad9-delivery/"><img src="/img/v2/r-ad9.webp" width="900" height="636" loading="lazy" decoding="async" alt="X-LAB AD9 客訂交車"><div><span class="cat">交車實錄</span><h3>6.965kg 的空力猛獸：X-LAB AD9 客訂新車</h3></div></a>
-    <a class="ma" href="/news/dogma-f-family-delivery/"><img src="/img/v2/r-dogmaf.webp" width="900" height="675" loading="lazy" decoding="async" alt="兩台 Pinarello Dogma F 交車"><div><span class="cat">交車實錄</span><h3>11 年後再回來：一家人一起訂下兩台 Pinarello Dogma F</h3></div></a>
-    <a class="ma" href="/news/wilier-filante-slr-id2-delivery/"><img src="/img/v2/r-filante.webp" width="900" height="697" loading="lazy" decoding="async" alt="Wilier Filante SLR ID2 交車"><div><span class="cat">交車實錄</span><h3>Wilier Filante SLR ID2：當公路車也有藝術品等級</h3></div></a>
-   </div>
-  </div>
+<section class="wrap" id="cats">
+ <div class="sh"><div><p class="kick">Shop by category</p><h2><b>選購</b>分類</h2></div><a class="more" href="/bikes/">全部車款 →</a></div>
+ <div class="cg">
+  <a class="cc ct" href="/bikes/"><img src="/img/v2/cat-bikes.webp" width="900" height="570" loading="lazy" decoding="async" alt="Pinarello 公路車"><div class="cl"><div><small>Bikes &amp; Frames</small><h3>整車與車架</h3></div><i>→</i></div></a>
+  <a class="cc ct" href="/parts/#wheels"><img src="/img/v2/cat-wheels.webp" width="900" height="900" loading="lazy" decoding="async" alt="Vision Metron 60 RS CS 碳纖維輪組"><div class="cl"><div><small>Carbon Wheels</small><h3>碳纖維輪組</h3></div><i>→</i></div></a>
+  <a class="cc ct" href="/parts/"><img src="/img/v2/cat-parts.webp" width="900" height="900" loading="lazy" decoding="async" alt="SHIMANO 卡踏"><div class="cl"><div><small>Components</small><h3>自行車零件</h3></div><i>→</i></div></a>
+  <a class="cc ct" href="/gear/"><img src="/img/v2/cat-gear.webp" width="900" height="900" loading="lazy" decoding="async" alt="SHIMANO S-PHYRE 車鞋"><div class="cl"><div><small>Rider Gear</small><h3>人身部品</h3></div><i>→</i></div></a>
+  <a class="cc" href="/news/#mods"><img src="/img/v2/cat-mods.webp" width="900" height="506" loading="lazy" decoding="async" alt="Colnago C68 改裝碳纖維齒片"><div class="cl"><div><small>Upgrades</small><h3>配件與改裝</h3></div><i>→</i></div></a>
+  <a class="cc" href="/fitting/"><img src="/img/v2/cat-fit.webp" width="900" height="914" loading="lazy" decoding="async" alt="Fitting 室動態量測" style="object-position:50% 30%"><div class="cl"><div><small>Bike Fitting</small><h3>專業 Fitting</h3></div><i>→</i></div></a>
  </div>
 </section>
 
@@ -382,12 +368,20 @@ section{padding-block:clamp(64px,9vw,120px)}
 .sec .hcase a{font-weight:700;color:var(--nv);border-bottom:1px solid var(--cu)}
 @media(max-width:900px){.sec .grid{grid-template-columns:1fr}.sec .card{display:grid;grid-template-columns:120px minmax(0,1fr)}.sec .ph{aspect-ratio:1}.sec .cb{padding:12px 14px}.sec .card p{display:none}.sec h3{font-size:15px;margin:4px 0}.sec .go{display:none}}
 </style>
-<div class="wrap nws2" id="news">
-<section class="sec"><div class="shd"><h2>最新消息</h2><a class="more" href="/news/">更多消息</a></div><div class="grid c3 nwg">
-<a class="card" href="/news/colnago-c68-carbon-ti/"><div class="ph"><img src="/img/colnago-c68-carbon-ti-01-1200.webp" srcset="/img/colnago-c68-carbon-ti-01-640.webp 640w, /img/colnago-c68-carbon-ti-01-1200.webp 1200w" sizes="(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw" loading="lazy" decoding="async" class="dk" style="object-position:60% 60%" alt=""></div><div class="cb"><div class="yr">改裝升級｜<time datetime="2026-12-11">2026-12-11</time></div><h3>COLNAGO C68 × Carbon-Ti 碳纖維齒片</h3><p>C68 車主升級義大利 Carbon-Ti 碳纖維齒片，Pogačar 與 UAE Team Emirates-XRG 戰駒上的同款品牌。</p><span class="go">查看詳情 ›</span></div></a>
-<a class="card" href="/news/dogma-f-family-delivery/"><div class="ph"><img src="/img/dogma-f-family-delivery-02-1200.webp" srcset="/img/dogma-f-family-delivery-02-640.webp 640w, /img/dogma-f-family-delivery-02-1200.webp 1200w" sizes="(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw" loading="lazy" decoding="async" class="dk" style="object-position:50% 70%" alt=""></div><div class="cb"><div class="yr">交車實錄｜<time datetime="2026-12-10">2026-12-10</time></div><h3>11 年後再回來：一家人一起訂下兩台 Pinarello Dogma F</h3><p>11 年前買下第一台 Kuota，這次與家人一起回來，訂下兩台 Pinarello Dogma F。</p><span class="go">查看詳情 ›</span></div></a>
-<a class="card" href="/news/xlab-ad9-delivery/"><div class="ph"><img src="/img/xlab-ad9-delivery-01-1200.webp" srcset="/img/xlab-ad9-delivery-01-640.webp 640w, /img/xlab-ad9-delivery-01-1200.webp 1200w" sizes="(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw" loading="lazy" decoding="async" class="dk" style="object-position:30% 70%" alt=""></div><div class="cb"><div class="yr">交車實錄｜<time datetime="2026-12-10">2026-12-10</time></div><h3>6.965kg 的空力猛獸：X-LAB AD9 客訂新車</h3><p>L 尺寸、No.6 輪組 52／58、SRAM Force E1，完整配置整車 6.965kg；車主已預約 3D 動態 Fitting。</p><span class="go">查看詳情 ›</span></div></a></div><div class="hcase"><span>精選案例</span><a href="/news/#delivery">交車實錄 ›</a><a href="/news/#mods">改裝升級 ›</a></div></section>
-</div>
+<section class="wrap" id="new">
+ <div class="sh"><div><p class="kick">New Arrivals</p><h2><b>新品</b>上市</h2><p>當季旗艦車款與新塗裝。高階整車採預約看車與詢價，由鐵德協助尺寸與配置。</p></div><a class="more" href="/bikes/">車款總覽 →</a></div>
+ <div class="na">
+  <div class="nf"><a class="card" href="/bikes/colnago-y1rs/">
+   <img src="/img/v2/n-y1rs-blue.webp" width="1400" height="906" loading="lazy" decoding="async" alt="Colnago Y1Rs 空力公路車">
+   <div class="tx"><span class="tag">AERO FLAGSHIP</span><h3>COLNAGO <b>Y1Rs</b></h3><p>Colnago 最新一代空力旗艦。顏色與供貨請洽店內。</p><div class="price">車架組建議售價 NT$256,000 起</div><span class="more" style="color:#fff">查看 Y1Rs 車款 →</span></div>
+  </a></div>
+  <div class="nl">
+   <div class="ni"><a class="card" href="/bikes/pinarello-dogma-x/"><img src="/img/v2/n-dogmax.webp" width="900" height="570" loading="lazy" decoding="async" alt="Pinarello New Dogma X 耐力空力旗艦"><div><span class="br">Pinarello</span><h3>New Dogma X 耐力空力旗艦</h3><div class="price">車架（含一體把）建議售價 NT$273,000 起</div></div></a></div>
+   <div class="ni"><a class="card" href="/bikes/wilier-filante-slr-id2/"><img src="/img/v2/n-filante.webp" width="900" height="550" loading="lazy" decoding="async" alt="Wilier Filante SLR ID2 全能空力"><div><span class="br">Wilier</span><h3>Filante SLR ID2 全能空力</h3><div class="price">車架組 NT$238,000 起</div></div></a></div>
+   <div class="ni"><a class="card" href="/bikes/xlab-ad9/"><img src="/img/v2/n-ad9.webp" width="900" height="900" loading="lazy" decoding="async" alt="X-LAB AD9 空力車架組"><div><span class="br">X-LAB</span><h3>AD9 空力車架組</h3><div class="price">車架組建議售價 NT$70,000（含一體把、座管）</div></div></a></div>
+  </div>
+ </div>
+</section>
 
 <style>
 .ft{background:var(--nv);color:#D9D4CA}
@@ -401,7 +395,7 @@ section{padding-block:clamp(64px,9vw,120px)}
 .fv{position:relative;aspect-ratio:4/5;max-height:620px;overflow:hidden;background:#0e1b26;justify-self:end;width:min(100%,500px)}
 .fv video,.fv img{width:100%;height:100%;object-fit:cover}
 .fv figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
-.eq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,7vw,90px);border-top:1px solid rgba(255,255,255,.14)}
+.eq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0;border-top:1px solid rgba(255,255,255,.14)}
 .eq div{padding:26px 22px 26px 0;border-right:1px solid rgba(255,255,255,.14)}
 .eq div+div{padding-left:22px}
 .eq div:last-child{border-right:0}
@@ -418,41 +412,47 @@ section{padding-block:clamp(64px,9vw,120px)}
 .fp .bt{display:flex;gap:10px;flex-wrap:wrap}
 .ft .b1{background:var(--cu)}.ft .b1:hover{background:#fff;color:var(--nv)}
 .ft .b2{border-color:rgba(255,255,255,.5);color:#fff}.ft .b2:hover{background:#fff;color:var(--nv)}
+.f0{padding-block:0}
+.f0g{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;gap:clamp(28px,5vw,80px);min-height:min(calc(100svh - 108px),780px);padding-block:clamp(36px,5vw,72px)}
+.f0v{position:relative;margin:0;aspect-ratio:18/19;max-height:620px;width:min(100%,540px);justify-self:start;overflow:hidden;background:#0e1b26;order:2}
+.f0v video{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.f0v figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px var(--px) 14px;font:600 11px/1.4 var(--en);letter-spacing:.14em;color:#fff;background:linear-gradient(transparent,rgba(14,27,38,.85))}
+.f0t{order:1}
+.f0 h1{font-size:clamp(46px,6.4vw,92px);line-height:1.08;color:var(--cu);letter-spacing:.04em;font-weight:800}
+.f0l{max-width:520px;margin:24px 0 26px;font-size:clamp(15px,1.3vw,17px);color:#D9D4CA}
+.f0n{list-style:none;display:flex;gap:0;margin:0 0 30px;padding:0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
+.f0n li{flex:1;display:flex;align-items:center;gap:12px;padding:16px 16px 16px 0}
+.f0n li+li{padding-left:18px;border-left:1px solid rgba(255,255,255,.14)}
+.f0n b{font:300 clamp(34px,3.4vw,46px)/1 var(--en);color:#fff}
+.f0n span{white-space:nowrap;font-size:12px;line-height:1.45;color:#AFB7BD}
+.ft .sh .kick{color:var(--cu);margin-bottom:14px}
+.f0s{margin:16px 0 0;font-size:13px;color:#AFB7BD}
+@media(max-width:860px){
+ .f0g{grid-template-columns:1fr;min-height:0;padding-block:0 40px;gap:22px}
+ .f0v{order:0;width:auto;max-height:none;aspect-ratio:5/4.4;margin-inline:calc(var(--px)*-1)}
+ .f0 h1{font-size:clamp(40px,12vw,58px)}
+ .f0l{margin:16px 0 20px}
+ .f0n{margin-bottom:24px}
+ .f0 .hb .btn{flex:1 1 140px}
+}
 .fp .nb{flex-basis:100%;font-size:13px;color:#AFB7BD;margin:0}
 @media(max-width:900px){.fh{grid-template-columns:1fr}.fv{justify-self:stretch;width:100%;aspect-ratio:4/4.4}.eq{grid-template-columns:1fr 1fr}.eq div{padding:20px 14px 20px 0!important;border-right:0;border-bottom:1px solid rgba(255,255,255,.14)}.eq div:nth-child(odd){padding-right:14px!important;border-right:1px solid rgba(255,255,255,.14)}.eq div:nth-child(even){padding-left:14px!important}.fl{grid-template-columns:1fr;gap:0}.fl li{border-top:0;border-left:2px solid rgba(183,139,88,.35);padding:0 0 18px 18px}.fp{padding:20px}.fp .bt .btn{flex:1 1 150px}}
 </style>
-<section class="ft" id="fitting">
+<section class="rr" id="rides">
  <div class="wrap">
-  <div class="fh">
-   <div>
-    <p class="kick">Professional Bike Fitting</p>
-    <h2>FIT FIRST.<b>RIDE BETTER.</b></h2>
-    <p class="zh">先 Fitting，後買車。</p>
-    <p>全面導入 Velogicfit 最高階系統，搭配 ORBBEC 3D 雙邊同步動態捕捉。不只是調整座墊高低，而是找出左右踩踏差異、代償動作與力量流失點，讓身體與單車真正協同。</p>
-    <p style="font-size:14px;color:#AFB7BD;margin-top:-14px">2024–2026 年已完成 150 位 Velogicfit 3D Fitting 客戶，客戶來自台北、高雄到台東。</p>
-    <a class="btn b1" href="/fitting/" data-evt="fitting_inquiry">了解 Fitting 服務</a>
+  <div class="sh"><div><p class="kick">Real Rides</p><h2><b>真實</b>交車與改裝</h2><p>每一台都是店內實際完成的作品：客訂交車、輪組升級、零件改裝與實秤重量。</p></div><a class="more" href="/news/#delivery">全部交車實錄 →</a></div>
+  <div class="mg">
+   <a class="mf" href="/news/colnago-c68-carbon-ti/">
+    <img src="/img/v2/r-c68.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Colnago C68 換裝 Carbon-Ti 碳纖維齒片">
+    <div class="mt"><span class="cat">改裝升級</span><span>2026.12.11</span></div>
+    <h3>COLNAGO C68 × Carbon-Ti 碳纖維齒片</h3>
+    <p>經典義大利車架，換上 Carbon-Ti 碳纖維齒片。完整改裝紀錄與安裝細節。</p>
+   </a>
+   <div class="ml">
+    <a class="ma" href="/news/xlab-ad9-delivery/"><img src="/img/v2/r-ad9.webp" width="900" height="636" loading="lazy" decoding="async" alt="X-LAB AD9 客訂交車"><div><span class="cat">交車實錄</span><h3>6.965kg 的空力猛獸：X-LAB AD9 客訂新車</h3></div></a>
+    <a class="ma" href="/news/dogma-f-family-delivery/"><img src="/img/v2/r-dogmaf.webp" width="900" height="675" loading="lazy" decoding="async" alt="兩台 Pinarello Dogma F 交車"><div><span class="cat">交車實錄</span><h3>11 年後再回來：一家人一起訂下兩台 Pinarello Dogma F</h3></div></a>
+    <a class="ma" href="/news/wilier-filante-slr-id2-delivery/"><img src="/img/v2/r-filante.webp" width="900" height="697" loading="lazy" decoding="async" alt="Wilier Filante SLR ID2 交車"><div><span class="cat">交車實錄</span><h3>Wilier Filante SLR ID2：當公路車也有藝術品等級</h3></div></a>
    </div>
-   <figure class="fv" style="margin:0">
-    <video id="fvid" muted loop playsinline preload="none" poster="/img/v2/f-poster.webp" aria-label="Velogicfit × ORBBEC 3D 動態分析畫面"><source src="/media/fitting-3d.mp4" type="video/mp4"></video>
-       </figure>
-  </div>
-  <div class="eq">
-   <div><small>3D DYNAMIC</small><h3>Velogicfit 3D</h3><p>在實際踩踏中即時調整騎乘姿勢。</p></div>
-   <div><small>MOTION CAPTURE</small><h3>ORBBEC 動態捕捉</h3><p>雙側同步，量測關節角度與踩踏軌跡。</p></div>
-   <div><small>PRESSURE MAP</small><h3>Prologo MyOwn</h3><p>座墊壓力分析，找出適合你的座墊。</p></div>
-   <div><small>SERVICE</small><h3>Shimano SSC</h3><p>專業服務與調校，Fitting 結果落實到車上。</p></div>
-  </div>
-  <ol class="fl" style="padding:0">
-   <li><b>深度訪談</b>了解騎乘習慣與目標</li>
-   <li><b>身體結構評估</b>量測關節活動度</li>
-   <li><b>扣片精確設定</b>奠定踩踏基石</li>
-   <li><b>雙邊 3D 動態分析</b>幾何角度與踩踏軌跡</li>
-   <li><b>完整報告輸出</b>數據化你的最佳姿勢</li>
-  </ol>
-  <div class="fp">
-   <div class="pz">NT$9,800<small>／次・單次約 3 小時</small></div>
-   <div class="bt"><a class="btn b1" href="tel:0916026267">電話預約 0916-026267</a><a class="btn b2" href="https://www.facebook.com/TedBikeTaiwan/">Facebook 私訊預約</a></div>
-   <p class="nb">預約時段由店內與你討論後安排，通常以約三個月內為主；目前尚未開放線上自助預約。</p>
   </div>
  </div>
 </section>
@@ -635,7 +635,8 @@ document.getElementById('copyQ').addEventListener('click',async()=>{
 });
 sync();
 
-const hv=document.getElementById('hv'),sls=[...hv.querySelectorAll('.sl')],dots=[...hv.querySelectorAll('.hd2 button')];
+const hv=document.getElementById('hv');
+if(hv){const sls=[...hv.querySelectorAll('.sl')],dots=[...hv.querySelectorAll('.hd2 button')];
 let hi=0,ht=null;const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function show(i){hi=i;sls.forEach((s,k)=>{s.classList.toggle('on',k===i);s.setAttribute('aria-hidden',k!==i);s.querySelector('a').tabIndex=k===i?0:-1});dots.forEach((d,k)=>d.setAttribute('aria-pressed',k===i))}
 function play(){if(rm)return;clearInterval(ht);ht=setInterval(()=>show((hi+1)%sls.length),5500)}
@@ -646,6 +647,7 @@ let tx=null;hv.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passi
 hv.addEventListener('touchend',e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40){show((hi+(dx<0?1:sls.length-1))%sls.length);play()}tx=null});
 document.addEventListener('visibilitychange',()=>document.hidden?clearInterval(ht):play());
 play();
+}
 
 const v=document.getElementById('fvid');
 if(v&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
