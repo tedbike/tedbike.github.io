@@ -2270,6 +2270,35 @@
    ],
    "image": "https://tedbike.com.tw/img/x-8bd4e61a0d-1200.webp",
    "source": "規格資料與圖片來源：昇陽自行車（SYB）官網 X-LAB 商品頁。實際規格、配置與價格以店內報價為準。"
+  },
+  {
+   "id": "rt-z50",
+   "url": "/parts/rt-z50/",
+   "name": "RT Z 50 碳纖維輪組",
+   "brand": "RT",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$39,800"
+   ],
+   "image": "https://tedbike.com.tw/img/rt-z50-shop.webp",
+   "source": "照片：鐵德鐵馬門市實拍。規格與價格以店內為準。"
+  },
+  {
+   "id": "camp-sr5-pro",
+   "url": "/bikes/camp-sr5-pro/",
+   "name": "CAMP SR5 Pro 公路車",
+   "brand": "CAMP",
+   "category": [
+    "車款總覽",
+    "其他車款"
+   ],
+   "price_text": [
+    "售價 NT$34,800"
+   ],
+   "image": "https://tedbike.com.tw/img/camp-sr5-pro-shop.webp",
+   "source": "照片：鐵德鐵馬門市實拍。規格與價格以店內為準。"
   }
  ]
 }
