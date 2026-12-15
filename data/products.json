@@ -1,6 +1,6 @@
 {
  "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "products": [
   {
    "id": "cannondale-supersix-evo-himod",
@@ -2299,6 +2299,49 @@
    ],
    "image": "https://tedbike.com.tw/img/x-c1e13a6aa9-1200.webp",
    "source": ""
+  },
+  {
+   "id": "funn-clast",
+   "url": "/parts/funn-clast/",
+   "name": "FUNN Clast 兩用 SPD 踏板",
+   "brand": "FUNN",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$2,080"
+   ],
+   "image": "https://jetrider.com.tw/cdn/shop/files/Funn_Clast_SPD.webp?v=1769165144",
+   "source": "商品介紹與圖片來源：馭捷單車選品。價格與現貨以店內為準。"
+  },
+  {
+   "id": "funn-mamba-s",
+   "url": "/parts/funn-mamba-s/",
+   "name": "FUNN Mamba S 登山車 SPD 踏板",
+   "brand": "FUNN",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "雙面卡踏 NT$3,550",
+    "單面卡踏 NT$3,280"
+   ],
+   "image": "https://jetrider.com.tw/cdn/shop/files/Funn_Mamba_S_SPD.webp?v=1769163242",
+   "source": "商品介紹與圖片來源：馭捷單車選品。價格與現貨以店內為準。"
+  },
+  {
+   "id": "granite-quiver",
+   "url": "/parts/granite-quiver/",
+   "name": "GRANITE Quiver 工具卷包",
+   "brand": "GRANITE DESIGN",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "售價 NT$1,050"
+   ],
+   "image": "https://jetrider.com.tw/cdn/shop/files/Granite_Quiver.webp?v=1769153407",
+   "source": "商品介紹與圖片來源：馭捷單車選品。價格與現貨以店內為準。"
   }
  ]
 }
