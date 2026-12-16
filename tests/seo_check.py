@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """全站 SEO 與連結檢查：Title／Description／Canonical／H1、JSON-LD 可解析、sitemap 與實際頁面一致、
-站內連結與圖片存在、六大品牌一致、計算器 WebApplication 結構化資料。執行：python3 tests/seo_check.py"""
+站內連結與圖片存在、七大品牌一致、計算器 WebApplication 結構化資料。執行：python3 tests/seo_check.py"""
 import glob, html, json, os, re, sys
 from collections import Counter
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -12,7 +12,7 @@ pages = sorted(f for f in glob.glob("**/index.html", recursive=True) if not f.st
 sm = open("sitemap.xml", encoding="utf-8").read()
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
 titles, descs = Counter(), Counter()
-BRANDS = ["Colnago", "Wilier", "Pinarello", "Cannondale", "ACOL", "X-LAB"]
+BRANDS = ["Colnago", "Wilier", "Pinarello", "Cannondale", "ACOL", "X-LAB", "Thompson"]
 for f in pages:
     s = open(f, encoding="utf-8").read()
     url = SITE + "/" + f[: -len("index.html")]
@@ -36,9 +36,9 @@ for f in pages:
         if not (os.path.exists(path) or os.path.exists(os.path.join(path, "index.html"))):
             fails.append(f"{f}: 站內連結不存在 {m}")
     if 'class="dn"' in s:
-        for b in ["colnago", "wilier", "pinarello", "cannondale", "acol", "xlab"]:
+        for b in ["colnago", "wilier", "pinarello", "cannondale", "acol", "xlab", "thompson"]:
             if f'href="/brands/{b}/"' not in s: fails.append(f"{f}: 選單缺少品牌 {b}")
-    if re.search(r"(四|五)大品牌", s): fails.append(f"{f}: 出現四大／五大品牌舊用語")
+    if re.search(r"(四|五|六)大品牌", s): fails.append(f"{f}: 出現四大／五大／六大品牌舊用語")
 for loc in locs:
     p = loc.replace(SITE + "/", "") + ("index.html" if loc.endswith("/") else "")
     if not os.path.exists(p): fails.append(f"sitemap 有不存在的頁面 {loc}")

@@ -1,6 +1,6 @@
 {
  "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "products": [
   {
    "id": "cannondale-supersix-evo-himod",
@@ -2342,6 +2342,36 @@
    ],
    "image": "https://tedbike.com.tw/img/x-ca9973d077-1200.webp",
    "source": "商品介紹與圖片來源：馭捷單車選品。價格與現貨以店內為準。"
+  },
+  {
+   "id": "thompson-grammont-black",
+   "url": "/bikes/thompson-grammont-black/",
+   "name": "THOMPSON Grammont 消光黑",
+   "brand": "Thompson",
+   "category": [
+    "車款總覽",
+    "Thompson"
+   ],
+   "price_text": [
+    "建議售價 NT$68,300"
+   ],
+   "image": "https://tedbike.com.tw/img/thompson-grammont-black-card-1200.webp",
+   "source": "照片：鐵德鐵馬門市實拍。車架核准資料：UCI List of Approved Models of Framesets（2026-12-09 版）。"
+  },
+  {
+   "id": "thompson-grammont-white",
+   "url": "/bikes/thompson-grammont-white/",
+   "name": "THOMPSON Grammont 白色",
+   "brand": "Thompson",
+   "category": [
+    "車款總覽",
+    "Thompson"
+   ],
+   "price_text": [
+    "建議售價請洽店內"
+   ],
+   "image": "https://tedbike.com.tw/img/thompson-grammont-white-card-1200.webp",
+   "source": "照片：鐵德鐵馬門市實拍。車架核准資料：UCI List of Approved Models of Framesets（2026-12-09 版）。"
   }
  ]
 }

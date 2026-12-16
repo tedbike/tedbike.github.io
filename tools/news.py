@@ -109,7 +109,7 @@ def news_list(items, alist):
     return "".join(out) + "</div>"
 
 
-BRANDS = {"colnago": "Colnago", "wilier": "Wilier", "pinarello": "Pinarello", "cannondale": "Cannondale", "acol": "ACOL", "xlab": "X-LAB"}
+BRANDS = {"colnago": "Colnago", "wilier": "Wilier", "pinarello": "Pinarello", "cannondale": "Cannondale", "acol": "ACOL", "xlab": "X-LAB", "thompson": "Thompson"}
 
 
 def case_box(it):
@@ -169,6 +169,7 @@ def page_entries(items):
              ("brands/cannondale/index.html", "Cannondale 品牌與車款", "品牌", "Cannondale 美國 SuperSix EVO LAB71 HiMod 經銷 公路車"),
              ("brands/acol/index.html", "ACOL 品牌與車款", "品牌", "ACOL Alessandro Colnago WIAWIS 石墨烯 碳纖 IMPERO DIVINUS TUSCIA 經銷 公路車"),
              ("brands/xlab/index.html", "X-LAB 品牌與車款", "品牌", "X-LAB XDS 喜德盛 Astana AD9 RT9 經銷 公路車"),
+             ("brands/thompson/index.html", "Thompson 品牌與車款", "品牌", "THOMPSON 比利時 Grammont 經銷 公路車"),
              ("news/index.html", "文章總覽：最新消息、交車實錄、改裝升級", "文章", "文章 最新消息 交車實錄 交車 改裝 升級 案例 知識")]
     for f, n, c, x in pages:
         s = rd(f)

@@ -13,7 +13,7 @@
 }
 ```
 
-- `brand`：colnago、wilier、pinarello、cannondale、acol、xlab 其中之一（連到品牌頁）。
+- `brand`：colnago、wilier、pinarello、cannondale、acol、xlab、thompson 其中之一（連到品牌頁）。
 - `related`：網站上**已存在**的商品頁或車款頁；沒有對應頁面就不要列。
 - 對應的商品頁也要加回連（例如「看這台車的實車交車照片 ›」），讓商品頁與案例互相連結。
 
