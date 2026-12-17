@@ -8,7 +8,7 @@ data/news.json 是最新消息的唯一資料來源。新增或修改消息後�
 
 同步範圍：
   1. 首頁頂部公告輪播（最新 3 則）
-  2. 首頁「最新消息」區塊（最新 3 則，含圖片、分類與日期）
+  2. 首頁「最新消息」區塊（最新消息、交車實錄、改裝升級各取最新 1 篇，含圖片、分類與日期）
   3. /news/ 文章總覽：最新消息、交車實錄、改裝升級分區列出（依日期新到舊），專業知識沿用 /articles/ 列表
   4. 各消息頁：缺少 NewsArticle 結構化資料時補上；og:image 若仍是預設圖則改為消息主圖；
      交車實錄／改裝升級加上 <body data-case>（GA4 case_view）與統一的「案例相關連結」區塊
@@ -67,10 +67,11 @@ def banner(items):
 
 
 def home_block(items):
+    # 三個分類（最新消息、交車實錄、改裝升級）各取最新一篇
     cards = []
-    for it in items[:3]:
+    for it in [x for x in (next((i for i in items if group(i) == g), None) for g, _, _ in GROUPS) if x]:
         cards.append(f'<a class="card" href="/news/{it["id"]}/">{thumb(it, "(max-width:900px) 200px, 480px")}'
-                     f'<div class="cb"><div class="yr">{E(it["category"])}｜<time datetime="{it["date"]}">{it["date"]}</time></div>'
+                     f'<div class="cb"><div class="yr">{E(group_name(it))}｜<time datetime="{it["date"]}">{it["date"]}</time></div>'
                      f'<h3>{E(it["title"].split("｜")[-1] if it["title"].startswith(it["category"]) else it["title"])}</h3>'
                      f'<p>{E(it["summary"])}</p><span class="go">查看詳情 ›</span></div></a>')
     return ('<section class="sec"><div class="shd"><h2>最新消息</h2><a class="more" href="/news/">更多消息</a></div><div class="grid c3 nwg">\n'
