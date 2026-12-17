@@ -8,7 +8,7 @@ data/news.json 是最新消息的唯一資料來源。新增或修改消息後�
 
 同步範圍：
   1. 首頁頂部公告輪播（最新 3 則）
-  2. 首頁「最新消息」區塊（最新消息、交車實錄、改裝升級各取最新 1 篇，含圖片、分類與日期）
+  2. 首頁「最新消息」區塊（最新消息、交車實錄、改裝升級、專業知識各取最新 1 篇，含圖片、分類與日期）
   3. /news/ 文章總覽：最新消息、交車實錄、改裝升級分區列出（依日期新到舊），專業知識沿用 /articles/ 列表
   4. 各消息頁：缺少 NewsArticle 結構化資料時補上；og:image 若仍是預設圖則改為消息主圖；
      交車實錄／改裝升級加上 <body data-case>（GA4 case_view）與統一的「案例相關連結」區塊
@@ -66,15 +66,40 @@ def banner(items):
             '<button type="button" class="nwp" aria-label="暫停公告輪播" aria-pressed="false"></button></div></div>')
 
 
+def latest_article():
+    """專業知識最新一篇：取 /articles/ 中發布日期最新者（同日以列表順序在前者為準），標題、日期、圖片與摘要都取自文章與列表。"""
+    best = None
+    for slug, title, lead in re.findall(r'<li><a href="/articles/([^/"]+)/">(.*?)</a><p>(.*?)</p></li>', rd("articles/index.html"), re.S):
+        a = rd(f"articles/{slug}/index.html")
+        d = re.search(r'"datePublished":\s*"(\d{4}-\d{2}-\d{2})', a)
+        body = a[a.index("<main"):]
+        m = re.search(r'<img[^>]*? src="(/img/[^"]+)"', body) or re.search(r'<img src="(/img/[^"]+)"', body)
+        if d and m and (best is None or d.group(1) > best["date"]):
+            img = m.group(1)
+            big = re.sub(r"-640\.webp$", "-1200.webp", img)
+            if os.path.exists(os.path.join(ROOT, big.lstrip("/"))):
+                img = big
+            best = {"date": d.group(1), "url": f"/articles/{slug}/", "title": html.unescape(title), "summary": html.unescape(lead), "image": img, "fit": "cover", "pos": "50% 30%"}
+    return best
+
+
 def home_block(items):
-    # 三個分類（最新消息、交車實錄、改裝升級）各取最新一篇
+    # 四個分類（最新消息、交車實錄、改裝升級、專業知識）各取最新一篇
+    picks = []
+    for g, n, _ in GROUPS:
+        it = next((i for i in items if group(i) == g), None)
+        if it:
+            title = it["title"].split("｜")[-1] if it["title"].startswith(it["category"]) else it["title"]
+            picks.append((n, f"/news/{it['id']}/", title, it))
+    art = latest_article()
+    if art:
+        picks.append(("專業知識", art["url"], art["title"], art))
     cards = []
-    for it in [x for x in (next((i for i in items if group(i) == g), None) for g, _, _ in GROUPS) if x]:
-        cards.append(f'<a class="card" href="/news/{it["id"]}/">{thumb(it, "(max-width:900px) 200px, 480px")}'
-                     f'<div class="cb"><div class="yr">{E(group_name(it))}｜<time datetime="{it["date"]}">{it["date"]}</time></div>'
-                     f'<h3>{E(it["title"].split("｜")[-1] if it["title"].startswith(it["category"]) else it["title"])}</h3>'
-                     f'<p>{E(it["summary"])}</p><span class="go">查看詳情 ›</span></div></a>')
-    return ('<section class="sec"><div class="shd"><h2>最新消息</h2><a class="more" href="/news/">更多消息</a></div><div class="grid c3 nwg">\n'
+    for n, url, title, it in picks:
+        cards.append(f'<a class="card" href="{url}">{thumb(it, "(max-width:900px) 200px, 480px")}'
+                     f'<div class="cb"><div class="yr">{E(n)}｜<time datetime="{it["date"]}">{it["date"]}</time></div>'
+                     f'<h3>{E(title)}</h3><p>{E(it["summary"])}</p><span class="go">查看詳情 ›</span></div></a>')
+    return ('<section class="sec"><div class="shd"><h2>最新消息</h2><a class="more" href="/news/">更多消息</a></div><div class="grid c4 nwg">\n'
             + "\n".join(cards) + '</div><div class="hcase"><span>精選案例</span><a href="/news/#delivery">交車實錄 ›</a><a href="/news/#mods">改裝升級 ›</a></div></section>')
 
 
