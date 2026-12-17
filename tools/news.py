@@ -69,7 +69,7 @@ def banner(items):
 def home_block(items):
     cards = []
     for it in items[:3]:
-        cards.append(f'<a class="card" href="/news/{it["id"]}/">{thumb(it, "(min-width:1000px) 420px, (min-width:640px) 33vw, 100vw")}'
+        cards.append(f'<a class="card" href="/news/{it["id"]}/">{thumb(it, "(max-width:900px) 200px, 480px")}'
                      f'<div class="cb"><div class="yr">{E(it["category"])}｜<time datetime="{it["date"]}">{it["date"]}</time></div>'
                      f'<h3>{E(it["title"].split("｜")[-1] if it["title"].startswith(it["category"]) else it["title"])}</h3>'
                      f'<p>{E(it["summary"])}</p><span class="go">查看詳情 ›</span></div></a>')
