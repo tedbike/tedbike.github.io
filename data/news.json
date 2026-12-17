@@ -2,6 +2,17 @@
  "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。 交車實錄、改裝升級另可加 case：{\"brand\": 品牌頁代號, \"related\": [[網址, 連結文字], ...]}，news.py 會在文章底部產生統一的「案例相關連結」區塊，並加上 case_view 分析事件；內容格式見 docs/CASE-TEMPLATE.md。",
  "items": [
   {
+   "id": "masi-gc-delivery",
+   "title": "交車實錄｜MASI GC：好車，就是要交付給懂它的主人",
+   "banner": "交車實錄｜新竹車友的 MASI GC",
+   "category": "交車實錄",
+   "date": "2026-12-18",
+   "summary": "來自新竹的車友，選擇了這台極具質感的 MASI GC，在 Shimano Service Center 環境下完成調校。",
+   "image": "/img/masi-gc-delivery-01-1200.webp",
+   "fit": "cover",
+   "pos": "50% 80%"
+  },
+  {
    "id": "xlab-ad9-laboral-kutxa",
    "title": "交車實錄｜X-LAB AD-9 Laboral Kutxa–Fundación Euskadi 女子職業隊限量塗裝",
    "banner": "交車實錄｜X-LAB AD-9 女子職業隊限量塗裝",
