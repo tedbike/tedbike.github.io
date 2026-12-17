@@ -1,6 +1,6 @@
 {
  "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "products": [
   {
    "id": "cannondale-supersix-evo-himod",
@@ -1157,6 +1157,20 @@
    ],
    "image": "https://tedbike.com.tw/img/x-ead5062e40-1200.webp",
    "source": "商品介紹與產品圖來源：No.6 Racing 官方網站（no6.racing）。價格以店內為準。"
+  },
+  {
+   "id": "ax-lightness-aero-r-50cx",
+   "url": "/parts/ax-lightness-aero-r-50cx/",
+   "name": "AX-Lightness Aero-R 50CX 碳纖輪組",
+   "brand": "AX-Lightness",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "建議售價 NT$55,800"
+   ],
+   "image": "https://www.ax-lightness.com/media/98/25/01/1763368127/ax-lightness%20Aero-R%2050CX_DSC0755.webp",
+   "source": "商品介紹與產品圖來源：AX-Lightness 官方網站（ax-lightness.com）。價格以店內為準。"
   },
   {
    "id": "elitewheels-drive-50d-ii",
