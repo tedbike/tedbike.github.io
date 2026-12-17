@@ -2,6 +2,37 @@
  "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新 3 則）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。 交車實錄、改裝升級另可加 case：{\"brand\": 品牌頁代號, \"related\": [[網址, 連結文字], ...]}，news.py 會在文章底部產生統一的「案例相關連結」區塊，並加上 case_view 分析事件；內容格式見 docs/CASE-TEMPLATE.md。",
  "items": [
   {
+   "id": "xlab-ad9-laboral-kutxa",
+   "title": "交車實錄｜X-LAB AD-9 Laboral Kutxa–Fundación Euskadi 女子職業隊限量塗裝",
+   "banner": "交車實錄｜X-LAB AD-9 女子職業隊限量塗裝",
+   "category": "交車實錄",
+   "date": "2026-12-18",
+   "summary": "一級車架、電子變速、碳纖維輪組與碳纖維座墊，不到 15 萬，成車直接帶回家。",
+   "image": "/img/xlab-ad9-laboral-kutxa-01-1200.webp",
+   "fit": "cover",
+   "pos": "50% 60%",
+   "case": {
+    "brand": "xlab",
+    "related": [
+     [
+      "/bikes/xlab-ad9/",
+      "X-LAB AD9 車款頁"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "y1rs-father-son",
+   "title": "父子同色系，一起出發：黃衫版 Colnago Y1Rs 遇上黃色滑步車",
+   "banner": "父子同色系，一起出發",
+   "category": "店內動態",
+   "date": "2026-12-18",
+   "summary": "爸爸的黃衫版 Y1Rs，遇上小朋友的黃色滑步車，一大一小兩台黃色戰車一同出發。",
+   "image": "/img/y1rs-father-son-01-1200.webp",
+   "fit": "cover",
+   "pos": "50% 30%"
+  },
+  {
    "id": "colnago-c68-carbon-ti",
    "title": "改裝升級｜COLNAGO C68 × Carbon-Ti 碳纖維齒片",
    "banner": "改裝升級｜C68 × Carbon-Ti 碳纖維齒片",
