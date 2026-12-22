@@ -2,6 +2,17 @@
  "_說明": "最新消息唯一資料來源。新增消息：先建立 news/<id>/index.html，再在 items 加一筆（date 寫實際發布日期 YYYY-MM-DD），執行 python3 tools/news.py。首頁頂部公告（最新 3 則）、首頁最新消息區塊（最新消息、交車實錄、改裝升級、專業知識各取最新 1 篇）、/news/ 列表、站內搜尋、sitemap 與 NewsArticle 結構化資料會依日期自動更新。banner 是頂部公告的短標題；fit 為 cover（照片裁切填滿）或 contain（商品圖完整顯示在白底）。 交車實錄、改裝升級另可加 case：{\"brand\": 品牌頁代號, \"related\": [[網址, 連結文字], ...]}，news.py 會在文章底部產生統一的「案例相關連結」區塊，並加上 case_view 分析事件；內容格式見 docs/CASE-TEMPLATE.md。",
  "items": [
   {
+   "id": "shimano-service-center-story",
+   "title": "SHIMANO 服務中心專題報導｜鐵德鐵馬的故事",
+   "banner": "SHIMANO 服務中心專題報導鐵德鐵馬",
+   "category": "店內動態",
+   "date": "2026-12-22",
+   "summary": "2020 年，鐵德鐵馬從彰化一間兩坪小店開始。這次三司達 SHIMANO 服務中心以專題介紹我們一路走來的故事，以及店裡的維修與 Fitting 服務。",
+   "image": "/img/2f32224788-1200.webp",
+   "fit": "cover",
+   "pos": "50% 28%"
+  },
+  {
    "id": "pinarello-f5-ax-lightness-offer",
    "title": "特價訊息｜Pinarello F5 × 德國 AX Lightness 輪組",
    "banner": "特價｜Pinarello F5 × AX Lightness 組合價 NT$149,800",
