@@ -105,6 +105,11 @@ test('胎壓：輸入邊界值', () => {
   assert.equal(T({ maxPsi: 221 }).ok, false);
 });
 
+test('胎壓：系統總重超出參考數據範圍（46～120 kg）時提醒，範圍內不提醒', () => {
+  for (const [rider, bike, warn] of [[42, 4, false], [41.9, 4, true], [112, 8, false], [112.1, 8, true], [150, 25, true], [30, 4, true]])
+    assert.equal(T({ rider, bike }).notes.includes('sys_range'), warn, `${rider}+${bike}`);
+});
+
 /* ---------- 尺寸推估 ---------- */
 const F = (h, i) => TB.frame({ height: h, inseam: i });
 const sizesOf = (r, id) => r.models.find((m) => m.id === id).sizes;

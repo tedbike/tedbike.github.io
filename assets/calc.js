@@ -26,6 +26,7 @@
     HOOKLESS_MAX: 5 * PSI_PER_BAR, // ETRTO／ISO：無勾輪框最高 5 bar（約 72.5 psi）
     FLOOR: 25,               // 顯示下限（psi）
     CHECK_ABOVE: 100,        // 有勾輪框未填上限時，超過此值要求先核對標示
+    SYS_RANGE: [46, 120],    // 參考數據涵蓋的系統總重（kg）；超出屬外插，結果頁要提醒
     LIMITS: { rider: [30, 150], bike: [4, 25], rim: [13, 30], widths: [25, 26, 28, 30, 32, 35], max: [29, 220] }
   };
   TB.psiToBar = function (p) { return p / PSI_PER_BAR; };
@@ -57,6 +58,7 @@
     var floored = false;
     if (f < T.FLOOR || r < T.FLOOR) { floored = true; f = Math.max(f, T.FLOOR); r = Math.max(r, T.FLOOR); notes.push('floor'); }
     if (floored && cap < T.FLOOR) notes.push('label_below_floor');
+    if (sys < T.SYS_RANGE[0] || sys > T.SYS_RANGE[1]) notes.push('sys_range');
     if (i.hookless && i.width < 28) notes.push('hookless_narrow');
     var needCheck = !i.hookless && i.maxPsi == null && Math.max(f, r) > T.CHECK_ABOVE;
     if (needCheck) notes.push('check_label');

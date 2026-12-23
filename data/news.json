@@ -56,7 +56,15 @@
    "summary": "來自新竹的車友，選擇了這台極具質感的 MASI GC，在 Shimano Service Center 環境下完成調校。",
    "image": "/img/masi-gc-delivery-01-1200.webp",
    "fit": "cover",
-   "pos": "50% 80%"
+   "pos": "50% 80%",
+   "case": {
+    "related": [
+     [
+      "/services/",
+      "維修、組裝與調校"
+     ]
+    ]
+   }
   },
   {
    "id": "xlab-ad9-laboral-kutxa",

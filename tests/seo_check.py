@@ -56,6 +56,14 @@ for f in ["index.html", "contact/index.html"]:
     s = open(f, encoding="utf-8").read()
     for b in BRANDS:
         if f'"name":"{b}"' not in s: fails.append(f"{f}: 結構化資料品牌缺少 {b}")
+for f in pages:
+    if f.split("/")[0] in ("bikes", "brands", "gear", "parts"):
+        s = open(f, encoding="utf-8").read(); s = s[s.find("<main"):s.find("</main>")]
+        for a in re.findall(r'<a class="btn[^"]*" href="(?:tel:|https://www\.facebook\.com/TedBike)[^>]*>', s):
+            if "data-evt" not in a: fails.append(f"{f}: 詢價按鈕沒有 data-evt，GA4 不會計入商品詢價"); break
+ll = open("llms.txt", encoding="utf-8").read()
+fv = re.search(r"formula: '(v[\d.]+)'", open("assets/calc.js", encoding="utf-8").read()).group(1)
+if f"公式 {fv}" not in ll or any(b not in ll for b in BRANDS): fails.append("llms.txt 的胎壓公式版本或品牌與網站不一致")
 rb = open("robots.txt", encoding="utf-8").read()
 if "Sitemap: https://tedbike.com.tw/sitemap.xml" not in rb or re.search(r"Disallow:\s*/\s*$", rb, re.M): fails.append("robots.txt 異常")
 print(f"檢查 {len(pages)} 頁、sitemap {len(locs)} 筆")

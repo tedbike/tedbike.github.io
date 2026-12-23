@@ -183,7 +183,13 @@ def page_entries(items):
         img = meta(s, "og:image").replace(SITE, "")
         out.append({"n": html.unescape(title), "u": "/" + f[:-10], "p": "", "i": img, "c": "專業文章",
                     "b": "", "d": meta(s, "description"), "x": "文章 知識 Fitting 騎姿", "k": 0, "t": "article"})
-    pages = [("fitting/index.html", "專業 Bike Fitting", "Fitting", "Fitting 騎姿 調整 座墊 Velogicfit 3D 動態分析 車架尺寸 預約"),
+    pages = [("bikes/index.html", "車款總覽", "車款", "車款 公路車 整車 車架 電輔車 Colnago Wilier Pinarello Cannondale ACOL X-LAB Thompson"),
+             ("gear/index.html", "人身部品", "人身部品", "車衣 車褲 車鞋 安全帽 眼鏡 TTBICI JE22 GSG"),
+             ("gear/shoes/index.html", "車鞋", "人身部品", "車鞋 卡鞋 SHIMANO"),
+             ("gear/helmets/index.html", "安全帽", "人身部品", "安全帽 KARMOR SUNRIMOON 森瑞夢"),
+             ("gear/eyewear/index.html", "眼鏡", "人身部品", "眼鏡 風鏡 太陽眼鏡 100%"),
+             ("parts/index.html", "零件", "零件", "零件 卡踏 輪組 輪胎 內胎 鏈條潤滑 碼錶 打氣機"),
+             ("fitting/index.html", "專業 Bike Fitting", "Fitting", "Fitting 騎姿 調整 座墊 Velogicfit 3D 動態分析 車架尺寸 預約"),
              ("services/index.html", "維修、組裝與調校", "服務", "維修 保養 組裝 調校 變速 煞車 Shimano SSC SRAM Campagnolo"),
              ("calculators/frame-size/index.html", "公路車尺寸推估器", "工具", "尺寸 車架尺寸 身高 跨高 跨下長度 座墊高度 stack reach Colnago Wilier Pinarello Cannondale 工具"),
              ("calculators/tire-pressure/index.html", "公路車胎壓計算器", "工具", "胎壓 計算器 psi bar 輪胎 外胎 內寬 無勾 hookless 工具"),
