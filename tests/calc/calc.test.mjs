@@ -110,6 +110,12 @@ test('胎壓：系統總重超出參考數據範圍（46～120 kg）時提醒，
     assert.equal(T({ rider, bike }).notes.includes('sys_range'), warn, `${rider}+${bike}`);
 });
 
+test('胎壓：外胎寬度與輪框內寬組合不常見時提醒，常見組合不提醒', () => {
+  for (const [width, rim, warn] of [[25, 30, true], [28, 30, true], [35, 13, true], [28, 13, true], [25, 17, false], [25, 19, false], [28, 21, false], [28, 22, false], [30, 23, false], [30, 24, false], [32, 25, false], [35, 25, false], [28, 17, false]])
+    assert.equal(T({ width, rim }).notes.includes('width_fit'), warn, `${width}c / ${rim}`);
+  assert.equal(Math.round(T({ width: 25, rim: 30 }).rearPsi), 66, '提醒不改變計算結果');
+});
+
 /* ---------- 尺寸推估 ---------- */
 const F = (h, i) => TB.frame({ height: h, inseam: i });
 const sizesOf = (r, id) => r.models.find((m) => m.id === id).sizes;

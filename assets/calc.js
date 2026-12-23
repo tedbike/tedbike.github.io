@@ -27,6 +27,7 @@
     FLOOR: 25,               // 顯示下限（psi）
     CHECK_ABOVE: 100,        // 有勾輪框未填上限時，超過此值要求先核對標示
     SYS_RANGE: [46, 120],    // 參考數據涵蓋的系統總重（kg）；超出屬外插，結果頁要提醒
+    FIT_RATIO: [1.25, 2.1],  // 外胎標示寬／輪框內寬的常見範圍
     LIMITS: { rider: [30, 150], bike: [4, 25], rim: [13, 30], widths: [25, 26, 28, 30, 32, 35], max: [29, 220] }
   };
   TB.psiToBar = function (p) { return p / PSI_PER_BAR; };
@@ -60,6 +61,8 @@
     if (floored && cap < T.FLOOR) notes.push('label_below_floor');
     if (sys < T.SYS_RANGE[0] || sys > T.SYS_RANGE[1]) notes.push('sys_range');
     if (i.hookless && i.width < 28) notes.push('hookless_narrow');
+    /* 外胎標示寬 ÷ 輪框內寬 低於 1.25 或高於 2.1：組合少見，提醒核對原廠相容表（只提醒，不影響計算） */
+    if (i.width / i.rim < T.FIT_RATIO[0] || i.width / i.rim > T.FIT_RATIO[1]) notes.push('width_fit');
     var needCheck = !i.hookless && i.maxPsi == null && Math.max(f, r) > T.CHECK_ABOVE;
     if (needCheck) notes.push('check_label');
     /* 顯示值：四捨五入後若超過上限，改為無條件捨去，確保畫面上的數字不會高於上限 */

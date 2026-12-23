@@ -83,7 +83,7 @@
 <div class="bt"><a class="btn cu" href="/parts/#tires-outer" data-evt="calculator_to_product">看外胎</a><a class="btn" href="/parts/#wheels" data-evt="calculator_to_product">看輪組</a><a class="btn" href="/fitting/" data-evt="calculator_to_fitting fitting_inquiry">預約專業 Bike Fitting</a><a class="btn" href="tel:0916026267">電話詢問 0916-026267</a></div>
 <p>也可以試試 <a href="/calculators/frame-size/" style="text-decoration:underline">公路車尺寸推估器</a>。</p>
 </div></article>
-<script src="/assets/calc.js?v=2"></script>
+<script src="/assets/calc.js?v=3"></script>
 <script src="/assets/calc-ui.js?v=1"></script>
 <script>
 (function(){
@@ -95,6 +95,7 @@ var NOTE={cap_hookless:'無勾輪框最高胎壓為 5 bar（72.5 psi），計算
  floor:'計算結果偏低，已以 25 psi 顯示；請依外胎標示的最低胎壓為準。',
  label_below_floor:'你填入的上限低於 25 psi，請再確認標示數值與單位。',
  hookless_narrow:'多數無勾輪框建議搭配 28c 以上的外胎，請先確認輪框與外胎的相容表。',
+ width_fit:'此外胎寬度與輪框內寬可能不相容，請先確認原廠相容表。',
  sys_range:'適用系統總重約 46～120 kg。',
  check_label:'計算結果超過 100 psi：請先在上方填入外胎與輪框標示的最高胎壓，確認沒有超過上限再使用。'};
 function num(id){var v=$(id).value.trim();return v===''?null:parseFloat(v)}
