@@ -1,0 +1,25 @@
+name: 自動化測試
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 計算器公式、適用範圍與安全上限
+        run: node --test tests/calc/calc.test.mjs
+      - name: 商品、消息與共用元件一致性
+        run: python3 tools/sync.py --check && python3 tools/news.py --check && python3 tools/layout.py --check
+      - name: SEO、結構化資料、連結、爬蟲與營業時間
+        run: python3 tests/seo_check.py

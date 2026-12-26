@@ -116,6 +116,55 @@ test('胎壓：外胎寬度與輪框內寬組合不常見時提醒，常見組�
   assert.equal(Math.round(T({ width: 25, rim: 30 }).rearPsi), 66, '提醒不改變計算結果');
 });
 
+/* ---------- 胎壓：適用範圍與原廠安全限制 ---------- */
+const tirePage = () => readFileSync(new URL('../../calculators/tire-pressure/index.html', import.meta.url), 'utf8');
+test('安全：無勾輪框填更高的標示上限，仍以 5 bar 為準；填更低則以標示為準', () => {
+  const heavy = { rider: 130, bike: 10, width: 25, rim: 19, hookless: true };
+  const hi = T({ ...heavy, maxPsi: 120 });
+  assert.ok(Math.max(hi.frontPsi, hi.rearPsi) <= TB.TIRE.HOOKLESS_MAX && hi.notes.includes('cap_hookless'));
+  const lo = T({ ...heavy, maxPsi: 60 });
+  assert.ok(Math.max(lo.show.frontPsi, lo.show.rearPsi) <= 60 && lo.notes.includes('cap_label'));
+});
+test('安全：標示上限以 0.1 bar 逐級填入，顯示的 psi 與 bar 都不超過', () => {
+  for (let b = 20; b <= 150; b++) for (const hookless of [false, true]) for (const tubeless of [false, true]) {
+    const max = TB.barToPsi(b / 10), r = T({ rider: 150, bike: 25, width: 25, rim: 13, hookless, tubeless, maxPsi: max });
+    const cap = Math.min(max, hookless ? TB.TIRE.HOOKLESS_MAX : Infinity);
+    assert.ok(Math.max(r.show.frontPsi, r.show.rearPsi) <= cap, `${b / 10} bar → ${r.show.rearPsi} psi`);
+    assert.ok(Math.max(+r.show.frontBar, +r.show.rearBar) <= TB.psiToBar(cap) + 1e-9, `${b / 10} bar → ${r.show.rearBar} bar`);
+  }
+});
+test('安全：上限不影響未超過的結果，也不會把結果往上調', () => {
+  const free = T({}), capped = T({ maxPsi: 100 });
+  assert.equal(capped.rearPsi, free.rearPsi);
+  assert.equal(capped.capped, false);
+  for (const maxPsi of [40, 60, 90]) assert.ok(T({ rider: 110, maxPsi }).rearPsi <= T({ rider: 110 }).rearPsi);
+});
+test('範圍：系統總重剛好 46、120 kg（含小數相加）不誤報，超過 0.1 kg 就提醒', () => {
+  for (let r = 300; r <= 1500; r++) for (const sys of [460, 1200]) {
+    const b = sys - r;
+    if (b < 40 || b > 250) continue;
+    assert.ok(!T({ rider: r / 10, bike: b / 10 }).notes.includes('sys_range'), `${r / 10}+${b / 10}`);
+  }
+  assert.ok(T({ rider: 112.1, bike: 8 }).notes.includes('sys_range'));
+  assert.ok(T({ rider: 41.9, bike: 4 }).notes.includes('sys_range'));
+});
+test('頁面：每一種安全提醒都有對應文字，不會顯示 undefined', () => {
+  const codes = new Set();
+  for (const rider of [30, 70, 150]) for (const bike of [4, 25]) for (const width of TB.TIRE.LIMITS.widths) for (const rim of [13, 21, 30])
+    for (const hookless of [false, true]) for (const maxPsi of [null, 29, 60, 220]) T({ rider, bike, width, rim, hookless, maxPsi }).notes.forEach((n) => codes.add(n));
+  const s = tirePage(), note = s.slice(s.indexOf('var NOTE={'), s.indexOf('function num('));
+  assert.ok(codes.size >= 6);
+  for (const c of codes) assert.ok(note.includes(`${c}:'`), `缺少 ${c} 的提醒文字`);
+});
+test('頁面：公開說明的適用範圍與限制，和計算核心一致', () => {
+  const s = tirePage(), t = TB.TIRE, L = t.LIMITS;
+  for (const x of [`${t.C0} ＋ ${t.C1} × 系統總重`, `<sup>${t.WW}</sup>`, `後輪 × ${t.FRONT_RATIO}`, `適用系統總重約 ${t.SYS_RANGE[0]}～${t.SYS_RANGE[1]} kg`,
+    '最高胎壓為 5 bar（72.5 psi）', `低於 ${t.FLOOR} psi`, `超過 ${t.CHECK_ABOVE} psi`, '不得超過外胎側邊與輪框標示的最高胎壓', '兩者中較低', '700C（ETRTO 622）', '其他輪徑不適用'])
+    assert.ok(s.includes(x), `頁面缺少：${x}`);
+  for (const [id, r] of [['rw', L.rider], ['bw', L.bike], ['rim', L.rim]]) assert.match(s, new RegExp(`id="${id}"[^>]*min="${r[0]}" max="${r[1]}"`));
+  assert.deepEqual([...s.matchAll(/<option value="(\d+)"/g)].map((m) => +m[1]), L.widths);
+});
+
 /* ---------- 尺寸推估 ---------- */
 const F = (h, i) => TB.frame({ height: h, inseam: i });
 const sizesOf = (r, id) => r.models.find((m) => m.id === id).sizes;

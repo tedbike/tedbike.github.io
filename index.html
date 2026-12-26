@@ -196,6 +196,12 @@ section{padding-block:clamp(64px,9vw,120px)}
 .sec h3{font-size:17px;line-height:1.45;margin:8px 0}
 .sec .card p{margin:0 0 14px;font-size:14px;color:var(--mu);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .sec .go{margin-top:auto;font-size:14px;font-weight:700;color:var(--nv)}
+.tl2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.tl2 a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 20px;border:1px solid var(--ln);background:#fff;color:var(--nv);min-height:72px}
+.tl2 a:hover{border-color:var(--cu)}
+.tl2 small{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.tl2 b{font-size:17px}.tl2 i{font-style:normal;color:var(--cud)}
+@media(max-width:900px){.tl2{gap:10px;margin-top:10px}.tl2 a{padding:14px}.tl2 b{font-size:15px}}
 .sec .hcase{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px;align-items:center}
 .sec .hcase span{color:var(--mu)}
 .sec .hcase a{font-weight:700;color:var(--nv);border-bottom:1px solid var(--cu)}
@@ -336,6 +342,10 @@ section{padding-block:clamp(64px,9vw,120px)}
   <a class="cc ct" href="/gear/"><img src="/img/v2/cat-gear.webp" srcset="/img/v2/cat-gear-480.webp 480w, /img/v2/cat-gear-640.webp 640w, /img/v2/cat-gear.webp 900w" sizes="(max-width:900px) 52vw, 440px" width="900" height="900" loading="lazy" decoding="async" alt="SHIMANO S-PHYRE 車鞋"><div class="cl"><div><small>Rider Gear</small><h3>人身部品</h3></div><i>→</i></div></a>
   <a class="cc" href="/news/#mods"><img src="/img/v2/cat-mods.webp" srcset="/img/v2/cat-mods-480.webp 480w, /img/v2/cat-mods-640.webp 640w, /img/v2/cat-mods.webp 900w" sizes="(max-width:900px) 85vw, 620px" width="900" height="506" loading="lazy" decoding="async" alt="Colnago C68 改裝碳纖維齒片"><div class="cl"><div><small>Upgrades</small><h3>配件與改裝</h3></div><i>→</i></div></a>
   <a class="cc" href="/fitting/"><img src="/img/v2/cat-fit.webp" srcset="/img/v2/cat-fit-480.webp 480w, /img/v2/cat-fit-640.webp 640w, /img/v2/cat-fit.webp 900w" sizes="(max-width:900px) 52vw, 440px" width="900" height="914" loading="lazy" decoding="async" alt="Fitting 室動態量測" style="object-position:50% 30%"><div class="cl"><div><small>Bike Fitting</small><h3>專業 Fitting</h3></div><i>→</i></div></a>
+ </div>
+ <div class="tl2">
+  <a href="/calculators/tire-pressure/" data-evt="calculator_entry_click"><span><small>Tire Pressure</small><b>胎壓計算器</b></span><i>→</i></a>
+  <a href="/calculators/frame-size/" data-evt="calculator_entry_click"><span><small>Frame Size</small><b>車架尺寸推估器</b></span><i>→</i></a>
  </div>
 </section>
 

@@ -66,6 +66,24 @@ fv = re.search(r"formula: '(v[\d.]+)'", open("assets/calc.js", encoding="utf-8")
 if f"公式 {fv}" not in ll or any(b not in ll for b in BRANDS): fails.append("llms.txt 的胎壓公式版本或品牌與網站不一致")
 rb = open("robots.txt", encoding="utf-8").read()
 if "Sitemap: https://tedbike.com.tw/sitemap.xml" not in rb or re.search(r"Disallow:\s*/\s*$", rb, re.M): fails.append("robots.txt 異常")
+# 主要搜尋與 AI 搜尋爬蟲：依 robots.txt 規則實際判斷重要頁面可讀取、維護資料夾不可讀取
+import urllib.robotparser
+rp = urllib.robotparser.RobotFileParser(); rp.parse(rb.splitlines())
+for bot in ["Googlebot", "Bingbot", "Applebot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended"]:
+    for path in ["/", "/fitting/", "/calculators/tire-pressure/", "/llms.txt", "/sitemap.xml"]:
+        if not rp.can_fetch(bot, SITE + path): fails.append(f"robots.txt 擋住 {bot} 讀取 {path}")
+    if rp.can_fetch(bot, SITE + "/tests/"): fails.append(f"robots.txt 沒有排除 /tests/（{bot}）")
+# 營業時間：首頁結構化資料是基準，首頁、聯絡頁、全站頁尾與 llms.txt 的文字必須一致
+def ld(f):
+    for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', open(f, encoding="utf-8").read(), re.S):
+        d = json.loads(blk)
+        if d.get("openingHoursSpecification"): return d
+hrs = {d: (o["opens"], o["closes"]) for o in ld("index.html")["openingHoursSpecification"] for d in o["dayOfWeek"]}
+wk, sat = "–".join(hrs["Monday"]), "–".join(hrs["Saturday"])
+if any(hrs[d] != hrs["Monday"] for d in ["Tuesday", "Wednesday", "Thursday", "Friday"]) or "Sunday" in hrs: fails.append("營業時間結構化資料與「週一至週五、週日店休」不符")
+for f in ["index.html", "contact/index.html", "tools/partials/footer.html", "llms.txt"]:
+    t = re.sub(r"<script.*?</script>", "", open(f, encoding="utf-8").read(), flags=re.S)
+    if f"週一至週五 {wk}" not in t or f"週六 {sat}" not in t: fails.append(f"{f}: 營業時間文字與結構化資料不一致")
 print(f"檢查 {len(pages)} 頁、sitemap {len(locs)} 筆")
 for w in warns: print("  提醒 " + w)
 for x in fails: print("  FAIL " + x)
