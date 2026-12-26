@@ -12,7 +12,7 @@ BASE = os.path.join(ROOT, "tests", "visual", "baseline"); OUT = os.path.join(ROO
 os.makedirs(BASE, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 UPDATE = "--update" in sys.argv
 PAGES = ["/", "/bikes/", "/brands/xlab/", "/news/", "/news/xlab-ad9-delivery/", "/calculators/tire-pressure/",
-         "/calculators/frame-size/", "/fitting/", "/parts/", "/gear/", "/about/", "/contact/"]
+         "/calculators/frame-size/", "/fitting/", "/fitting/triathlon/", "/parts/", "/gear/", "/about/", "/contact/"]
 SIZES = [(390, 844, "m"), (1440, 900, "d")]
 LIMIT = 0.3  # 明顯改變的像素比例（%）超過即視為版面改變
 MASK = ".nwc .nt,.nwc .nb,video{visibility:hidden!important}*{animation:none!important;transition:none!important;caret-color:transparent!important}"

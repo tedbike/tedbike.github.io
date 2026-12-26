@@ -1,7 +1,10 @@
 {
  "_說明": "站內延伸閱讀的唯一資料來源：頁面 → 相關文章／工具／服務網址。連結文字自動取自目標頁 H1。改完執行 python3 tools/layout.py。文章底部的案例連結（casebox）仍由 data/news.json 的 case 管理。",
  "pages": {
-  "/fitting/": ["/articles/fit-before-buying-road-bike/", "/articles/handlebar-width/", "/articles/aone-team-fitting-visit/", "/articles/fitting-adaptation-training/", "/news/xlab-ad9-delivery/", "/news/lava-dapeng-2026/"],
+  "/fitting/triathlon/": ["/articles/fitting-adaptation-training/", "/parts/berd-p62/", "/parts/vision-metron-60-rs/"],
+  "/parts/berd-p62/": ["/fitting/triathlon/"],
+  "/parts/vision-metron-60-rs/": ["/fitting/triathlon/"],
+  "/fitting/": ["/fitting/triathlon/", "/articles/fit-before-buying-road-bike/", "/articles/handlebar-width/", "/articles/aone-team-fitting-visit/", "/articles/fitting-adaptation-training/", "/news/xlab-ad9-delivery/", "/news/lava-dapeng-2026/"],
   "/services/": ["/news/masi-gc-delivery/", "/news/colnago-c68-carbon-ti/", "/news/fsa-power2max/"],
   "/brands/colnago/": ["/news/colnago-c68-carbon-ti/", "/news/colnago-y1rs-2027-team-livery/", "/news/y1rs-father-son/"],
   "/bikes/colnago-y1rs/": ["/news/colnago-y1rs-2027-team-livery/", "/news/y1rs-father-son/"],
@@ -12,15 +15,15 @@
   "/parts/vision-metron-5d-acr-evo/": ["/articles/handlebar-width/"],
   "/parts/pertual-avro-rise/": ["/articles/handlebar-width/"],
   "/parts/cannondale-systembar/": ["/articles/handlebar-width/"],
-  "/articles/what-is-bike-fitting/": ["/articles/fit-before-buying-road-bike/", "/articles/aone-team-fitting-visit/"],
+  "/articles/what-is-bike-fitting/": ["/fitting/triathlon/", "/articles/fit-before-buying-road-bike/", "/articles/aone-team-fitting-visit/"],
   "/articles/fit-before-buying-road-bike/": ["/articles/road-bike-frame-size/", "/calculators/frame-size/"],
   "/articles/road-bike-frame-size/": ["/calculators/frame-size/"],
   "/articles/handlebar-width/": ["/parts/vision-metron-5d-acr-evo/", "/parts/pertual-avro-rise/", "/parts/cannondale-systembar/"],
   "/articles/aone-team-fitting-visit/": ["/articles/handlebar-width/", "/calculators/frame-size/"],
   "/news/shimano-spd-slr-rc910-rc810/": ["/gear/shoes/rc910-black/", "/gear/shoes/rc910-white/", "/gear/shoes/rc810-black/", "/gear/shoes/rc810-white/", "/parts/pd-r9300/"],
   "/news/berd-sparrow/": ["/parts/berd-sparrow/", "/parts/berd-p62/"],
-  "/news/shimano-service-center-story/": ["/about/", "/fitting/", "/services/", "/news/lava-dapeng-2026/"],
-  "/news/lava-dapeng-2026/": ["/news/shimano-service-center-story/", "/fitting/", "/articles/fitting-adaptation-training/"],
+  "/news/shimano-service-center-story/": ["/about/", "/fitting/", "/fitting/triathlon/", "/services/", "/news/lava-dapeng-2026/"],
+  "/news/lava-dapeng-2026/": ["/fitting/triathlon/", "/news/shimano-service-center-story/", "/fitting/", "/articles/fitting-adaptation-training/"],
   "/news/colnago-v5rs-campagnolo-offer/": ["/fitting/"],
   "/news/y1rs-father-son/": ["/fitting/"]
  }
