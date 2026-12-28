@@ -2488,6 +2488,51 @@
    ],
    "image": "https://tedbike.com.tw/img/berd-p62-1-1200.webp",
    "source": "圖片與規格資料來源：BERD 品牌、馭捷單車選品；版權歸原權利人所有。價格以店內為準。"
+  },
+  {
+   "id": "sram-rival-axs-e1",
+   "url": "/parts/sram-rival-axs-e1/",
+   "name": "SRAM Rival AXS E1 2x 碟煞變速套件",
+   "brand": "SRAM",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "無功率 NT$55,000",
+    "有功率 NT$60,030"
+   ],
+   "image": "https://www.sram.com/globalassets/image-hierarchy/sram-product-root-images/shiftbrake-combo/ed-rival-e1/productassets_ed-riv-e1_fg/rival-ed-right-3q.png?w=1200",
+   "source": "商品介紹與圖片來源：SRAM 官方網站。價格以店內為準。"
+  },
+  {
+   "id": "sram-force-axs-e1",
+   "url": "/parts/sram-force-axs-e1/",
+   "name": "SRAM Force AXS E1 2x 碟煞變速套件",
+   "brand": "SRAM",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "無功率 NT$74,970",
+    "有功率 NT$86,700"
+   ],
+   "image": "https://www.sram.com/globalassets/image-hierarchy/sram-product-root-images/shiftbrake-combo/ed-force-e1/productassets_ed-frc-e1_fg/force-ed-persp-01.png?w=1200",
+   "source": "商品介紹與圖片來源：SRAM 官方網站。價格以店內為準。"
+  },
+  {
+   "id": "sram-red-axs-e1",
+   "url": "/parts/sram-red-axs-e1/",
+   "name": "SRAM RED AXS E1 2x 碟煞變速套件",
+   "brand": "SRAM",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "無功率 NT$134,640",
+    "有功率 NT$151,390"
+   ],
+   "image": "https://www.sram.com/globalassets/image-hierarchy/sram-product-root-images/shiftbrake-combo/ed-red-e1/productassets_ed-red-e1_fg/am-ed-red-axs-e1-sjc-rear-rt-f20-1800-c-lever-3q-s-v02.png?w=1200",
+   "source": "商品介紹與圖片來源：SRAM 官方網站。價格以店內為準。"
   }
  ]
 }

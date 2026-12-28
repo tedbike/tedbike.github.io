@@ -18,7 +18,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://tedbike.com.tw"
-HOSTS = r"(?:shop\.visiontechusa\.com|www\.visiontechusa\.com|pro\.100percent\.com|blublube\.com|www\.salloy\.com\.tw|zero-sport\.tw|cdn\.shopify\.com|img\.shoplineapp\.com|www\.no6\.racing|www\.krex\.com\.tw|cdn-general\.cybassets\.com|img\.91app\.com|www\.maxxis\.com|dxm\.contentcenter\.michelin\.com|embed\.widencdn\.net|panaracer\.com|www\.sunrimoon\.com|juvin\.biz|www\.besv\.com\.tw|images\.bike24\.com|img\.blact\.co|jetrider\.com\.tw/cdn|www\.ax-lightness\.com/media)"
+HOSTS = r"(?:shop\.visiontechusa\.com|www\.visiontechusa\.com|pro\.100percent\.com|blublube\.com|www\.salloy\.com\.tw|zero-sport\.tw|cdn\.shopify\.com|img\.shoplineapp\.com|www\.no6\.racing|www\.krex\.com\.tw|cdn-general\.cybassets\.com|img\.91app\.com|www\.maxxis\.com|dxm\.contentcenter\.michelin\.com|embed\.widencdn\.net|panaracer\.com|www\.sunrimoon\.com|juvin\.biz|www\.besv\.com\.tw|images\.bike24\.com|img\.blact\.co|jetrider\.com\.tw/cdn|www\.ax-lightness\.com/media|www\.sram\.com)"
 URL = re.compile(r"https?://" + HOSTS + r"/[^\"\s,)'<>]+")
 WIDTHS = (600, 1200)
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -141,3 +141,4 @@ if __name__ == "__main__":
 # stage cc-02 2026-12-04 BESV
 # stage cc-03 2026-12-11 ACOL
 # stage cc-04 2026-12-11 X-LAB
+# stage 2026-12-28 SRAM
