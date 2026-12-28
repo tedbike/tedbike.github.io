@@ -142,3 +142,4 @@ if __name__ == "__main__":
 # stage cc-03 2026-12-11 ACOL
 # stage cc-04 2026-12-11 X-LAB
 # stage 2026-12-28 SRAM
+# stage 2026-12-28 SRAM 1x XPLR Apex
