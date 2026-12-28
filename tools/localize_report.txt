@@ -1,5 +1,1 @@
-外連圖片 12 張；成功 8；失敗 4；改寫檔案 6
-https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICFrontDerailleur/cg4SHICFrontDerailleurDi2spec/FD-R7150-shic219-primary_1.jpg	HTTP Error 403: Forbidden
-https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICRearDerailleur/cg4SHICRearDerailleurDi2spec/RD-R7150-shic219-primary_1.jpg	HTTP Error 403: Forbidden
-https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICRearDerailleur/cg4SHICRearDerailleurDi2spec/RD-R9250-shic219-primary_1.jpg	HTTP Error 403: Forbidden
-https://dassets.shimano.com/content/dam/global/cg1SHICCycling/final/products/cg2SHICComponent/cg3SHICShiftBrakeLever/cg4SHICShiftBrakeLeverRoadUrbanHydraulicDiscBrake/ST-R7170-R-shic219-primary_1.jpg	HTTP Error 403: Forbidden
+外連圖片 4 張；成功 4；失敗 0；改寫檔案 5
