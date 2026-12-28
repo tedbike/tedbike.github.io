@@ -64,3 +64,4 @@
 - 工具頁放在 `calculators/`，選單位置：服務 → 工具 → 各工具（桌機 dd2、手機 mg2）（`tools/` 是維護腳本，不要放網頁）。規則見下方「專業計算器」。
 - 不得虛構價格、庫存、評價、證照；未確認的資料不上線。
 - 品牌一律寫「經銷商」，不寫代理商。
+- 變速套件（`/parts/#groupsets`）第一張是「整套圖」，由 `python3 tools/groupset_sets.py` 用官網單品照排成（單品照在 `tools/groupset_src/`，來源 `tools/groupset_sources.json`，由 localize 流程下載）。只放套件實際包含的零件；新增套件時一起加到 `SETS`。
