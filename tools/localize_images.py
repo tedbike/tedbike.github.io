@@ -136,8 +136,25 @@ def main():
     print(f"成功 {len(local)}，失敗 {len(failed)}，改寫 {changed} 個檔案")
 
 
+def groupset_parts():
+    """下載整套圖用的官網單品照（tools/groupset_sources.json）到 tools/groupset_src/，已存在的略過。"""
+    out = os.path.join(ROOT, "tools/groupset_src")
+    os.makedirs(out, exist_ok=True)
+    for k, u in json.load(open(os.path.join(ROOT, "tools/groupset_sources.json"), encoding="utf-8")).items():
+        p = os.path.join(out, k + ".webp")
+        if os.path.exists(p):
+            continue
+        try:
+            im = Image.open(io.BytesIO(fetch(u))).convert("RGBA")
+            im.thumbnail((1000, 1000), Image.LANCZOS)
+            im.save(p, "WEBP", quality=88)
+        except Exception as e:  # noqa: BLE001
+            print("整套圖單品下載失敗", k, e)
+
+
 if __name__ == "__main__":
     main()
+    groupset_parts()
 # stage cc-02 2026-12-04 BESV
 # stage cc-03 2026-12-11 ACOL
 # stage cc-04 2026-12-11 X-LAB
