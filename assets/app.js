@@ -36,7 +36,7 @@ document.querySelectorAll('.cols').forEach(function(c){var s=document.querySelec
  s.addEventListener('scroll',function(){clearTimeout(s._c);s._c=setTimeout(function(){var i=Math.round(s.scrollLeft/s.clientWidth),cur=0;bs.forEach(function(b,j){if(+b.dataset.i<=i)cur=j});bs.forEach(function(b,j){b.setAttribute('aria-pressed',j==cur)})},80)})});
 })();
 /* close mobile menu after tapping a link */
-document.querySelectorAll(".mm nav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest("details");if(d)d.removeAttribute("open")})});
+document.querySelectorAll(".mm nav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest(".mm");if(d)d.removeAttribute("open")})});
 /* mobile menu: only one group open at a time */
 document.querySelectorAll(".mm nav details.mg").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll(".mm nav details.mg").forEach(function(o){if(o!==d)o.removeAttribute("open")})})});
 document.querySelectorAll(".mm").forEach(function(m){m.addEventListener("toggle",function(){if(!m.open)m.querySelectorAll("nav details").forEach(function(d){d.removeAttribute("open")})})});

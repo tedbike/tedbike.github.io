@@ -65,3 +65,4 @@
 - 不得虛構價格、庫存、評價、證照；未確認的資料不上線。
 - 品牌一律寫「經銷商」，不寫代理商。
 - 變速套件（`/parts/#groupsets`）第一張是「整套圖」，由 `python3 tools/groupset_sets.py` 用官網單品照排成（單品照在 `tools/groupset_src/`，來源 `tools/groupset_sources.json`，由 localize 流程下載）。只放套件實際包含的零件；新增套件時一起加到 `SETS`。
+- 變速套件在 `/parts/#groupsets` 依品牌分頁（SHIMANO、SRAM、Campagnolo，網址 `#groupsets-<品牌>`），一次只顯示一個品牌，不要改回全部列在一起。新增套件放進對應品牌的 `.gsb`；新增品牌時同步品牌按鈕與 `tools/partials/header.html`（桌機＋手機選單）。
