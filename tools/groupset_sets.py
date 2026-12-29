@@ -6,6 +6,7 @@
 """
 import os
 import re
+import sys
 
 from PIL import Image, ImageChops
 
@@ -26,6 +27,15 @@ SETS = {
     "shimano-dura-ace-di2-r9200": ("cs-r9200", "cn-m9100", "rt-cl900", "前變速器", "br-r9270", None),
     "shimano-ultegra-di2-r8100": ("cs-r8101", "cn-m8100", "rt-cl800", "前變速器", "br-r8170", None),
     "shimano-105-di2-r7100": ("cs-r7101", "cn-m7100", "rt-cl700", "前變速器", "br-r7170", None),
+}
+
+# Campagnolo：(左變把, 飛輪, 前變速器, 後變速器, 大盤)；單盤款左手是純煞車把。單品照都在 tools/groupset_src/，
+# 商品頁相簿的單品圖（img/cp-*-1000.webp）也由這裡輸出。
+CAMPAGNOLO = {
+    "campagnolo-super-record-13": ("ep-2", "cs-1", "fd-1", "rd-1", "fc2-1"),
+    "campagnolo-super-record-13-all-road": ("ep-2", "cs-1", "fd-1", "rdnc-2", "fc2-1"),
+    "campagnolo-super-record-1x13": ("epl-1", "cs-1", None, "rdnc-2", "fc1-1"),
+    "campagnolo-super-record-x": ("epl-1", "csx-1", None, "rdx-1", "fcx-1"),
 }
 
 
@@ -86,12 +96,62 @@ def compose(pid):
     return c
 
 
+def put_on(c, im, cx, cy, w, h):
+    k = min(w / im.width, h / im.height)
+    im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    layer = Image.new("RGB", c.size, "white")
+    layer.paste(im, (round(cx - im.width / 2), round(cy - im.height / 2)))
+    c.paste(ImageChops.darker(c, layer))
+
+
+def compose_campagnolo(pid):
+    left, cs, fd, rd, fc = CAMPAGNOLO[pid]
+    c = Image.new("RGB", (1200, 800), "white")
+
+    def put(key, *box):
+        put_on(c, cut(src("cp-" + key)), *box)
+
+    put(left, 110, 210, 170, 340)
+    put("ep-1", 270, 210, 170, 340)
+    put(cs, 520, 210, 270, 270)
+    put(fc, 915, 210, 500, 330)
+    if fd:
+        put(rd, 135, 610, 220, 300)
+        put(fd, 350, 610, 170, 250)
+        put("br-1", 540, 610, 160, 190)
+        put("cn-2", 740, 610, 200, 200)
+        rotors = (945, 1110)
+    else:
+        put(rd, 160, 610, 250, 300)
+        put("br-1", 410, 610, 180, 200)
+        put("cn-2", 645, 610, 220, 220)
+        rotors = (890, 1080)
+    for x in rotors:  # 碟盤 2 片
+        put("rt-1", x, 610, 155 if fd else 180, 180)
+    return c
+
+
+def campagnolo_photos():
+    """商品頁相簿單品圖；變把為左右一對。"""
+    for name, left in (("ep", "ep-2"), ("ep1x", "epl-1")):
+        c = Image.new("RGB", (1000, 1000), "white")
+        put_on(c, cut(src("cp-" + left)), 280, 500, 420, 800)
+        put_on(c, cut(src("cp-ep-1")), 720, 500, 420, 800)
+        c.save(os.path.join(ROOT, f"img/cp-{name}-1000.webp"), "WEBP", quality=86, method=6)
+    for key in ("rd-1", "rdnc-2", "rdx-1", "fd-1", "fc2-1", "fc1-1", "fcx-1", "br-1", "cs-1", "csx-1"):
+        im = src("cp-" + key).convert("RGB")
+        im.save(os.path.join(ROOT, f"img/cp-{key.split('-')[0]}-1000.webp"), "WEBP", quality=86, method=6)
+
+
 def main():
-    for pid in SETS:
-        im = compose(pid)
+    campagnolo_photos()
+    for pid in [*SETS, *CAMPAGNOLO]:
+        if pid in SETS and os.path.exists(os.path.join(ROOT, f"img/gs-{pid}-1200.webp")) and "--all" not in sys.argv:
+            continue  # 既有整套圖不重做；要全部重做加 --all
+        im = compose(pid) if pid in SETS else compose_campagnolo(pid)
         im.save(os.path.join(ROOT, f"img/gs-{pid}-1200.webp"), "WEBP", quality=86, method=6)
         im.resize((600, 400), Image.LANCZOS).save(os.path.join(ROOT, f"img/gs-{pid}-600.webp"), "WEBP", quality=84, method=6)
-    print(f"整套圖 {len(SETS)} 款")
+    print(f"整套圖 {len(SETS) + len(CAMPAGNOLO)} 款")
 
 
 if __name__ == "__main__":

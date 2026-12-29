@@ -2720,6 +2720,66 @@
    ],
    "image": "https://tedbike.com.tw/img/gs-shimano-105-di2-r7100-1200.webp",
    "source": "規格與建議售價來源：SHIMANO 台灣總代理三司達（SUNSTAR）；圖片來源：SHIMANO 官方網站。價格以店內為準。"
+  },
+  {
+   "id": "campagnolo-super-record-13",
+   "url": "/parts/campagnolo-super-record-13/",
+   "name": "Campagnolo Super Record 13 2x13 速無線電變碟煞變速套件",
+   "brand": "Campagnolo",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "無功率 NT$145,500",
+    "有功率 NT$183,900"
+   ],
+   "image": "https://tedbike.com.tw/img/gs-campagnolo-super-record-13-1200.webp",
+   "source": "商品介紹與圖片來源：Campagnolo 官方網站。價格以店內為準。"
+  },
+  {
+   "id": "campagnolo-super-record-13-all-road",
+   "url": "/parts/campagnolo-super-record-13-all-road/",
+   "name": "Campagnolo Super Record 13 All Road 2x13 速無線電變碟煞變速套件",
+   "brand": "Campagnolo",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "無功率 NT$148,000",
+    "有功率 NT$186,400"
+   ],
+   "image": "https://tedbike.com.tw/img/gs-campagnolo-super-record-13-all-road-1200.webp",
+   "source": "商品介紹與圖片來源：Campagnolo 官方網站。價格以店內為準。"
+  },
+  {
+   "id": "campagnolo-super-record-1x13",
+   "url": "/parts/campagnolo-super-record-1x13/",
+   "name": "Campagnolo Super Record 1x13 公路單盤無線電變碟煞變速套件",
+   "brand": "Campagnolo",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "無功率 NT$116,100",
+    "有功率 NT$155,400"
+   ],
+   "image": "https://tedbike.com.tw/img/gs-campagnolo-super-record-1x13-1200.webp",
+   "source": "商品介紹與圖片來源：Campagnolo 官方網站。價格以店內為準。"
+  },
+  {
+   "id": "campagnolo-super-record-x",
+   "url": "/parts/campagnolo-super-record-x/",
+   "name": "Campagnolo Super Record X 1x13 速 GRAVEL 無線電變碟煞變速套件",
+   "brand": "Campagnolo",
+   "category": [
+    "零件"
+   ],
+   "price_text": [
+    "無功率 NT$116,100",
+    "有功率 NT$155,400"
+   ],
+   "image": "https://tedbike.com.tw/img/gs-campagnolo-super-record-x-1200.webp",
+   "source": "商品介紹與圖片來源：Campagnolo 官方網站。價格以店內為準。"
   }
  ]
 }
