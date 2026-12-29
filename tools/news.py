@@ -188,6 +188,7 @@ def page_entries(items):
              ("gear/shoes/index.html", "車鞋", "人身部品", "車鞋 卡鞋 SHIMANO"),
              ("gear/helmets/index.html", "安全帽", "人身部品", "安全帽 KARMOR SUNRIMOON 森瑞夢"),
              ("gear/eyewear/index.html", "眼鏡", "人身部品", "眼鏡 風鏡 太陽眼鏡 100%"),
+             ("gear/watches/index.html", "運動手錶", "人身部品", "手錶 運動手錶 智慧手錶 Garmin fenix vivoactive"),
              ("parts/index.html", "零件", "零件", "零件 卡踏 輪組 輪胎 內胎 鏈條潤滑 碼錶 打氣機"),
              ("fitting/index.html", "專業 Bike Fitting", "Fitting", "Fitting 騎姿 調整 座墊 Velogicfit 3D 動態分析 車架尺寸 預約"),
              ("services/index.html", "維修、組裝與調校", "服務", "維修 保養 組裝 調校 變速 煞車 Shimano SSC SRAM Campagnolo"),
