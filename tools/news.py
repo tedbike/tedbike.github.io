@@ -52,18 +52,20 @@ def thumb(it, sizes):
 
 
 def banner(items):
-    newest = datetime.date.fromisoformat(items[0]["date"])
+    """首頁影片上緣的一則公告（.hnw）。特價訊息用紅色，其他用深藍。
+    news.json 的 until（選填，YYYY-MM-DD）當天起自動收起，改顯示下一則，所以一路輸出到第一則沒有 until 的消息。"""
     links = []
-    for i, it in enumerate(items[:3]):
-        fresh = (newest - datetime.date.fromisoformat(it["date"])).days <= NEW_DAYS
-        badge = "NEW" if fresh else "消息"
-        cls = "nw n2" if i == 2 else "nw"
-        links.append(f'<a class="{cls}" href="/news/{it["id"]}/"><span class="nb">{badge}</span><span class="nt">{E(it["banner"])}</span><span class="na" aria-hidden="true">›</span></a>')
-    dots = "".join('<i class="on"></i>' if i == 0 else "<i></i>" for i in range(len(links)))
-    return ('<div class="nwc" role="region" aria-roledescription="carousel" aria-label="最新消息公告">'
-            f'<div class="nws" tabindex="-1">{"".join(links)}</div>'
-            f'<div class="nwd"><span aria-hidden="true">{dots}</span>'
-            '<button type="button" class="nwp" aria-label="暫停公告輪播" aria-pressed="false"></button></div></div>')
+    for it in items:
+        cls = "hnw sale" if it["category"] == "特價訊息" else "hnw"
+        until = f' data-until="{it["until"]}"' if it.get("until") else ""
+        badge = "消息" if links else "NEW"
+        links.append(f'<a class="{cls}" href="/news/{it["id"]}/"{until}{" hidden" if links else ""}><b>{badge}</b>'
+                     f'<span>{E(it["banner"])}</span><i aria-hidden="true">›</i></a>')
+        if not until:
+            break
+    js = ('<script>(function(){var a=document.querySelectorAll(".hnw"),d=0;a.forEach(function(e){var u=e.getAttribute("data-until"),'
+          'x=u&&Date.now()>=Date.parse(u+"T00:00:00+08:00");e.hidden=!!(d||x);if(!x)d=1})})()</script>') if len(links) > 1 else ""
+    return "<!--hnw-->" + "".join(links) + js + "<!--/hnw-->"
 
 
 def latest_article():
@@ -232,8 +234,7 @@ def main(check=False):
 
     # 1-2 home
     s = get("index.html")
-    s = re.sub(r'<div class="nwc".*?</button></div></div>|<div class="nwc".*?<div class="nwd"[^>]*>(?:<i[^>]*></i>)*</div></div>',
-               lambda m: banner(items), s, count=1, flags=re.S)
+    s = re.sub(r'<!--hnw-->.*?<!--/hnw-->', lambda m: banner(items), s, count=1, flags=re.S)
     s = re.sub(r'<section class="sec"><div class="shd"><h2>最新消息</h2>.*?</section>', lambda m: home_block(items), s, count=1, flags=re.S)
     files["index.html"] = s
 

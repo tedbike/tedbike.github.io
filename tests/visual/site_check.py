@@ -15,7 +15,7 @@ PAGES = ["/", "/bikes/", "/brands/xlab/", "/news/", "/news/xlab-ad9-delivery/", 
          "/calculators/frame-size/", "/fitting/", "/parts/", "/gear/", "/about/", "/contact/"]
 SIZES = [(390, 844, "m"), (1440, 900, "d")]
 LIMIT = 0.3  # 明顯改變的像素比例（%）超過即視為版面改變
-MASK = ".nwc .nt,.nwc .nb,video{visibility:hidden!important}*{animation:none!important;transition:none!important;caret-color:transparent!important}"
+MASK = ".hnw,video{visibility:hidden!important}*{animation:none!important;transition:none!important;caret-color:transparent!important}"
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = socketserver.TCPServer(("127.0.0.1", 0), partial(Q, directory=ROOT)); port = srv.server_address[1]
