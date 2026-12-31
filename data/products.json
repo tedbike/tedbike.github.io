@@ -1,6 +1,6 @@
 {
  "_說明": "TEDBIKE 商品資料（唯一資料來源）。修改 price_text 後執行 python3 tools/sync.py，全站價格、商品卡片、搜尋索引、結構化資料與 sitemap 日期會自動同步。price_text 每一行就是商品頁顯示的價格文字，金額寫成 NT$123,456。",
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "products": [
   {
    "id": "cannondale-supersix-evo-himod",
@@ -2780,6 +2780,51 @@
    ],
    "image": "https://tedbike.com.tw/img/gs-campagnolo-super-record-x-1200.webp",
    "source": "商品介紹與圖片來源：Campagnolo 官方網站。價格以店內為準。"
+  },
+  {
+   "id": "krex-u5-ultegra-di2",
+   "url": "/bikes/krex-u5-ultegra-di2/",
+   "name": "KREX U5 ULTEGRA Di2",
+   "brand": "KREX",
+   "category": [
+    "車款總覽",
+    "KREX"
+   ],
+   "price_text": [
+    "建議售價 NT$99,800"
+   ],
+   "image": "https://www.krex.com.tw/uploads/products/20260716022319485.jpg",
+   "source": "規格資料與圖片來源：KREX 官方網站。實際規格與價格以原廠公告及店內為準。"
+  },
+  {
+   "id": "krex-rs2000",
+   "url": "/bikes/krex-rs2000/",
+   "name": "KREX RS2000",
+   "brand": "KREX",
+   "category": [
+    "車款總覽",
+    "KREX"
+   ],
+   "price_text": [
+    "建議售價 NT$14,800"
+   ],
+   "image": "https://www.krex.com.tw/uploads/products/20260702074729222.jpg",
+   "source": "規格資料與圖片來源：KREX 官方網站。實際規格與價格以原廠公告及店內為準。"
+  },
+  {
+   "id": "krex-s1-side",
+   "url": "/bikes/krex-s1-side/",
+   "name": "KREX S1 SIDE",
+   "brand": "KREX",
+   "category": [
+    "車款總覽",
+    "KREX"
+   ],
+   "price_text": [
+    "建議售價 NT$10,200"
+   ],
+   "image": "https://www.krex.com.tw/uploads/products/20260702040311519.jpg",
+   "source": "規格資料與圖片來源：KREX 官方網站。實際規格與價格以原廠公告及店內為準。"
   }
  ]
 }

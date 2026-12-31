@@ -164,3 +164,4 @@ if __name__ == "__main__":
 # stage 2026-12-28 SHIMANO Di2 renditions
 # stage 2026-12-29 Campagnolo
 # stage 2026-12-29 Garmin
+# stage 2026-12-31 KREX bikes

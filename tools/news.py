@@ -137,7 +137,7 @@ def news_list(items, alist):
     return "".join(out) + "</div>"
 
 
-BRANDS = {"colnago": "Colnago", "wilier": "Wilier", "pinarello": "Pinarello", "cannondale": "Cannondale", "acol": "ACOL", "xlab": "X-LAB", "thompson": "Thompson"}
+BRANDS = {"colnago": "Colnago", "wilier": "Wilier", "pinarello": "Pinarello", "cannondale": "Cannondale", "acol": "ACOL", "xlab": "X-LAB", "thompson": "Thompson", "krex": "KREX"}
 
 
 def case_box(it):
@@ -185,7 +185,7 @@ def page_entries(items):
         img = meta(s, "og:image").replace(SITE, "")
         out.append({"n": html.unescape(title), "u": "/" + f[:-10], "p": "", "i": img, "c": "專業文章",
                     "b": "", "d": meta(s, "description"), "x": "文章 知識 Fitting 騎姿", "k": 0, "t": "article"})
-    pages = [("bikes/index.html", "車款總覽", "車款", "車款 公路車 整車 車架 電輔車 Colnago Wilier Pinarello Cannondale ACOL X-LAB Thompson"),
+    pages = [("bikes/index.html", "車款總覽", "車款", "車款 公路車 整車 車架 電輔車 Colnago Wilier Pinarello Cannondale ACOL X-LAB Thompson KREX"),
              ("gear/index.html", "人身部品", "人身部品", "車衣 車褲 車鞋 安全帽 眼鏡 TTBICI JE22 GSG"),
              ("gear/shoes/index.html", "車鞋", "人身部品", "車鞋 卡鞋 SHIMANO"),
              ("gear/helmets/index.html", "安全帽", "人身部品", "安全帽 KARMOR SUNRIMOON 森瑞夢"),
@@ -204,6 +204,7 @@ def page_entries(items):
              ("brands/acol/index.html", "ACOL 品牌與車款", "品牌", "ACOL Alessandro Colnago WIAWIS 石墨烯 碳纖 IMPERO DIVINUS TUSCIA 經銷 公路車"),
              ("brands/xlab/index.html", "X-LAB 品牌與車款", "品牌", "X-LAB XDS 喜德盛 Astana AD9 RT9 經銷 公路車"),
              ("brands/thompson/index.html", "Thompson 品牌與車款", "品牌", "THOMPSON 比利時 Grammont 經銷 公路車"),
+             ("brands/krex/index.html", "KREX 品牌與車款", "品牌", "KREX 克雷士 U5 RS2000 S1 SIDE 經銷 公路車"),
              ("news/index.html", "文章總覽：最新消息、交車實錄、改裝升級", "文章", "文章 最新消息 交車實錄 交車 改裝 升級 案例 知識")]
     for f, n, c, x in pages:
         s = rd(f)
